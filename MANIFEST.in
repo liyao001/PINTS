@@ -1,2 +1,3 @@
 include versioneer.py
 include pints/_version.py
+include pints/epig_annotations.json

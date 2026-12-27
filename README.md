@@ -102,7 +102,7 @@ For divergent or bidirectional TREs, there will be 6 columns in the outputs:
    * `Stringent(pval)`, which means one peak is significant according to *q*-value while the other one is significant according to *p*-value;
    * `Relaxed`, which means only one peak is significant in the pair.
    * A combination of the three types above, because of overlap for nearby elements.
-   * If epigenomic annotation is enabled by `--epig-annotation <biosample>`, then peaks that are less significant (`--relaxed-fdr-target`, default is 2*`fdr_target`), but overlap with epigenomic annotations from PINTS web server, will be listed with the confidence level: `Marginal`.
+   * If epigenomic annotation is enabled by `--epig-annotation <biosample or file>`, then peaks that are less significant (`--relaxed-fdr-target`, default is 2*`fdr_target`), but overlap with the epigenomic annotation, will be listed with the confidence level: `Marginal`.
 5. Major TSSs on the forward strand, if there are multiple major TSSs, they will be separated by comma `,`
 6. Major TSSs on the reverse strand, if there are multiple major TSSs, they will be separated by comma `,`
 
@@ -118,7 +118,7 @@ For unidirectional TREs, there will be 9 columns in the output:
 8. Position of the summit TSS
 9. Height of the summit
 
-For all three types of TREs, if a valid biosample name for `--epig-annotation` is provided, then an additional column with epigenomic annotation for each TRE will show up in the final output.
+For all three types of TREs, if a valid biosample name or a file for `--epig-annotation` is provided, then an additional column with epigenomic annotation for each TRE will show up in the final output.
 
 ## Parameters
 
@@ -146,8 +146,10 @@ For all three types of TREs, if a valid biosample name for `--epig-annotation` i
 ### Optional parameters
 
 * `--dont-merge-reps`: Starting with PINTS 1.2.x, the software automatically merges multiple replicates for a joint peak calling process. To call peaks individually for each sample, as in previous versions, use this option.
-* `--epig-annotation <biosample>`: Use this option together with the name of the biosample that the library was derived from, for example K562; then epigenomic annotations will be downloaded from the PINTS web server and used for annotating and augmenting TREs identified by PINTS **(for hg38 only)**;
-* `--relaxed-fdr-target <relaxed fdr>`: In the presence of `--epig-annotation`, peaks that do not pass the original FDR cutoff but pass this relaxed cutoff and have support from DNase-seq and H3K27ac ChIP-seq will also be included in final outputs. By default, 2*fdr;
+* `--epig-annotation <biosample or file>`: Annotate TREs with epigenomic data, and add TREs that pass only a relaxed FDR cutoff but overlap with it. Can be:
+  * Your own BED (plain or gzipped) or bigBed file, for any genome, e.g. DNase-seq or ATAC-seq peaks of the same cells. Peaks that overlap a region get its name (4th column) in the output, or `annotated` if it has none. Chromosome names must match those of the library. In files with ENCODE cCRE classes, like the [cell type-specific cCREs](https://screen.encodeproject.org/), the classes are translated to `DNase`, `H3K27ac`, `H3K4me3` and `CTCF`, and inactive (`Low-DNase`) or `DNase-only` elements are not used;
+  * The name of the biosample that the library was derived from **(for hg38 only)**. Names, for example K562, and the URLs of their ENCODE annotations are listed in [`pints/epig_annotations.json`](pints/epig_annotations.json); the file is downloaded next to the outputs. Some biosamples only have DNase-seq data; their annotation supports no TRE, and PINTS warns about it;
+* `--relaxed-fdr-target <relaxed fdr>`: In the presence of `--epig-annotation`, peaks that do not pass the original FDR cutoff but pass this relaxed cutoff and overlap with the annotation will also be included in final outputs. By default, 2*fdr;
 * `--mapq-threshold <min mapq>`: Minimum mapping quality, by default: 30 or `None`;
 * `--close-threshold <close distance>`: Distance threshold for two peaks (on opposite strands) to be merged, by default: 300;
 * `--fdr-target <fdr>`: FDR target for multiple testing, by default: 0.1;

@@ -47,7 +47,7 @@ try:
         npy_layout, npy_read, NPY_BLOCK, \
         index_bed_file, peak_bed_to_gtf, merge_replicates_bw, _read_signal, _coverage_bw, merge_replicate_tracks, \
         normalize_tracks_using_input, bgzf_compress, _BGZF_EOF
-    from . import bed_ops
+    from . import bed_ops, epig_annotation as epig_annotation_io
     from .coverage_store import register as register_track, lookup as lookup_track, release as release_tracks, \
         is_key
     from pints import __version__
@@ -2377,16 +2377,15 @@ def get_epig_annotation(annotation_source, output_dir):
     Parameters
     ----------
     annotation_source : str
-        Biosample name or a path to a local bigBed file. A path to an existing file is used as is; anything else
-        is looked up on the PINTS web server.
+        Biosample name or a path to a local BED or bigBed file. A path to an existing file is used as is. A
+        biosample is looked up in epig_annotations.json, which has the URLs of their annotations.
     output_dir : str
         Download annotation to this directory, if necessary
 
     Returns
     -------
     dst : str
-        "" if no annotation is available (the lookup or download failed, or the server has none for this
-        biosample), otherwise a path to a bigBed file
+        "" if no annotation is available (the biosample is not listed, or the download failed), otherwise a path to a BED or bigBed file
     """
     if annotation_source is None or annotation_source == "":
         logger.warning("No epigenomic annotation source given; skipping epigenomic annotation")
@@ -2395,41 +2394,35 @@ def get_epig_annotation(annotation_source, output_dir):
         logger.info("Using local epigenomic annotation %s" % annotation_source)
         return annotation_source
 
-    # otherwise, ask the PINTS web server
-    dst = ""
-    from urllib.request import urlretrieve
-    import urllib.parse
-    import json
-    import socket
-    expected_url = "https://pints.yulab.org/api/ea/{annotation_source}".format(
-        annotation_source=urllib.parse.quote(annotation_source)
-    )
-
     skip_msg = "; skipping epigenomic annotation"
+    url = epig_annotation_io.find_url(annotation_source)
+    if not url:
+        if epig_annotation_io.looks_like_file(annotation_source):
+            raise FileNotFoundError("--epig-annotation: %s does not exist" % annotation_source)
+        similar = epig_annotation_io.similar_biosamples(annotation_source)
+        logger.warning("There is no epigenomic annotation for biosample %s%s%s" % (
+            annotation_source, " (similar names: %s)" % "; ".join(similar) if similar else "", skip_msg))
+        return ""
+
+    from urllib.request import urlretrieve
+    import socket
+    target = output_dir + "_" + url.rsplit("/", 1)[-1]
+    if os.path.exists(target):
+        logger.info("Using the epigenomic annotation downloaded before, %s" % target)
+        return target
     old_timeout = socket.getdefaulttimeout()
     socket.setdefaulttimeout(30)  # if server doesn't respond in 30s, then raise error
     try:
-        with urllib.request.urlopen(expected_url) as response:
-            json_raw = response.read()
-        parsed_json = json.loads(json_raw)
-        if parsed_json["status"] == 1:
-            _, fn = os.path.split(parsed_json["msg"])
-            target = output_dir + "_" + fn
-            if not os.path.exists(target):
-                logger.info("Downloading epigenomic annotation")
-                urlretrieve(parsed_json["msg"], target + ".part")  # a failed download leaves no file at target
-                os.replace(target + ".part", target)
-            dst = target
-        else:
-            logger.warning("PINTS web server: %s%s" % (parsed_json["msg"], skip_msg))
-    except json.JSONDecodeError as ex:
-        logger.warning("Cannot parse returned info {s} from PINTS web server{m}".format(s=ex, m=skip_msg))
-    except Exception as ex:  # URLError (including HTTP errors such as 502), timeouts, missing fields
+        logger.info("Downloading epigenomic annotation of %s from %s" % (annotation_source, url))
+        urlretrieve(url, target + ".part")  # a failed download leaves no file at target
+        os.replace(target + ".part", target)
+        return target
+    except Exception as ex:  # URLError (including HTTP errors such as 502), timeouts
         logger.warning("Cannot get epigenomic annotation {a} from {u}: {e}{m}".format(
-            a=annotation_source, u=expected_url, e=ex, m=skip_msg))
+            a=annotation_source, u=url, e=ex, m=skip_msg))
+        return ""
     finally:
         socket.setdefaulttimeout(old_timeout)
-    return dst
 
 
 def _highlight_chromosome(kwargs):
@@ -2657,15 +2650,16 @@ def _merge_strands(sample_prefix, specific_suffix, directionalities):
                                     sample_prefix + "%s_unidirectional_peaks.bed" % specific_suffix)
 
 
-def annotate_tre_with_epig_info(peak_file, epig_bigbed_file, only_annotated_records=False, placeholders={}):
+def annotate_tre_with_epig_info(peak_file, annotation, only_annotated_records=False, placeholders={}):
     """
+    Add a column with the epigenomic annotation of each peak
 
     Parameters
     ----------
     peak_file : str
         Path to a bed file
-    epig_bigbed_file : str
-        Path to a bigbed file
+    annotation : str or epig_annotation.Annotation
+        Path to a BED or bigBed file, or its content
     only_annotated_records : bool
         Set this to True if you only want rows with epigenomic annotations to be kept
     placeholders : dict
@@ -2676,33 +2670,10 @@ def annotate_tre_with_epig_info(peak_file, epig_bigbed_file, only_annotated_reco
     -------
 
     """
+    if isinstance(annotation, str):
+        annotation = epig_annotation_io.Annotation(annotation)
     peak_df = pd.read_csv(peak_file, sep="\t", header=None)
-    annotations = []
-    if not os.path.exists(epig_bigbed_file):
-        raise FileNotFoundError(epig_bigbed_file)
-
-    with pyBigWig.open(epig_bigbed_file) as ref_bed:
-        for _, row in peak_df.iterrows():
-            cache = set()
-            try:
-                hits = ref_bed.entries(row[0], row[1], row[2])
-                if hits is not None:
-                    for entry in hits:
-                        ann = entry[2].split("\t")[-2]
-                        if ann.find("ELS") != -1:
-                            cache.add("DNase")
-                            cache.add("H3K27ac")
-                        if ann.find("H3K4me3") != -1 or ann.find("PLS") != -1:
-                            cache.add("DNase")
-                            cache.add("H3K4me3")
-                        if ann.find("CTCF") != -1:
-                            cache.add("DNase")
-                            cache.add("CTCF")
-            except Exception as ex:
-                logger.warning(ex)
-            finally:
-                annotations.append(",".join(sorted(cache)) if len(cache) > 0 else ".")  # sorted: set order varies by run
-    peak_df["epig_annotation"] = annotations
+    peak_df["epig_annotation"] = [annotation.marks(str(c), s, e) for c, s, e in zip(peak_df[0], peak_df[1], peak_df[2])]
 
     if only_annotated_records:
         peak_df = peak_df.loc[peak_df.epig_annotation != ".", :]
@@ -2944,6 +2915,16 @@ def peak_calling(input_bam, output_dir=".", output_prefix="pints", **kwargs):
     prefix = os.path.join(output_dir, output_prefix)
 
     log_assert(model in ("Poisson", "ZIP"), "Unsupported model", logger)
+    epig_annotation = None
+    if kwargs.get("epig_annotation", None) not in (None, ""):  # also read before the run
+        epig_file = get_epig_annotation(kwargs["epig_annotation"], prefix)
+        if epig_file:  # "" when the annotation could not be obtained: the peak calls are left as they are
+            epig_annotation = epig_annotation_io.Annotation(epig_file)
+            logger.info("%d annotated regions%s" % (epig_annotation.n_regions, " (from ENCODE cCRE classes)"
+                                                    if epig_annotation.has_classes else ""))
+            if not epig_annotation.n_regions:  # biosamples with DNase-seq only
+                logger.warning("No cCRE in the epigenomic annotation has evidence of H3K27ac, H3K4me3 or CTCF; it will "
+                               "not support any peak")
     if kwargs.get("output_diagnostics", False):
         try:
             import matplotlib  # noqa: F401
@@ -3221,12 +3202,10 @@ def peak_calling(input_bam, output_dir=".", output_prefix="pints", **kwargs):
         for g in gc:
             housekeeping_files.append(g)
 
-        epig_annotation = kwargs.get("epig_annotation", "")
-        if epig_annotation is not None and epig_annotation != "":
-            logger.info(f"Calling get_epig_annotation with {epig_annotation}, {prefix}")
-            epig_annotation = get_epig_annotation(epig_annotation, prefix)
-        if epig_annotation:  # "" when the annotation could not be obtained: the peak calls are left as they are
-
+        if epig_annotation is not None:
+            if epig_annotation.n_regions and not epig_annotation.chromosomes & set(pl_cov_dict):
+                logger.warning("The epigenomic annotation has none of the library's chromosomes (%s, ...); are the "
+                               "chromosome names the same?" % next(iter(pl_cov_dict), "none"))
             # in situ update canonical peak calls
             annotate_tre_with_epig_info(bid, epig_annotation)
             annotate_tre_with_epig_info(div, epig_annotation)
