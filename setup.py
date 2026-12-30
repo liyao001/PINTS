@@ -12,6 +12,7 @@ setup(
     long_description_content_type="text/markdown",
     packages=["pints", ],
     package_data={"pints": ["epig_annotations.json"]},
+    python_requires=">=3.9",
     install_requires=(
         "numpy>=1.19.2",
         "pandas>=1.1.5",

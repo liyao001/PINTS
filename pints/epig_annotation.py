@@ -21,10 +21,10 @@ reported by its name (fourth column), or as "annotated" if it has none.
 import gzip
 import json
 import os
+from importlib.resources import files
 
 import numpy as np
 
-BIOSAMPLES_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "epig_annotations.json")
 UNNAMED = "annotated"
 _CLASS_PARTS = {"PLS", "pELS", "dELS", "DNase-H3K4me3", "DNase-only", "CTCF-only", "CTCF-bound", "Low-DNase",
                 "Unclassified", "High-DNase", "High-H3K4me3", "High-H3K27ac", "High-CTCF",  # older ENCODE files
@@ -34,8 +34,7 @@ _FILE_SUFFIXES = (".bed", ".gz", ".bb", ".bigbed", ".narrowpeak", ".broadpeak", 
 
 def biosample_urls():
     """Biosample -> URL of its annotation."""
-    with open(BIOSAMPLES_FILE, encoding="utf-8") as fh:
-        return json.load(fh)
+    return json.loads(files(__package__).joinpath("epig_annotations.json").read_text(encoding="utf-8"))
 
 
 def find_url(biosample):
