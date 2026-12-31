@@ -1,176 +1,5318 @@
 {
-  "A172": "https://www.encodeproject.org/files/ENCFF359OEF/@@download/ENCFF359OEF.bigBed",
-  "A549": "https://www.encodeproject.org/files/ENCFF278KKV/@@download/ENCFF278KKV.bigBed",
-  "A673": "https://www.encodeproject.org/files/ENCFF402EAX/@@download/ENCFF402EAX.bigBed",
-  "adipose tissue": "https://www.encodeproject.org/files/ENCFF115HFI/@@download/ENCFF115HFI.bigBed",
-  "adrenal gland": "https://www.encodeproject.org/files/ENCFF159MAB/@@download/ENCFF159MAB.bigBed",
-  "AG04450": "https://www.encodeproject.org/files/ENCFF991NAT/@@download/ENCFF991NAT.bigBed",
-  "amnion": "https://www.encodeproject.org/files/ENCFF381WJW/@@download/ENCFF381WJW.bigBed",
-  "aorta": "https://www.encodeproject.org/files/ENCFF044NSS/@@download/ENCFF044NSS.bigBed",
-  "ascending aorta": "https://www.encodeproject.org/files/ENCFF890OMN/@@download/ENCFF890OMN.bigBed",
-  "astrocyte": "https://www.encodeproject.org/files/ENCFF678YLW/@@download/ENCFF678YLW.bigBed",
-  "B cell": "https://www.encodeproject.org/files/ENCFF205JSL/@@download/ENCFF205JSL.bigBed",
-  "BE2C": "https://www.encodeproject.org/files/ENCFF683GVT/@@download/ENCFF683GVT.bigBed",
-  "BJ": "https://www.encodeproject.org/files/ENCFF285FFC/@@download/ENCFF285FFC.bigBed",
-  "body of pancreas": "https://www.encodeproject.org/files/ENCFF144YYB/@@download/ENCFF144YYB.bigBed",
-  "brain": "https://www.encodeproject.org/files/ENCFF719CUJ/@@download/ENCFF719CUJ.bigBed",
-  "breast epithelium": "https://www.encodeproject.org/files/ENCFF163FVQ/@@download/ENCFF163FVQ.bigBed",
-  "bronchial epithelial cell": "https://www.encodeproject.org/files/ENCFF122NOQ/@@download/ENCFF122NOQ.bigBed",
-  "Caco-2": "https://www.encodeproject.org/files/ENCFF520ENI/@@download/ENCFF520ENI.bigBed",
-  "Caki2": "https://www.encodeproject.org/files/ENCFF760AIJ/@@download/ENCFF760AIJ.bigBed",
-  "cardiac muscle cell": "https://www.encodeproject.org/files/ENCFF499HYH/@@download/ENCFF499HYH.bigBed",
-  "CD14-positive monocyte": "https://www.encodeproject.org/files/ENCFF077IQQ/@@download/ENCFF077IQQ.bigBed",
-  "CD4-positive, alpha-beta T cell": "https://www.encodeproject.org/files/ENCFF063KZH/@@download/ENCFF063KZH.bigBed",
-  "CD8-positive, alpha-beta T cell": "https://www.encodeproject.org/files/ENCFF170AZM/@@download/ENCFF170AZM.bigBed",
-  "cerebellum": "https://www.encodeproject.org/files/ENCFF804YGC/@@download/ENCFF804YGC.bigBed",
-  "chorion": "https://www.encodeproject.org/files/ENCFF422TCP/@@download/ENCFF422TCP.bigBed",
-  "chorionic villus": "https://www.encodeproject.org/files/ENCFF584ISL/@@download/ENCFF584ISL.bigBed",
-  "colonic mucosa": "https://www.encodeproject.org/files/ENCFF946AMW/@@download/ENCFF946AMW.bigBed",
-  "common myeloid progenitor, CD34-positive": "https://www.encodeproject.org/files/ENCFF026NTB/@@download/ENCFF026NTB.bigBed",
-  "Daoy": "https://www.encodeproject.org/files/ENCFF847AXB/@@download/ENCFF847AXB.bigBed",
-  "dermis blood vessel endothelial cell": "https://www.encodeproject.org/files/ENCFF478UNC/@@download/ENCFF478UNC.bigBed",
-  "dermis microvascular lymphatic vessel endothelial cell": "https://www.encodeproject.org/files/ENCFF501UJR/@@download/ENCFF501UJR.bigBed",
-  "ectodermal cell": "https://www.encodeproject.org/files/ENCFF084ZPQ/@@download/ENCFF084ZPQ.bigBed",
-  "endocrine pancreas": "https://www.encodeproject.org/files/ENCFF813UHQ/@@download/ENCFF813UHQ.bigBed",
-  "endodermal cell": "https://www.encodeproject.org/files/ENCFF437UTB/@@download/ENCFF437UTB.bigBed",
-  "endothelial cell of umbilical vein": "https://www.encodeproject.org/files/ENCFF791IMB/@@download/ENCFF791IMB.bigBed",
-  "epithelial cell of proximal tubule": "https://www.encodeproject.org/files/ENCFF516BXS/@@download/ENCFF516BXS.bigBed",
-  "esophagus": "https://www.encodeproject.org/files/ENCFF220OLV/@@download/ENCFF220OLV.bigBed",
-  "esophagus muscularis mucosa": "https://www.encodeproject.org/files/ENCFF711MYR/@@download/ENCFF711MYR.bigBed",
-  "esophagus squamous epithelium": "https://www.encodeproject.org/files/ENCFF335GAL/@@download/ENCFF335GAL.bigBed",
-  "fibroblast of breast": "https://www.encodeproject.org/files/ENCFF038HCI/@@download/ENCFF038HCI.bigBed",
-  "fibroblast of dermis": "https://www.encodeproject.org/files/ENCFF743KFV/@@download/ENCFF743KFV.bigBed",
-  "fibroblast of lung": "https://www.encodeproject.org/files/ENCFF885TIW/@@download/ENCFF885TIW.bigBed",
-  "fibroblast of skin of abdomen": "https://www.encodeproject.org/files/ENCFF828WLO/@@download/ENCFF828WLO.bigBed",
-  "fibroblast of the aortic adventitia": "https://www.encodeproject.org/files/ENCFF982MZW/@@download/ENCFF982MZW.bigBed",
-  "fibroblast of villous mesenchyme": "https://www.encodeproject.org/files/ENCFF243FDJ/@@download/ENCFF243FDJ.bigBed",
-  "forelimb muscle": "https://www.encodeproject.org/files/ENCFF193CYW/@@download/ENCFF193CYW.bigBed",
-  "foreskin fibroblast": "https://www.encodeproject.org/files/ENCFF354QQS/@@download/ENCFF354QQS.bigBed",
-  "foreskin keratinocyte": "https://www.encodeproject.org/files/ENCFF247PUB/@@download/ENCFF247PUB.bigBed",
-  "foreskin melanocyte": "https://www.encodeproject.org/files/ENCFF609DOE/@@download/ENCFF609DOE.bigBed",
-  "G401": "https://www.encodeproject.org/files/ENCFF748QPT/@@download/ENCFF748QPT.bigBed",
-  "gastrocnemius medialis": "https://www.encodeproject.org/files/ENCFF270GPJ/@@download/ENCFF270GPJ.bigBed",
-  "gastroesophageal sphincter": "https://www.encodeproject.org/files/ENCFF691ZYR/@@download/ENCFF691ZYR.bigBed",
-  "germinal matrix": "https://www.encodeproject.org/files/ENCFF075TRD/@@download/ENCFF075TRD.bigBed",
-  "glomerular endothelial cell": "https://www.encodeproject.org/files/ENCFF388QWK/@@download/ENCFF388QWK.bigBed",
-  "GM12878": "https://www.encodeproject.org/files/ENCFF541HZJ/@@download/ENCFF541HZJ.bigBed",
-  "GM18507": "https://www.encodeproject.org/files/ENCFF456ZUN/@@download/ENCFF456ZUN.bigBed",
-  "GM19238": "https://www.encodeproject.org/files/ENCFF846PBY/@@download/ENCFF846PBY.bigBed",
-  "GM23248": "https://www.encodeproject.org/files/ENCFF370JKX/@@download/ENCFF370JKX.bigBed",
-  "GM23338": "https://www.encodeproject.org/files/ENCFF865ODF/@@download/ENCFF865ODF.bigBed",
-  "H1": "https://www.encodeproject.org/files/ENCFF854SPT/@@download/ENCFF854SPT.bigBed",
-  "H4": "https://www.encodeproject.org/files/ENCFF037AOC/@@download/ENCFF037AOC.bigBed",
-  "H7": "https://www.encodeproject.org/files/ENCFF513RTE/@@download/ENCFF513RTE.bigBed",
-  "H9": "https://www.encodeproject.org/files/ENCFF837NYJ/@@download/ENCFF837NYJ.bigBed",
-  "HCT116": "https://www.encodeproject.org/files/ENCFF150HKI/@@download/ENCFF150HKI.bigBed",
-  "heart": "https://www.encodeproject.org/files/ENCFF039GRA/@@download/ENCFF039GRA.bigBed",
-  "heart left ventricle": "https://www.encodeproject.org/files/ENCFF302ALI/@@download/ENCFF302ALI.bigBed",
-  "heart right ventricle": "https://www.encodeproject.org/files/ENCFF630PAJ/@@download/ENCFF630PAJ.bigBed",
-  "HeLa-S3": "https://www.encodeproject.org/files/ENCFF285MEX/@@download/ENCFF285MEX.bigBed",
-  "hematopoietic multipotent progenitor cell": "https://www.encodeproject.org/files/ENCFF317PQT/@@download/ENCFF317PQT.bigBed",
-  "hepatocyte": "https://www.encodeproject.org/files/ENCFF429ETA/@@download/ENCFF429ETA.bigBed",
-  "HepG2": "https://www.encodeproject.org/files/ENCFF193AUX/@@download/ENCFF193AUX.bigBed",
-  "hindlimb muscle": "https://www.encodeproject.org/files/ENCFF067XHI/@@download/ENCFF067XHI.bigBed",
-  "HT-29": "https://www.encodeproject.org/files/ENCFF180HQG/@@download/ENCFF180HQG.bigBed",
-  "HT1080": "https://www.encodeproject.org/files/ENCFF534AKS/@@download/ENCFF534AKS.bigBed",
-  "HUES64": "https://www.encodeproject.org/files/ENCFF462AEG/@@download/ENCFF462AEG.bigBed",
-  "Human (generic)": "https://www.encodeproject.org/files/ENCFF081NFZ/@@download/ENCFF081NFZ.bigBed",
-  "IMR-90": "https://www.encodeproject.org/files/ENCFF109XOU/@@download/ENCFF109XOU.bigBed",
-  "Jurkat, Clone E6-1": "https://www.encodeproject.org/files/ENCFF093OHA/@@download/ENCFF093OHA.bigBed",
-  "K562": "https://www.encodeproject.org/files/ENCFF948HPU/@@download/ENCFF948HPU.bigBed",
-  "Karpas-422": "https://www.encodeproject.org/files/ENCFF003PAP/@@download/ENCFF003PAP.bigBed",
-  "keratinocyte": "https://www.encodeproject.org/files/ENCFF003LTX/@@download/ENCFF003LTX.bigBed",
-  "kidney": "https://www.encodeproject.org/files/ENCFF911VWS/@@download/ENCFF911VWS.bigBed",
-  "kidney epithelial cell": "https://www.encodeproject.org/files/ENCFF978ODS/@@download/ENCFF978ODS.bigBed",
-  "large intestine": "https://www.encodeproject.org/files/ENCFF970REE/@@download/ENCFF970REE.bigBed",
-  "layer of hippocampus": "https://www.encodeproject.org/files/ENCFF171PLF/@@download/ENCFF171PLF.bigBed",
-  "left cardiac atrium": "https://www.encodeproject.org/files/ENCFF906SGS/@@download/ENCFF906SGS.bigBed",
-  "left kidney": "https://www.encodeproject.org/files/ENCFF787ZDO/@@download/ENCFF787ZDO.bigBed",
-  "left lung": "https://www.encodeproject.org/files/ENCFF147JDA/@@download/ENCFF147JDA.bigBed",
-  "left renal cortex interstitium": "https://www.encodeproject.org/files/ENCFF934XQD/@@download/ENCFF934XQD.bigBed",
-  "left renal pelvis": "https://www.encodeproject.org/files/ENCFF847XYM/@@download/ENCFF847XYM.bigBed",
-  "LHCN-M2": "https://www.encodeproject.org/files/ENCFF066IGX/@@download/ENCFF066IGX.bigBed",
-  "liver": "https://www.encodeproject.org/files/ENCFF030WAQ/@@download/ENCFF030WAQ.bigBed",
-  "lower leg skin": "https://www.encodeproject.org/files/ENCFF593MGF/@@download/ENCFF593MGF.bigBed",
-  "lung": "https://www.encodeproject.org/files/ENCFF689YAA/@@download/ENCFF689YAA.bigBed",
-  "lung microvascular endothelial cell": "https://www.encodeproject.org/files/ENCFF690NBZ/@@download/ENCFF690NBZ.bigBed",
-  "M059J": "https://www.encodeproject.org/files/ENCFF810CKM/@@download/ENCFF810CKM.bigBed",
-  "mammary epithelial cell": "https://www.encodeproject.org/files/ENCFF709KAF/@@download/ENCFF709KAF.bigBed",
-  "MCF 10A": "https://www.encodeproject.org/files/ENCFF233ZFF/@@download/ENCFF233ZFF.bigBed",
-  "MCF-7": "https://www.encodeproject.org/files/ENCFF127XDS/@@download/ENCFF127XDS.bigBed",
-  "mesenchymal stem cell": "https://www.encodeproject.org/files/ENCFF833SXO/@@download/ENCFF833SXO.bigBed",
-  "mesendoderm": "https://www.encodeproject.org/files/ENCFF321RPA/@@download/ENCFF321RPA.bigBed",
-  "mesodermal cell": "https://www.encodeproject.org/files/ENCFF338SST/@@download/ENCFF338SST.bigBed",
-  "MG63": "https://www.encodeproject.org/files/ENCFF394XEN/@@download/ENCFF394XEN.bigBed",
-  "mononuclear cell": "https://www.encodeproject.org/files/ENCFF407JMF/@@download/ENCFF407JMF.bigBed",
-  "muscle of arm": "https://www.encodeproject.org/files/ENCFF339JHX/@@download/ENCFF339JHX.bigBed",
-  "muscle of back": "https://www.encodeproject.org/files/ENCFF237TAA/@@download/ENCFF237TAA.bigBed",
-  "muscle of leg": "https://www.encodeproject.org/files/ENCFF054NBK/@@download/ENCFF054NBK.bigBed",
-  "muscle of trunk": "https://www.encodeproject.org/files/ENCFF496MLM/@@download/ENCFF496MLM.bigBed",
-  "myocyte": "https://www.encodeproject.org/files/ENCFF308VVV/@@download/ENCFF308VVV.bigBed",
-  "myoepithelial cell of mammary gland": "https://www.encodeproject.org/files/ENCFF694PWP/@@download/ENCFF694PWP.bigBed",
-  "myotube": "https://www.encodeproject.org/files/ENCFF424CGK/@@download/ENCFF424CGK.bigBed",
-  "natural killer cell": "https://www.encodeproject.org/files/ENCFF912LSD/@@download/ENCFF912LSD.bigBed",
-  "NCI-H460": "https://www.encodeproject.org/files/ENCFF583NUB/@@download/ENCFF583NUB.bigBed",
-  "neural cell": "https://www.encodeproject.org/files/ENCFF373MAT/@@download/ENCFF373MAT.bigBed",
-  "neural progenitor cell": "https://www.encodeproject.org/files/ENCFF529YWU/@@download/ENCFF529YWU.bigBed",
-  "neuronal stem cell": "https://www.encodeproject.org/files/ENCFF350CWB/@@download/ENCFF350CWB.bigBed",
-  "neurosphere": "https://www.encodeproject.org/files/ENCFF094WOO/@@download/ENCFF094WOO.bigBed",
-  "OCI-LY7": "https://www.encodeproject.org/files/ENCFF323VMD/@@download/ENCFF323VMD.bigBed",
-  "omental fat pad": "https://www.encodeproject.org/files/ENCFF235KYI/@@download/ENCFF235KYI.bigBed",
-  "osteoblast": "https://www.encodeproject.org/files/ENCFF110ZQV/@@download/ENCFF110ZQV.bigBed",
-  "ovary": "https://www.encodeproject.org/files/ENCFF926HQL/@@download/ENCFF926HQL.bigBed",
-  "Panc1": "https://www.encodeproject.org/files/ENCFF067FML/@@download/ENCFF067FML.bigBed",
-  "pancreas": "https://www.encodeproject.org/files/ENCFF891JLO/@@download/ENCFF891JLO.bigBed",
-  "PC-3": "https://www.encodeproject.org/files/ENCFF197VCG/@@download/ENCFF197VCG.bigBed",
-  "peripheral blood mononuclear cell": "https://www.encodeproject.org/files/ENCFF099WCI/@@download/ENCFF099WCI.bigBed",
-  "Peyer's patch": "https://www.encodeproject.org/files/ENCFF107OMU/@@download/ENCFF107OMU.bigBed",
-  "placenta": "https://www.encodeproject.org/files/ENCFF494XNT/@@download/ENCFF494XNT.bigBed",
-  "placental basal plate": "https://www.encodeproject.org/files/ENCFF227AVQ/@@download/ENCFF227AVQ.bigBed",
-  "prostate gland": "https://www.encodeproject.org/files/ENCFF004FVV/@@download/ENCFF004FVV.bigBed",
-  "psoas muscle": "https://www.encodeproject.org/files/ENCFF184WNW/@@download/ENCFF184WNW.bigBed",
-  "pulmonary artery endothelial cell": "https://www.encodeproject.org/files/ENCFF479VFD/@@download/ENCFF479VFD.bigBed",
-  "renal cortex interstitium": "https://www.encodeproject.org/files/ENCFF403CTO/@@download/ENCFF403CTO.bigBed",
-  "renal cortical epithelial cell": "https://www.encodeproject.org/files/ENCFF821GSC/@@download/ENCFF821GSC.bigBed",
-  "renal pelvis": "https://www.encodeproject.org/files/ENCFF628IKZ/@@download/ENCFF628IKZ.bigBed",
-  "right atrium auricular region": "https://www.encodeproject.org/files/ENCFF708OUG/@@download/ENCFF708OUG.bigBed",
-  "right cardiac atrium": "https://www.encodeproject.org/files/ENCFF833HCK/@@download/ENCFF833HCK.bigBed",
-  "right lobe of liver": "https://www.encodeproject.org/files/ENCFF064YFY/@@download/ENCFF064YFY.bigBed",
-  "right lung": "https://www.encodeproject.org/files/ENCFF168KAC/@@download/ENCFF168KAC.bigBed",
-  "right renal cortex interstitium": "https://www.encodeproject.org/files/ENCFF480IZB/@@download/ENCFF480IZB.bigBed",
-  "right renal pelvis": "https://www.encodeproject.org/files/ENCFF359SWP/@@download/ENCFF359SWP.bigBed",
-  "RPMI7951": "https://www.encodeproject.org/files/ENCFF738ERT/@@download/ENCFF738ERT.bigBed",
-  "sigmoid colon": "https://www.encodeproject.org/files/ENCFF244IEB/@@download/ENCFF244IEB.bigBed",
-  "SJCRH30": "https://www.encodeproject.org/files/ENCFF487PHW/@@download/ENCFF487PHW.bigBed",
-  "SJSA1": "https://www.encodeproject.org/files/ENCFF555LPN/@@download/ENCFF555LPN.bigBed",
-  "SK-MEL-5": "https://www.encodeproject.org/files/ENCFF263WWT/@@download/ENCFF263WWT.bigBed",
-  "SK-N-DZ": "https://www.encodeproject.org/files/ENCFF463XCA/@@download/ENCFF463XCA.bigBed",
-  "SK-N-SH": "https://www.encodeproject.org/files/ENCFF413KHF/@@download/ENCFF413KHF.bigBed",
-  "skeletal muscle myoblast": "https://www.encodeproject.org/files/ENCFF507CPW/@@download/ENCFF507CPW.bigBed",
-  "skeletal muscle satellite cell": "https://www.encodeproject.org/files/ENCFF762NQE/@@download/ENCFF762NQE.bigBed",
-  "skeletal muscle tissue": "https://www.encodeproject.org/files/ENCFF732VOX/@@download/ENCFF732VOX.bigBed",
-  "small intestine": "https://www.encodeproject.org/files/ENCFF422UIU/@@download/ENCFF422UIU.bigBed",
-  "smooth muscle cell": "https://www.encodeproject.org/files/ENCFF963ESE/@@download/ENCFF963ESE.bigBed",
-  "spinal cord": "https://www.encodeproject.org/files/ENCFF838SUP/@@download/ENCFF838SUP.bigBed",
-  "spleen": "https://www.encodeproject.org/files/ENCFF991UYW/@@download/ENCFF991UYW.bigBed",
-  "stomach": "https://www.encodeproject.org/files/ENCFF898MXW/@@download/ENCFF898MXW.bigBed",
-  "subcutaneous adipose tissue": "https://www.encodeproject.org/files/ENCFF814SOH/@@download/ENCFF814SOH.bigBed",
-  "suprapubic skin": "https://www.encodeproject.org/files/ENCFF602YVD/@@download/ENCFF602YVD.bigBed",
-  "T-cell": "https://www.encodeproject.org/files/ENCFF320DZV/@@download/ENCFF320DZV.bigBed",
-  "temporal lobe": "https://www.encodeproject.org/files/ENCFF056NFB/@@download/ENCFF056NFB.bigBed",
-  "testis": "https://www.encodeproject.org/files/ENCFF461ZTI/@@download/ENCFF461ZTI.bigBed",
-  "thoracic aorta": "https://www.encodeproject.org/files/ENCFF588QKL/@@download/ENCFF588QKL.bigBed",
-  "thymus": "https://www.encodeproject.org/files/ENCFF109CSB/@@download/ENCFF109CSB.bigBed",
-  "thyroid gland": "https://www.encodeproject.org/files/ENCFF449KBV/@@download/ENCFF449KBV.bigBed",
-  "tibial nerve": "https://www.encodeproject.org/files/ENCFF011JGL/@@download/ENCFF011JGL.bigBed",
-  "tongue": "https://www.encodeproject.org/files/ENCFF991DXL/@@download/ENCFF991DXL.bigBed",
-  "transverse colon": "https://www.encodeproject.org/files/ENCFF186HRJ/@@download/ENCFF186HRJ.bigBed",
-  "trophoblast": "https://www.encodeproject.org/files/ENCFF538FDO/@@download/ENCFF538FDO.bigBed",
-  "trophoblast cell": "https://www.encodeproject.org/files/ENCFF847KYO/@@download/ENCFF847KYO.bigBed",
-  "UCSF-4": "https://www.encodeproject.org/files/ENCFF906TDC/@@download/ENCFF906TDC.bigBed",
-  "umbilical cord": "https://www.encodeproject.org/files/ENCFF524YOC/@@download/ENCFF524YOC.bigBed",
-  "upper lobe of left lung": "https://www.encodeproject.org/files/ENCFF083ETN/@@download/ENCFF083ETN.bigBed",
-  "urinary bladder": "https://www.encodeproject.org/files/ENCFF916JMD/@@download/ENCFF916JMD.bigBed",
-  "uterus": "https://www.encodeproject.org/files/ENCFF434PEE/@@download/ENCFF434PEE.bigBed",
-  "vagina": "https://www.encodeproject.org/files/ENCFF883XIK/@@download/ENCFF883XIK.bigBed"
+ "about": "Biosamples of --epig-annotation: version -> assembly -> biosample -> its ENCODE cCREs. v4 is made by tools/build_epig_annotations.py from the ENCODE portal; v3 is kept as it was.",
+ "built": "2026-12-30",
+ "v4": {
+  "GRCh38": {
+   "22Rv1": {
+    "url": "https://www.encodeproject.org/files/ENCFF062EHS/@@download/ENCFF062EHS.bigBed",
+    "marks": [
+     "CTCF",
+     "H3K27ac"
+    ],
+    "annotation": "ENCSR441UJM",
+    "biosample": "Homo sapiens 22Rv1"
+   },
+   "8988T": {
+    "url": "https://www.encodeproject.org/files/ENCFF713DTE/@@download/ENCFF713DTE.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR091LNQ",
+    "biosample": "Homo sapiens 8988T"
+   },
+   "A172": {
+    "url": "https://www.encodeproject.org/files/ENCFF406ALS/@@download/ENCFF406ALS.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR332XBE",
+    "biosample": "Homo sapiens A172"
+   },
+   "A549": {
+    "url": "https://www.encodeproject.org/files/ENCFF258PJY/@@download/ENCFF258PJY.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR030BJS",
+    "biosample": "Homo sapiens A549"
+   },
+   "A673": {
+    "url": "https://www.encodeproject.org/files/ENCFF012INK/@@download/ENCFF012INK.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR832ZML",
+    "biosample": "Homo sapiens A673"
+   },
+   "ACC112": {
+    "url": "https://www.encodeproject.org/files/ENCFF800KMM/@@download/ENCFF800KMM.bigBed",
+    "marks": [
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR833NUE",
+    "biosample": "Homo sapiens ACC112"
+   },
+   "ACHN": {
+    "url": "https://www.encodeproject.org/files/ENCFF853NJE/@@download/ENCFF853NJE.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR548CMJ",
+    "biosample": "Homo sapiens ACHN"
+   },
+   "activated B cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF807UBC/@@download/ENCFF807UBC.bigBed",
+    "marks": [
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR104ZKU",
+    "biosample": "Homo sapiens activated B cell male adult (22 years) treated with 0.5 μM CpG ODN for 24 hours"
+   },
+   "activated CD4-positive, alpha-beta memory T cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF507OFI/@@download/ENCFF507OFI.bigBed",
+    "marks": [
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR305UVX",
+    "biosample": "Homo sapiens activated CD4-positive, alpha-beta memory T cell male adult (43 years) treated with anti-CD3 and anti-CD28 coated beads for 36 hours"
+   },
+   "activated CD4-positive, alpha-beta T cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF029OUT/@@download/ENCFF029OUT.bigBed",
+    "marks": [
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR152BBY",
+    "biosample": "Homo sapiens activated CD4-positive, alpha-beta T cell male adult (35 years) treated with 10 ng/mL Interleukin-2 for 14 days, anti-CD3 and anti-CD28 coated beads for 24 hours, anti-CD3 and anti-CD28 coated beads for 14 days"
+   },
+   "activated CD4-positive, CD25-positive, alpha-beta regulatory T cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF975OLA/@@download/ENCFF975OLA.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR237KMP",
+    "biosample": "Homo sapiens activated CD4-positive, CD25-positive, alpha-beta regulatory T cell female adult (21 years) treated with 50 U/mL Interleukin-2 for 72 hours, anti-CD3 and anti-CD28 coated beads for 72 hours"
+   },
+   "activated CD8-positive, alpha-beta memory T cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF311ADX/@@download/ENCFF311ADX.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR159OUG",
+    "biosample": "Homo sapiens activated CD8-positive, alpha-beta memory T cell female adult (33 years) treated with anti-CD3 and anti-CD28 coated beads for 1 hour"
+   },
+   "activated CD8-positive, alpha-beta T cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF731JYB/@@download/ENCFF731JYB.bigBed",
+    "marks": [
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR604PGY",
+    "biosample": "Homo sapiens activated CD8-positive, alpha-beta T cell male adult (21 years) treated with anti-CD3 and anti-CD28 coated beads for 36 hours"
+   },
+   "activated effector memory CD4-positive, alpha-beta T cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF004NUL/@@download/ENCFF004NUL.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR292KJV",
+    "biosample": "Homo sapiens activated effector memory CD4-positive, alpha-beta T cell male adult (38 years) treated with 50 U/mL Interleukin-2 for 16 hours"
+   },
+   "activated gamma-delta T cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF441MYE/@@download/ENCFF441MYE.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR424HOB",
+    "biosample": "Homo sapiens activated gamma-delta T cell female adult (33 years) treated with anti-CD3 and anti-CD28 coated beads for 16 hours, 50 U/mL Interleukin-2 for 16 hours"
+   },
+   "activated naive CD4-positive, alpha-beta T cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF172TXW/@@download/ENCFF172TXW.bigBed",
+    "marks": [
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR010NIP",
+    "biosample": "Homo sapiens activated naive CD4-positive, alpha-beta T cell male adult (43 years) treated with anti-CD3 and anti-CD28 coated beads for 36 hours"
+   },
+   "activated naive CD8-positive, alpha-beta T cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF781OOZ/@@download/ENCFF781OOZ.bigBed",
+    "marks": [
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR604JUH",
+    "biosample": "Homo sapiens activated naive CD8-positive, alpha-beta T cell"
+   },
+   "activated T-cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF489NXN/@@download/ENCFF489NXN.bigBed",
+    "marks": [
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR267JBQ",
+    "biosample": "Homo sapiens activated T-cell female adult (21 years) treated with 50 U/mL Interleukin-2 for 72 hours, anti-CD3 and anti-CD28 coated beads for 72 hours"
+   },
+   "activated T-helper 1 cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF791XXC/@@download/ENCFF791XXC.bigBed",
+    "marks": [
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR632DYN",
+    "biosample": "Homo sapiens activated T-helper 1 cell male adult (35 years) treated with anti-CD3 and anti-CD28 coated beads for 24 hours, 30 ng/mL Interleukin-12 subunit beta for 36 hours, 10 ng/mL Interleukin-2 for 14 days, anti-CD3 and anti-CD28 coated beads for 14 days, 1 μg/mL Interleukin-4 antibody for 36 hours, 30 ng/mL Interleukin-12 subunit alpha for 36 hours"
+   },
+   "activated T-helper 17 cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF759TTO/@@download/ENCFF759TTO.bigBed",
+    "marks": [
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR904PTJ",
+    "biosample": "Homo sapiens activated T-helper 17 cell male adult (50 years) treated with 50 U/mL Interleukin-2 for 72 hours, anti-CD3 and anti-CD28 coated beads for 72 hours"
+   },
+   "activated T-helper 2 cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF888AGP/@@download/ENCFF888AGP.bigBed",
+    "marks": [
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR059RHN",
+    "biosample": "Homo sapiens activated T-helper 2 cell male adult (35 years) treated with 5 μg/mL Interferon-gamma antibody for 36 hours, anti-CD3 and anti-CD28 coated beads for 24 hours, 10 ng/mL Interleukin-2 for 14 days, anti-CD3 and anti-CD28 coated beads for 14 days, 100 ng/mL Interleukin-4 for 36 hours"
+   },
+   "activated T-helper 9 cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF643AKF/@@download/ENCFF643AKF.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR419LTV",
+    "biosample": "Homo sapiens activated T-helper 9 cell female adult (33 years) treated with anti-CD3 and anti-CD28 coated beads for 16 hours, 50 U/mL Interleukin-2 for 16 hours"
+   },
+   "adipocyte": {
+    "url": "https://www.encodeproject.org/files/ENCFF683AYA/@@download/ENCFF683AYA.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR656ORK",
+    "biosample": "Homo sapiens adipocyte"
+   },
+   "adipose tissue": {
+    "url": "https://www.encodeproject.org/files/ENCFF878RUZ/@@download/ENCFF878RUZ.bigBed",
+    "marks": [
+     "H3K27ac"
+    ],
+    "annotation": "ENCSR611JMK",
+    "biosample": "Homo sapiens adipose tissue tissue male adult (34 years)"
+   },
+   "adrenal gland": {
+    "url": "https://www.encodeproject.org/files/ENCFF930GEL/@@download/ENCFF930GEL.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR308UFV",
+    "biosample": "Homo sapiens adrenal gland tissue male adult (54 years)"
+   },
+   "AG04449": {
+    "url": "https://www.encodeproject.org/files/ENCFF944XMM/@@download/ENCFF944XMM.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR250OSD",
+    "biosample": "Homo sapiens AG04449"
+   },
+   "AG04450": {
+    "url": "https://www.encodeproject.org/files/ENCFF525OSI/@@download/ENCFF525OSI.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR995QGV",
+    "biosample": "Homo sapiens AG04450"
+   },
+   "AG08395": {
+    "url": "https://www.encodeproject.org/files/ENCFF653GSI/@@download/ENCFF653GSI.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR503KSA",
+    "biosample": "Homo sapiens AG08395"
+   },
+   "AG08396": {
+    "url": "https://www.encodeproject.org/files/ENCFF316NFQ/@@download/ENCFF316NFQ.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR720EFN",
+    "biosample": "Homo sapiens AG08396"
+   },
+   "AG09309": {
+    "url": "https://www.encodeproject.org/files/ENCFF213DJA/@@download/ENCFF213DJA.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR125TWD",
+    "biosample": "Homo sapiens AG09309"
+   },
+   "AG09319": {
+    "url": "https://www.encodeproject.org/files/ENCFF192JJJ/@@download/ENCFF192JJJ.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR539SYR",
+    "biosample": "Homo sapiens AG09319"
+   },
+   "AG10803": {
+    "url": "https://www.encodeproject.org/files/ENCFF579DJA/@@download/ENCFF579DJA.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR445GLW",
+    "biosample": "Homo sapiens AG10803"
+   },
+   "AG20443": {
+    "url": "https://www.encodeproject.org/files/ENCFF882KGI/@@download/ENCFF882KGI.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR310OVP",
+    "biosample": "Homo sapiens AG20443"
+   },
+   "Ammon's horn": {
+    "url": "https://www.encodeproject.org/files/ENCFF573SZQ/@@download/ENCFF573SZQ.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR269WLO",
+    "biosample": "Homo sapiens Ammon's horn tissue male adult (84 years)"
+   },
+   "amnion": {
+    "url": "https://www.encodeproject.org/files/ENCFF839POW/@@download/ENCFF839POW.bigBed",
+    "marks": [
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR359INT",
+    "biosample": "Homo sapiens amnion tissue male embryo (16 weeks)"
+   },
+   "amniotic epithelial cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF983OKM/@@download/ENCFF983OKM.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR000SGG",
+    "biosample": "Homo sapiens amniotic epithelial cell"
+   },
+   "amniotic stem cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF969IZP/@@download/ENCFF969IZP.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR952HUJ",
+    "biosample": "Homo sapiens amniotic stem cell male embryo (15 weeks)"
+   },
+   "angular gyrus": {
+    "url": "https://www.encodeproject.org/files/ENCFF545NOM/@@download/ENCFF545NOM.bigBed",
+    "marks": [
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR670PCT",
+    "biosample": "Homo sapiens angular gyrus tissue male adult (81 years)"
+   },
+   "aorta": {
+    "url": "https://www.encodeproject.org/files/ENCFF915PCS/@@download/ENCFF915PCS.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR050ANB",
+    "biosample": "Homo sapiens aorta tissue female adult (41 years)"
+   },
+   "ascending aorta": {
+    "url": "https://www.encodeproject.org/files/ENCFF439YKK/@@download/ENCFF439YKK.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR212NYL",
+    "biosample": "Homo sapiens ascending aorta tissue female adult (51 years)"
+   },
+   "astrocyte": {
+    "url": "https://www.encodeproject.org/files/ENCFF878BLR/@@download/ENCFF878BLR.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR021PEA",
+    "biosample": "Homo sapiens astrocyte"
+   },
+   "astrocyte of the cerebellum": {
+    "url": "https://www.encodeproject.org/files/ENCFF597DWM/@@download/ENCFF597DWM.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR507JTO",
+    "biosample": "Homo sapiens astrocyte of the cerebellum"
+   },
+   "astrocyte of the hippocampus": {
+    "url": "https://www.encodeproject.org/files/ENCFF220XIU/@@download/ENCFF220XIU.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR534UHU",
+    "biosample": "Homo sapiens astrocyte of the hippocampus"
+   },
+   "astrocyte of the spinal cord": {
+    "url": "https://www.encodeproject.org/files/ENCFF009NJA/@@download/ENCFF009NJA.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR866DRD",
+    "biosample": "Homo sapiens astrocyte of the spinal cord"
+   },
+   "B cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF072MNU/@@download/ENCFF072MNU.bigBed",
+    "marks": [
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR266CVB",
+    "biosample": "Homo sapiens B cell male adult (22 years)"
+   },
+   "BE2C": {
+    "url": "https://www.encodeproject.org/files/ENCFF396QJA/@@download/ENCFF396QJA.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR934WGK",
+    "biosample": "Homo sapiens BE2C"
+   },
+   "bipolar neuron": {
+    "url": "https://www.encodeproject.org/files/ENCFF756HAZ/@@download/ENCFF756HAZ.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR900NWS",
+    "biosample": "Homo sapiens bipolar neuron originated from GM23338 treated with 0.5 μg/mL doxycycline hyclate for 4 days"
+   },
+   "BJ": {
+    "url": "https://www.encodeproject.org/files/ENCFF998YUX/@@download/ENCFF998YUX.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR151SXB",
+    "biosample": "Homo sapiens BJ"
+   },
+   "body of pancreas": {
+    "url": "https://www.encodeproject.org/files/ENCFF450ITK/@@download/ENCFF450ITK.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR238SRL",
+    "biosample": "Homo sapiens body of pancreas tissue female adult (51 years)"
+   },
+   "brain": {
+    "url": "https://www.encodeproject.org/files/ENCFF003ZIW/@@download/ENCFF003ZIW.bigBed",
+    "marks": [
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR096CPN",
+    "biosample": "Homo sapiens brain organoid, 180 days post differentiation"
+   },
+   "brain microvascular endothelial cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF775SXS/@@download/ENCFF775SXS.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR817EZV",
+    "biosample": "Homo sapiens brain microvascular endothelial cell"
+   },
+   "brain pericyte": {
+    "url": "https://www.encodeproject.org/files/ENCFF925ZVL/@@download/ENCFF925ZVL.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR077YVE",
+    "biosample": "Homo sapiens brain pericyte"
+   },
+   "breast epithelium": {
+    "url": "https://www.encodeproject.org/files/ENCFF521SGI/@@download/ENCFF521SGI.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR845JOV",
+    "biosample": "Homo sapiens breast epithelium tissue female adult (51 years)"
+   },
+   "bronchial epithelial cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF765DNP/@@download/ENCFF765DNP.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR380JEY",
+    "biosample": "Homo sapiens bronchial epithelial cell"
+   },
+   "C4-2B": {
+    "url": "https://www.encodeproject.org/files/ENCFF184DDA/@@download/ENCFF184DDA.bigBed",
+    "marks": [
+     "CTCF",
+     "H3K27ac"
+    ],
+    "annotation": "ENCSR270DBB",
+    "biosample": "Homo sapiens C4-2B"
+   },
+   "C803": {
+    "url": "https://www.encodeproject.org/files/ENCFF913SDW/@@download/ENCFF913SDW.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR547PJM",
+    "biosample": "Homo sapiens C803"
+   },
+   "Caco-2": {
+    "url": "https://www.encodeproject.org/files/ENCFF863LAQ/@@download/ENCFF863LAQ.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR901DUR",
+    "biosample": "Homo sapiens Caco-2"
+   },
+   "Caki2": {
+    "url": "https://www.encodeproject.org/files/ENCFF391IAA/@@download/ENCFF391IAA.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR684JFF",
+    "biosample": "Homo sapiens Caki2"
+   },
+   "Calu3": {
+    "url": "https://www.encodeproject.org/files/ENCFF253PJO/@@download/ENCFF253PJO.bigBed",
+    "marks": [
+     "DNase",
+     "H3K27ac"
+    ],
+    "annotation": "ENCSR315FZD",
+    "biosample": "Homo sapiens Calu3"
+   },
+   "cardiac fibroblast": {
+    "url": "https://www.encodeproject.org/files/ENCFF734ULU/@@download/ENCFF734ULU.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR332CNK",
+    "biosample": "Homo sapiens cardiac fibroblast female adult"
+   },
+   "cardiac muscle cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF343DJV/@@download/ENCFF343DJV.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR890QVX",
+    "biosample": "Homo sapiens cardiac muscle cell originated from RUES2"
+   },
+   "cardiac myoblast": {
+    "url": "https://www.encodeproject.org/files/ENCFF501JEM/@@download/ENCFF501JEM.bigBed",
+    "marks": [
+     "DNase",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR479SYS",
+    "biosample": "Homo sapiens cardiac myoblast originated from H7 treated with 10 ng/mL Bone morphogenetic protein 4 for 9 days, 5 ng/mL Fibroblast growth factor 2 for 9 days, 6 ng/mL Activin A for 9 days"
+   },
+   "cardiac septum": {
+    "url": "https://www.encodeproject.org/files/ENCFF012CFJ/@@download/ENCFF012CFJ.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR682KYE",
+    "biosample": "Homo sapiens cardiac septum tissue female adult (41 years)"
+   },
+   "cardiovascular progenitor cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF821DKO/@@download/ENCFF821DKO.bigBed",
+    "marks": [
+     "DNase",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR020DZS",
+    "biosample": "Homo sapiens cardiovascular progenitor cell originated from H7 treated with 5 ng/mL Fibroblast growth factor 2 for 5 days, 10 ng/mL Bone morphogenetic protein 4 for 5 days, 6 ng/mL Activin A for 5 days"
+   },
+   "caudate nucleus": {
+    "url": "https://www.encodeproject.org/files/ENCFF880VBB/@@download/ENCFF880VBB.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR619WIO",
+    "biosample": "Homo sapiens caudate nucleus tissue male adult (78 years)"
+   },
+   "CD14-positive monocyte": {
+    "url": "https://www.encodeproject.org/files/ENCFF902VJU/@@download/ENCFF902VJU.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR972DQO",
+    "biosample": "Homo sapiens CD14-positive monocyte female"
+   },
+   "CD1c-positive myeloid dendritic cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF363YPD/@@download/ENCFF363YPD.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR734TLD",
+    "biosample": "Homo sapiens CD1c-positive myeloid dendritic cell"
+   },
+   "CD4-positive, alpha-beta memory T cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF244OCT/@@download/ENCFF244OCT.bigBed",
+    "marks": [
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR031QKY",
+    "biosample": "Homo sapiens with multiple sclerosis; CD4-positive, alpha-beta memory T cell"
+   },
+   "CD4-positive, alpha-beta T cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF286YTL/@@download/ENCFF286YTL.bigBed",
+    "marks": [
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR613FXL",
+    "biosample": "Homo sapiens CD4-positive, alpha-beta T cell male adult (21 years)"
+   },
+   "CD4-positive, CD25-positive, alpha-beta regulatory T cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF911SZC/@@download/ENCFF911SZC.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR008EPN",
+    "biosample": "Homo sapiens CD4-positive, CD25-positive, alpha-beta regulatory T cell male adult (56 years)"
+   },
+   "CD8-positive, alpha-beta memory T cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF449XSA/@@download/ENCFF449XSA.bigBed",
+    "marks": [
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR059USS",
+    "biosample": "Homo sapiens CD8-positive, alpha-beta memory T cell male adult (30 years)"
+   },
+   "CD8-positive, alpha-beta T cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF337IOH/@@download/ENCFF337IOH.bigBed",
+    "marks": [
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR345ZIE",
+    "biosample": "Homo sapiens CD8-positive, alpha-beta T cell male adult (21 years)"
+   },
+   "central memory CD4-positive, alpha-beta T cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF354KRM/@@download/ENCFF354KRM.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR096EON",
+    "biosample": "Homo sapiens central memory CD4-positive, alpha-beta T cell male adult (42 years)"
+   },
+   "central memory CD8-positive, alpha-beta T cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF512HAK/@@download/ENCFF512HAK.bigBed",
+    "marks": [
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR019AZQ",
+    "biosample": "Homo sapiens central memory CD8-positive, alpha-beta T cell male adult (36 years)"
+   },
+   "cerebellar cortex": {
+    "url": "https://www.encodeproject.org/files/ENCFF768RML/@@download/ENCFF768RML.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR791GYZ",
+    "biosample": "Homo sapiens cerebellar cortex tissue male adult (78 years) and male adult (84 years)"
+   },
+   "cerebellum": {
+    "url": "https://www.encodeproject.org/files/ENCFF907TTU/@@download/ENCFF907TTU.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR410WEF",
+    "biosample": "Homo sapiens cerebellum tissue male adult (27 years) and male adult (35 years)"
+   },
+   "chondrocyte": {
+    "url": "https://www.encodeproject.org/files/ENCFF036MYJ/@@download/ENCFF036MYJ.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR549LPD",
+    "biosample": "Homo sapiens chondrocyte"
+   },
+   "chorion": {
+    "url": "https://www.encodeproject.org/files/ENCFF477ATO/@@download/ENCFF477ATO.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR842JEQ",
+    "biosample": "Homo sapiens chorion tissue"
+   },
+   "chorionic villus": {
+    "url": "https://www.encodeproject.org/files/ENCFF410JIR/@@download/ENCFF410JIR.bigBed",
+    "marks": [
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR050IRW",
+    "biosample": "Homo sapiens chorionic villus tissue embryo (16 weeks)"
+   },
+   "choroid plexus epithelial cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF870HOU/@@download/ENCFF870HOU.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR573YSU",
+    "biosample": "Homo sapiens choroid plexus epithelial cell"
+   },
+   "cingulate gyrus": {
+    "url": "https://www.encodeproject.org/files/ENCFF274GQH/@@download/ENCFF274GQH.bigBed",
+    "marks": [
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR102GGL",
+    "biosample": "Homo sapiens cingulate gyrus tissue female adult (75 years)"
+   },
+   "CMK": {
+    "url": "https://www.encodeproject.org/files/ENCFF439HBK/@@download/ENCFF439HBK.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR380YQG",
+    "biosample": "Homo sapiens CMK"
+   },
+   "COLO829": {
+    "url": "https://www.encodeproject.org/files/ENCFF271OGD/@@download/ENCFF271OGD.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR023SGK",
+    "biosample": "Homo sapiens COLO829"
+   },
+   "colonic mucosa": {
+    "url": "https://www.encodeproject.org/files/ENCFF168IKE/@@download/ENCFF168IKE.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR515SMI",
+    "biosample": "Homo sapiens colonic mucosa tissue female adult (41 years)"
+   },
+   "common myeloid progenitor, CD34-positive": {
+    "url": "https://www.encodeproject.org/files/ENCFF804HOI/@@download/ENCFF804HOI.bigBed",
+    "marks": [
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR191BTK",
+    "biosample": "Homo sapiens common myeloid progenitor, CD34-positive female adult (27 years)"
+   },
+   "coronary artery": {
+    "url": "https://www.encodeproject.org/files/ENCFF121GCP/@@download/ENCFF121GCP.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR221CYD",
+    "biosample": "Homo sapiens coronary artery tissue female adult (53 years)"
+   },
+   "CWRU1": {
+    "url": "https://www.encodeproject.org/files/ENCFF195SPT/@@download/ENCFF195SPT.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR709SRL",
+    "biosample": "Homo sapiens CWRU1"
+   },
+   "D341Med": {
+    "url": "https://www.encodeproject.org/files/ENCFF751ZPG/@@download/ENCFF751ZPG.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR761NTL",
+    "biosample": "Homo sapiens D341Med"
+   },
+   "D721Med": {
+    "url": "https://www.encodeproject.org/files/ENCFF372MFQ/@@download/ENCFF372MFQ.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase"
+    ],
+    "annotation": "ENCSR046NXH",
+    "biosample": "Homo sapiens D721Med"
+   },
+   "Daoy": {
+    "url": "https://www.encodeproject.org/files/ENCFF794MXK/@@download/ENCFF794MXK.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR442KKE",
+    "biosample": "Homo sapiens Daoy"
+   },
+   "dedifferentiated amniotic fluid mesenchymal stem cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF915AKA/@@download/ENCFF915AKA.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR797IWW",
+    "biosample": "Homo sapiens dedifferentiated amniotic fluid mesenchymal stem cell male embryo (15 weeks)"
+   },
+   "dendritic cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF371VJV/@@download/ENCFF371VJV.bigBed",
+    "marks": [
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR138DDX",
+    "biosample": "Homo sapiens dendritic cell male adult (51 years) treated with 40 ng/mL Interleukin-4 for 4 days, 50 ng/mL granulocyte-macrophage colony-stimulating factor for 4 days"
+   },
+   "dermis blood vessel endothelial cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF668GYE/@@download/ENCFF668GYE.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR048AZV",
+    "biosample": "Homo sapiens dermis blood vessel endothelial cell male newborn"
+   },
+   "dermis microvascular lymphatic vessel endothelial cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF221SKS/@@download/ENCFF221SKS.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR432USO",
+    "biosample": "Homo sapiens dermis microvascular lymphatic vessel endothelial cell female"
+   },
+   "DND-41": {
+    "url": "https://www.encodeproject.org/files/ENCFF851JET/@@download/ENCFF851JET.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR155CHM",
+    "biosample": "Homo sapiens DND-41"
+   },
+   "DOHH2": {
+    "url": "https://www.encodeproject.org/files/ENCFF576DRT/@@download/ENCFF576DRT.bigBed",
+    "marks": [
+     "CTCF",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR618IJR",
+    "biosample": "Homo sapiens DOHH2"
+   },
+   "dorsolateral prefrontal cortex": {
+    "url": "https://www.encodeproject.org/files/ENCFF745HKH/@@download/ENCFF745HKH.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR001JEM",
+    "biosample": "Homo sapiens with Alzheimer's disease; dorsolateral prefrontal cortex tissue female adult (90 or above years)"
+   },
+   "duodenal mucosa": {
+    "url": "https://www.encodeproject.org/files/ENCFF004XXF/@@download/ENCFF004XXF.bigBed",
+    "marks": [
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR931XFR",
+    "biosample": "Homo sapiens duodenal mucosa tissue male adult (59 years)"
+   },
+   "ecto neural progenitor cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF177QHY/@@download/ENCFF177QHY.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR871KMR",
+    "biosample": "Homo sapiens ecto neural progenitor cell originated from H9"
+   },
+   "ectodermal cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF889AOZ/@@download/ENCFF889AOZ.bigBed",
+    "marks": [
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR504PHM",
+    "biosample": "Homo sapiens ectodermal cell originated from HUES64"
+   },
+   "effector CD4-positive, alpha-beta T cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF027ZFG/@@download/ENCFF027ZFG.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR238COC",
+    "biosample": "Homo sapiens effector CD4-positive, alpha-beta T cell male adult (56 years)"
+   },
+   "effector memory CD4-positive, alpha-beta T cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF105DWK/@@download/ENCFF105DWK.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR246PDA",
+    "biosample": "Homo sapiens effector memory CD4-positive, alpha-beta T cell female adult (25 years)"
+   },
+   "effector memory CD8-positive, alpha-beta T cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF853ZWO/@@download/ENCFF853ZWO.bigBed",
+    "marks": [
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR156UNC",
+    "biosample": "Homo sapiens effector memory CD8-positive, alpha-beta T cell male adult (33 years)"
+   },
+   "EH": {
+    "url": "https://www.encodeproject.org/files/ENCFF630DAS/@@download/ENCFF630DAS.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR995SNT",
+    "biosample": "Homo sapiens EH"
+   },
+   "EL": {
+    "url": "https://www.encodeproject.org/files/ENCFF278LYB/@@download/ENCFF278LYB.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR909LIF",
+    "biosample": "Homo sapiens EL"
+   },
+   "ELF-1": {
+    "url": "https://www.encodeproject.org/files/ENCFF150NXC/@@download/ENCFF150NXC.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR582HNQ",
+    "biosample": "Homo sapiens ELF-1"
+   },
+   "ELR": {
+    "url": "https://www.encodeproject.org/files/ENCFF032CZI/@@download/ENCFF032CZI.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR953FVW",
+    "biosample": "Homo sapiens ELR"
+   },
+   "embryonic facial prominence": {
+    "url": "https://www.encodeproject.org/files/ENCFF384KPF/@@download/ENCFF384KPF.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR665OEE",
+    "biosample": "Homo sapiens embryonic facial prominence tissue embryo (53 days) and embryo (58 days)"
+   },
+   "endocrine pancreas": {
+    "url": "https://www.encodeproject.org/files/ENCFF087CPQ/@@download/ENCFF087CPQ.bigBed",
+    "marks": [
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR551ELZ",
+    "biosample": "Homo sapiens endocrine pancreas tissue adult (59 years)"
+   },
+   "endodermal cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF955KWX/@@download/ENCFF955KWX.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR026GRG",
+    "biosample": "Homo sapiens endodermal cell"
+   },
+   "endothelial cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF542XNE/@@download/ENCFF542XNE.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR221DOT",
+    "biosample": "Homo sapiens endothelial cell"
+   },
+   "endothelial cell of umbilical vein": {
+    "url": "https://www.encodeproject.org/files/ENCFF578WOZ/@@download/ENCFF578WOZ.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase"
+    ],
+    "annotation": "ENCSR519CYH",
+    "biosample": "Homo sapiens endothelial cell of umbilical vein newborn"
+   },
+   "epidermal melanocyte": {
+    "url": "https://www.encodeproject.org/files/ENCFF563ILD/@@download/ENCFF563ILD.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR701OJQ",
+    "biosample": "Homo sapiens epidermal melanocyte"
+   },
+   "epithelial cell of esophagus": {
+    "url": "https://www.encodeproject.org/files/ENCFF515YID/@@download/ENCFF515YID.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR288NJX",
+    "biosample": "Homo sapiens epithelial cell of esophagus"
+   },
+   "epithelial cell of prostate": {
+    "url": "https://www.encodeproject.org/files/ENCFF011GMO/@@download/ENCFF011GMO.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR466NQF",
+    "biosample": "Homo sapiens epithelial cell of prostate"
+   },
+   "epithelial cell of proximal tubule": {
+    "url": "https://www.encodeproject.org/files/ENCFF310DHD/@@download/ENCFF310DHD.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR920OSW",
+    "biosample": "Homo sapiens epithelial cell of proximal tubule"
+   },
+   "esophagus": {
+    "url": "https://www.encodeproject.org/files/ENCFF812JCX/@@download/ENCFF812JCX.bigBed",
+    "marks": [
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR055JYR",
+    "biosample": "Homo sapiens esophagus tissue male adult (34 years)"
+   },
+   "esophagus muscularis mucosa": {
+    "url": "https://www.encodeproject.org/files/ENCFF973BNC/@@download/ENCFF973BNC.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR053LQA",
+    "biosample": "Homo sapiens esophagus muscularis mucosa tissue male adult (37 years)"
+   },
+   "esophagus squamous epithelium": {
+    "url": "https://www.encodeproject.org/files/ENCFF316LXH/@@download/ENCFF316LXH.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR881QBC",
+    "biosample": "Homo sapiens esophagus squamous epithelium tissue male adult (37 years)"
+   },
+   "eye": {
+    "url": "https://www.encodeproject.org/files/ENCFF720URU/@@download/ENCFF720URU.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR275KUA",
+    "biosample": "Homo sapiens eye tissue female embryo (76 days)"
+   },
+   "femur": {
+    "url": "https://www.encodeproject.org/files/ENCFF700WPQ/@@download/ENCFF700WPQ.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR816YUF",
+    "biosample": "Homo sapiens femur tissue female embryo (98 days)"
+   },
+   "fibroblast of breast": {
+    "url": "https://www.encodeproject.org/files/ENCFF617OXH/@@download/ENCFF617OXH.bigBed",
+    "marks": [
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR092RZN",
+    "biosample": "Homo sapiens fibroblast of breast female adult (26 years)"
+   },
+   "fibroblast of dermis": {
+    "url": "https://www.encodeproject.org/files/ENCFF494RVW/@@download/ENCFF494RVW.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR852JZY",
+    "biosample": "Homo sapiens fibroblast of dermis female adult"
+   },
+   "fibroblast of gingiva": {
+    "url": "https://www.encodeproject.org/files/ENCFF488BDS/@@download/ENCFF488BDS.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR157CVL",
+    "biosample": "Homo sapiens fibroblast of gingiva"
+   },
+   "fibroblast of lung": {
+    "url": "https://www.encodeproject.org/files/ENCFF017KBU/@@download/ENCFF017KBU.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR293PLD",
+    "biosample": "Homo sapiens fibroblast of lung"
+   },
+   "fibroblast of mammary gland": {
+    "url": "https://www.encodeproject.org/files/ENCFF293KUX/@@download/ENCFF293KUX.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR704XMD",
+    "biosample": "Homo sapiens fibroblast of mammary gland female"
+   },
+   "fibroblast of peridontal ligament": {
+    "url": "https://www.encodeproject.org/files/ENCFF662DRU/@@download/ENCFF662DRU.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR751YVO",
+    "biosample": "Homo sapiens fibroblast of peridontal ligament male"
+   },
+   "fibroblast of pulmonary artery": {
+    "url": "https://www.encodeproject.org/files/ENCFF236SNM/@@download/ENCFF236SNM.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR182KUK",
+    "biosample": "Homo sapiens fibroblast of pulmonary artery"
+   },
+   "fibroblast of skin of abdomen": {
+    "url": "https://www.encodeproject.org/files/ENCFF976YXN/@@download/ENCFF976YXN.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR783IMX",
+    "biosample": "Homo sapiens fibroblast of skin of abdomen male embryo (97 days)"
+   },
+   "fibroblast of skin of back": {
+    "url": "https://www.encodeproject.org/files/ENCFF303CLA/@@download/ENCFF303CLA.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR512UVK",
+    "biosample": "Homo sapiens fibroblast of skin of back male embryo (97 days)"
+   },
+   "fibroblast of skin of left quadriceps": {
+    "url": "https://www.encodeproject.org/files/ENCFF363ATF/@@download/ENCFF363ATF.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR450GDV",
+    "biosample": "Homo sapiens fibroblast of skin of left quadriceps male embryo (97 days)"
+   },
+   "fibroblast of skin of right biceps": {
+    "url": "https://www.encodeproject.org/files/ENCFF858CLZ/@@download/ENCFF858CLZ.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR302NPZ",
+    "biosample": "Homo sapiens fibroblast of skin of right biceps male embryo (97 days)"
+   },
+   "fibroblast of skin of right quadriceps": {
+    "url": "https://www.encodeproject.org/files/ENCFF836ZHE/@@download/ENCFF836ZHE.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR265JDL",
+    "biosample": "Homo sapiens fibroblast of skin of right quadriceps male embryo (97 days)"
+   },
+   "fibroblast of skin of scalp": {
+    "url": "https://www.encodeproject.org/files/ENCFF467FSZ/@@download/ENCFF467FSZ.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR360OQD",
+    "biosample": "Homo sapiens fibroblast of skin of scalp male embryo (97 days)"
+   },
+   "fibroblast of the aortic adventitia": {
+    "url": "https://www.encodeproject.org/files/ENCFF198MFG/@@download/ENCFF198MFG.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR363UFF",
+    "biosample": "Homo sapiens fibroblast of the aortic adventitia female"
+   },
+   "fibroblast of the conjunctiva": {
+    "url": "https://www.encodeproject.org/files/ENCFF889DMZ/@@download/ENCFF889DMZ.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR029XYY",
+    "biosample": "Homo sapiens fibroblast of the conjunctiva"
+   },
+   "fibroblast of upper back skin": {
+    "url": "https://www.encodeproject.org/files/ENCFF503HXE/@@download/ENCFF503HXE.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR185HAL",
+    "biosample": "Homo sapiens fibroblast of upper back skin male embryo (97 days)"
+   },
+   "fibroblast of villous mesenchyme": {
+    "url": "https://www.encodeproject.org/files/ENCFF795DFX/@@download/ENCFF795DFX.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR728BXG",
+    "biosample": "Homo sapiens fibroblast of villous mesenchyme"
+   },
+   "forelimb muscle": {
+    "url": "https://www.encodeproject.org/files/ENCFF532COG/@@download/ENCFF532COG.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR893OJT",
+    "biosample": "Homo sapiens forelimb muscle tissue female embryo (108 days)"
+   },
+   "foreskin fibroblast": {
+    "url": "https://www.encodeproject.org/files/ENCFF368YGZ/@@download/ENCFF368YGZ.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR163KKF",
+    "biosample": "Homo sapiens foreskin fibroblast male newborn"
+   },
+   "foreskin keratinocyte": {
+    "url": "https://www.encodeproject.org/files/ENCFF081GNJ/@@download/ENCFF081GNJ.bigBed",
+    "marks": [
+     "DNase",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR402KWS",
+    "biosample": "Homo sapiens foreskin keratinocyte male newborn"
+   },
+   "foreskin melanocyte": {
+    "url": "https://www.encodeproject.org/files/ENCFF279SPC/@@download/ENCFF279SPC.bigBed",
+    "marks": [
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR848VLT",
+    "biosample": "Homo sapiens foreskin melanocyte male newborn"
+   },
+   "frontal cortex": {
+    "url": "https://www.encodeproject.org/files/ENCFF292GMW/@@download/ENCFF292GMW.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR099CXL",
+    "biosample": "Homo sapiens frontal cortex tissue female adult (67 years) and female adult (80 years)"
+   },
+   "G401": {
+    "url": "https://www.encodeproject.org/files/ENCFF291BJN/@@download/ENCFF291BJN.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR598KBE",
+    "biosample": "Homo sapiens G401"
+   },
+   "gastrocnemius medialis": {
+    "url": "https://www.encodeproject.org/files/ENCFF468CQG/@@download/ENCFF468CQG.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR326MDE",
+    "biosample": "Homo sapiens gastrocnemius medialis tissue male adult (37 years)"
+   },
+   "gastroesophageal sphincter": {
+    "url": "https://www.encodeproject.org/files/ENCFF786JNR/@@download/ENCFF786JNR.bigBed",
+    "marks": [
+     "CTCF",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR440LFK",
+    "biosample": "Homo sapiens gastroesophageal sphincter tissue male adult (37 years)"
+   },
+   "germinal center": {
+    "url": "https://www.encodeproject.org/files/ENCFF592MUV/@@download/ENCFF592MUV.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR672ISG",
+    "biosample": "Homo sapiens germinal center tissue"
+   },
+   "germinal matrix": {
+    "url": "https://www.encodeproject.org/files/ENCFF615TSR/@@download/ENCFF615TSR.bigBed",
+    "marks": [
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR061FDS",
+    "biosample": "Homo sapiens germinal matrix tissue male embryo (20 weeks)"
+   },
+   "globus pallidus": {
+    "url": "https://www.encodeproject.org/files/ENCFF521UOW/@@download/ENCFF521UOW.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR911FTP",
+    "biosample": "Homo sapiens globus pallidus tissue male adult (78 years) and male adult (84 years)"
+   },
+   "glomerular endothelial cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF813RUZ/@@download/ENCFF813RUZ.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR324IDM",
+    "biosample": "Homo sapiens glomerular endothelial cell"
+   },
+   "glomerular visceral epithelial cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF694AZT/@@download/ENCFF694AZT.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR615ZFF",
+    "biosample": "Homo sapiens glomerular visceral epithelial cell child (3 years)"
+   },
+   "glutamatergic neuron": {
+    "url": "https://www.encodeproject.org/files/ENCFF493UQI/@@download/ENCFF493UQI.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR356XIV",
+    "biosample": "Homo sapiens glutamatergic neuron nuclear fraction and unspecified fraction"
+   },
+   "GM03348": {
+    "url": "https://www.encodeproject.org/files/ENCFF412ANK/@@download/ENCFF412ANK.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR494UOZ",
+    "biosample": "Homo sapiens GM03348 genetically modified (insertion) using transduction targeting H. sapiens MYOD1"
+   },
+   "GM04503": {
+    "url": "https://www.encodeproject.org/files/ENCFF909VEL/@@download/ENCFF909VEL.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR215NJL",
+    "biosample": "Homo sapiens GM04503"
+   },
+   "GM04504": {
+    "url": "https://www.encodeproject.org/files/ENCFF690YGM/@@download/ENCFF690YGM.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR520RER",
+    "biosample": "Homo sapiens GM04504"
+   },
+   "GM06990": {
+    "url": "https://www.encodeproject.org/files/ENCFF258VSS/@@download/ENCFF258VSS.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR134NPS",
+    "biosample": "Homo sapiens GM06990"
+   },
+   "GM08714": {
+    "url": "https://www.encodeproject.org/files/ENCFF777GQB/@@download/ENCFF777GQB.bigBed",
+    "marks": [
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR116ECX",
+    "biosample": "Homo sapiens GM08714"
+   },
+   "GM10248": {
+    "url": "https://www.encodeproject.org/files/ENCFF930CJK/@@download/ENCFF930CJK.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase"
+    ],
+    "annotation": "ENCSR398VNF",
+    "biosample": "Homo sapiens GM10248"
+   },
+   "GM10266": {
+    "url": "https://www.encodeproject.org/files/ENCFF307JXW/@@download/ENCFF307JXW.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase"
+    ],
+    "annotation": "ENCSR490EMV",
+    "biosample": "Homo sapiens GM10266"
+   },
+   "GM12801": {
+    "url": "https://www.encodeproject.org/files/ENCFF249PXJ/@@download/ENCFF249PXJ.bigBed",
+    "marks": [
+     "CTCF"
+    ],
+    "annotation": "ENCSR382YAE",
+    "biosample": "Homo sapiens GM12801"
+   },
+   "GM12864": {
+    "url": "https://www.encodeproject.org/files/ENCFF848HHJ/@@download/ENCFF848HHJ.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR625FKH",
+    "biosample": "Homo sapiens GM12864"
+   },
+   "GM12865": {
+    "url": "https://www.encodeproject.org/files/ENCFF116AAZ/@@download/ENCFF116AAZ.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR389ZVF",
+    "biosample": "Homo sapiens GM12865"
+   },
+   "GM12872": {
+    "url": "https://www.encodeproject.org/files/ENCFF512QCS/@@download/ENCFF512QCS.bigBed",
+    "marks": [
+     "CTCF"
+    ],
+    "annotation": "ENCSR436GHD",
+    "biosample": "Homo sapiens GM12872"
+   },
+   "GM12873": {
+    "url": "https://www.encodeproject.org/files/ENCFF549BLW/@@download/ENCFF549BLW.bigBed",
+    "marks": [
+     "CTCF"
+    ],
+    "annotation": "ENCSR824LQM",
+    "biosample": "Homo sapiens GM12873"
+   },
+   "GM12874": {
+    "url": "https://www.encodeproject.org/files/ENCFF466VLC/@@download/ENCFF466VLC.bigBed",
+    "marks": [
+     "CTCF"
+    ],
+    "annotation": "ENCSR402VZY",
+    "biosample": "Homo sapiens GM12874"
+   },
+   "GM12875": {
+    "url": "https://www.encodeproject.org/files/ENCFF741LAD/@@download/ENCFF741LAD.bigBed",
+    "marks": [
+     "CTCF",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR219WWZ",
+    "biosample": "Homo sapiens GM12875"
+   },
+   "GM12878": {
+    "url": "https://www.encodeproject.org/files/ENCFF153VRE/@@download/ENCFF153VRE.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR398LKB",
+    "biosample": "Homo sapiens GM12878"
+   },
+   "GM12891": {
+    "url": "https://www.encodeproject.org/files/ENCFF072AAO/@@download/ENCFF072AAO.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR903NIA",
+    "biosample": "Homo sapiens GM12891"
+   },
+   "GM12892": {
+    "url": "https://www.encodeproject.org/files/ENCFF854XXP/@@download/ENCFF854XXP.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR596DDR",
+    "biosample": "Homo sapiens GM12892"
+   },
+   "GM13976": {
+    "url": "https://www.encodeproject.org/files/ENCFF777YPU/@@download/ENCFF777YPU.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase"
+    ],
+    "annotation": "ENCSR803JZG",
+    "biosample": "Homo sapiens GM13976"
+   },
+   "GM13977": {
+    "url": "https://www.encodeproject.org/files/ENCFF325KHM/@@download/ENCFF325KHM.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase"
+    ],
+    "annotation": "ENCSR979XKT",
+    "biosample": "Homo sapiens GM13977"
+   },
+   "GM18507": {
+    "url": "https://www.encodeproject.org/files/ENCFF279CWQ/@@download/ENCFF279CWQ.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR622MZL",
+    "biosample": "Homo sapiens GM18507"
+   },
+   "GM19238": {
+    "url": "https://www.encodeproject.org/files/ENCFF576IVE/@@download/ENCFF576IVE.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR691IDT",
+    "biosample": "Homo sapiens GM19238"
+   },
+   "GM19239": {
+    "url": "https://www.encodeproject.org/files/ENCFF407REX/@@download/ENCFF407REX.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR969UNK",
+    "biosample": "Homo sapiens GM19239"
+   },
+   "GM19240": {
+    "url": "https://www.encodeproject.org/files/ENCFF519MBU/@@download/ENCFF519MBU.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR444OVU",
+    "biosample": "Homo sapiens GM19240"
+   },
+   "GM20000": {
+    "url": "https://www.encodeproject.org/files/ENCFF180LTJ/@@download/ENCFF180LTJ.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase"
+    ],
+    "annotation": "ENCSR767SNR",
+    "biosample": "Homo sapiens GM20000"
+   },
+   "GM23248": {
+    "url": "https://www.encodeproject.org/files/ENCFF406ZEA/@@download/ENCFF406ZEA.bigBed",
+    "marks": [
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR773VAQ",
+    "biosample": "Homo sapiens GM23248"
+   },
+   "GM23338": {
+    "url": "https://www.encodeproject.org/files/ENCFF546VYF/@@download/ENCFF546VYF.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR312UCR",
+    "biosample": "Homo sapiens GM23338"
+   },
+   "H1": {
+    "url": "https://www.encodeproject.org/files/ENCFF344TMH/@@download/ENCFF344TMH.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR860EVA",
+    "biosample": "Homo sapiens H1"
+   },
+   "H4": {
+    "url": "https://www.encodeproject.org/files/ENCFF247JME/@@download/ENCFF247JME.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR327XUD",
+    "biosample": "Homo sapiens H4"
+   },
+   "H54": {
+    "url": "https://www.encodeproject.org/files/ENCFF639RTX/@@download/ENCFF639RTX.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase"
+    ],
+    "annotation": "ENCSR436TPN",
+    "biosample": "Homo sapiens H54"
+   },
+   "H7": {
+    "url": "https://www.encodeproject.org/files/ENCFF207DQI/@@download/ENCFF207DQI.bigBed",
+    "marks": [
+     "DNase",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR468ZCU",
+    "biosample": "Homo sapiens H7"
+   },
+   "H9": {
+    "url": "https://www.encodeproject.org/files/ENCFF523JLP/@@download/ENCFF523JLP.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR353MML",
+    "biosample": "Homo sapiens H9"
+   },
+   "HAP-1": {
+    "url": "https://www.encodeproject.org/files/ENCFF543ATA/@@download/ENCFF543ATA.bigBed",
+    "marks": [
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR168SQQ",
+    "biosample": "Homo sapiens HAP-1"
+   },
+   "HCEC 1CT": {
+    "url": "https://www.encodeproject.org/files/ENCFF627NPR/@@download/ENCFF627NPR.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR437PBE",
+    "biosample": "Homo sapiens HCEC 1CT"
+   },
+   "HCT116": {
+    "url": "https://www.encodeproject.org/files/ENCFF540JXV/@@download/ENCFF540JXV.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR647UAG",
+    "biosample": "Homo sapiens HCT116"
+   },
+   "head of caudate nucleus": {
+    "url": "https://www.encodeproject.org/files/ENCFF307VRW/@@download/ENCFF307VRW.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR002JSX",
+    "biosample": "Homo sapiens with mild cognitive impairment; head of caudate nucleus tissue female adult (90 or above years)"
+   },
+   "heart": {
+    "url": "https://www.encodeproject.org/files/ENCFF111GMT/@@download/ENCFF111GMT.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR099CMA",
+    "biosample": "Homo sapiens heart tissue female embryo (147 days)"
+   },
+   "heart left ventricle": {
+    "url": "https://www.encodeproject.org/files/ENCFF655KGO/@@download/ENCFF655KGO.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR005ZCW",
+    "biosample": "Homo sapiens heart left ventricle tissue female adult (53 years)"
+   },
+   "heart right ventricle": {
+    "url": "https://www.encodeproject.org/files/ENCFF755LAS/@@download/ENCFF755LAS.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR171OHX",
+    "biosample": "Homo sapiens heart right ventricle tissue female adult (46 years)"
+   },
+   "HEK293": {
+    "url": "https://www.encodeproject.org/files/ENCFF473FCQ/@@download/ENCFF473FCQ.bigBed",
+    "marks": [
+     "CTCF",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR472DMD",
+    "biosample": "Homo sapiens HEK293"
+   },
+   "HEK293T": {
+    "url": "https://www.encodeproject.org/files/ENCFF339SQA/@@download/ENCFF339SQA.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR815PML",
+    "biosample": "Homo sapiens HEK293T"
+   },
+   "HeLa-S3": {
+    "url": "https://www.encodeproject.org/files/ENCFF375LDJ/@@download/ENCFF375LDJ.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR642OII",
+    "biosample": "Homo sapiens HeLa-S3"
+   },
+   "hematopoietic multipotent progenitor cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF784KHN/@@download/ENCFF784KHN.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR102XEG",
+    "biosample": "Homo sapiens hematopoietic multipotent progenitor cell"
+   },
+   "hepatic stellate cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF756ZJB/@@download/ENCFF756ZJB.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR873HXY",
+    "biosample": "Homo sapiens hepatic stellate cell female adult (59 years)"
+   },
+   "hepatocyte": {
+    "url": "https://www.encodeproject.org/files/ENCFF842SHL/@@download/ENCFF842SHL.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR108MZW",
+    "biosample": "Homo sapiens hepatocyte originated from H9"
+   },
+   "HepG2": {
+    "url": "https://www.encodeproject.org/files/ENCFF537STN/@@download/ENCFF537STN.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR399UGX",
+    "biosample": "Homo sapiens HepG2"
+   },
+   "HFF-Myc": {
+    "url": "https://www.encodeproject.org/files/ENCFF904OTU/@@download/ENCFF904OTU.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR833BRT",
+    "biosample": "Homo sapiens HFF-Myc originated from foreskin fibroblast"
+   },
+   "HFFc6": {
+    "url": "https://www.encodeproject.org/files/ENCFF816JHX/@@download/ENCFF816JHX.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR016PWE",
+    "biosample": "Homo sapiens HFFc6"
+   },
+   "hindlimb muscle": {
+    "url": "https://www.encodeproject.org/files/ENCFF437EJW/@@download/ENCFF437EJW.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR245RYN",
+    "biosample": "Homo sapiens hindlimb muscle tissue male embryo (120 days)"
+   },
+   "HK-2": {
+    "url": "https://www.encodeproject.org/files/ENCFF581DFF/@@download/ENCFF581DFF.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR267PVF",
+    "biosample": "Homo sapiens HK-2"
+   },
+   "HL-60": {
+    "url": "https://www.encodeproject.org/files/ENCFF689DSQ/@@download/ENCFF689DSQ.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR745KBE",
+    "biosample": "Homo sapiens HL-60"
+   },
+   "HPDE6-E6E7": {
+    "url": "https://www.encodeproject.org/files/ENCFF004SYP/@@download/ENCFF004SYP.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR645UBP",
+    "biosample": "Homo sapiens HPDE6-E6E7"
+   },
+   "HS-27A": {
+    "url": "https://www.encodeproject.org/files/ENCFF059MAS/@@download/ENCFF059MAS.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR613IHJ",
+    "biosample": "Homo sapiens HS-27A"
+   },
+   "HS-5": {
+    "url": "https://www.encodeproject.org/files/ENCFF123YQP/@@download/ENCFF123YQP.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR468VNE",
+    "biosample": "Homo sapiens HS-5"
+   },
+   "HT-29": {
+    "url": "https://www.encodeproject.org/files/ENCFF380HHD/@@download/ENCFF380HHD.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR597PMS",
+    "biosample": "Homo sapiens HT-29"
+   },
+   "HT1080": {
+    "url": "https://www.encodeproject.org/files/ENCFF264PFX/@@download/ENCFF264PFX.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR322SEB",
+    "biosample": "Homo sapiens HT1080"
+   },
+   "HTR-8/SVneo": {
+    "url": "https://www.encodeproject.org/files/ENCFF527HUI/@@download/ENCFF527HUI.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR962XAX",
+    "biosample": "Homo sapiens HTR-8/SVneo"
+   },
+   "HUES48": {
+    "url": "https://www.encodeproject.org/files/ENCFF660YXM/@@download/ENCFF660YXM.bigBed",
+    "marks": [
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR973ILM",
+    "biosample": "Homo sapiens HUES48"
+   },
+   "HUES6": {
+    "url": "https://www.encodeproject.org/files/ENCFF977DAA/@@download/ENCFF977DAA.bigBed",
+    "marks": [
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR334FFG",
+    "biosample": "Homo sapiens HUES6"
+   },
+   "HUES64": {
+    "url": "https://www.encodeproject.org/files/ENCFF546WPR/@@download/ENCFF546WPR.bigBed",
+    "marks": [
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR526ZRY",
+    "biosample": "Homo sapiens HUES64"
+   },
+   "HuH-7": {
+    "url": "https://www.encodeproject.org/files/ENCFF444UHD/@@download/ENCFF444UHD.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR951JLQ",
+    "biosample": "Homo sapiens HuH-7"
+   },
+   "HuH-7.5": {
+    "url": "https://www.encodeproject.org/files/ENCFF132YAI/@@download/ENCFF132YAI.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR538JYH",
+    "biosample": "Homo sapiens HuH-7.5"
+   },
+   "Human (generic)": {
+    "url": "https://www.encodeproject.org/files/ENCFF217ARC/@@download/ENCFF217ARC.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR800VNX",
+    "biosample": "agnostic candidate Cis-Regulatory Elements for GRCh38"
+   },
+   "IgD-negative memory B cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF971IIO/@@download/ENCFF971IIO.bigBed",
+    "marks": [
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR007ZXT",
+    "biosample": "Homo sapiens with multiple sclerosis; IgD-negative memory B cell"
+   },
+   "immature natural killer cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF962BJO/@@download/ENCFF962BJO.bigBed",
+    "marks": [
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR091EAZ",
+    "biosample": "Homo sapiens immature natural killer cell"
+   },
+   "IMR-90": {
+    "url": "https://www.encodeproject.org/files/ENCFF133SSY/@@download/ENCFF133SSY.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR820CSU",
+    "biosample": "Homo sapiens IMR-90"
+   },
+   "inferior parietal cortex": {
+    "url": "https://www.encodeproject.org/files/ENCFF379SZH/@@download/ENCFF379SZH.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR365KWZ",
+    "biosample": "Homo sapiens inferior parietal cortex tissue male adult (84 years)"
+   },
+   "inflammatory macrophage": {
+    "url": "https://www.encodeproject.org/files/ENCFF250ZOY/@@download/ENCFF250ZOY.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR498KDO",
+    "biosample": "Homo sapiens inflammatory macrophage male adult (40 years)"
+   },
+   "iPS DF 19.11": {
+    "url": "https://www.encodeproject.org/files/ENCFF174QDR/@@download/ENCFF174QDR.bigBed",
+    "marks": [
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR237FDZ",
+    "biosample": "Homo sapiens iPS DF 19.11"
+   },
+   "iPS DF 19.7": {
+    "url": "https://www.encodeproject.org/files/ENCFF851TSE/@@download/ENCFF851TSE.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR981JZM",
+    "biosample": "Homo sapiens iPS DF 19.7"
+   },
+   "iPS DF 4.7": {
+    "url": "https://www.encodeproject.org/files/ENCFF354BZF/@@download/ENCFF354BZF.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR036SPT",
+    "biosample": "Homo sapiens iPS DF 4.7"
+   },
+   "iPS DF 6.9": {
+    "url": "https://www.encodeproject.org/files/ENCFF334FAX/@@download/ENCFF334FAX.bigBed",
+    "marks": [
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR748MOS",
+    "biosample": "Homo sapiens iPS DF 6.9"
+   },
+   "iPS-11a": {
+    "url": "https://www.encodeproject.org/files/ENCFF709VBT/@@download/ENCFF709VBT.bigBed",
+    "marks": [
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR511DKL",
+    "biosample": "Homo sapiens iPS-11a"
+   },
+   "iPS-15b": {
+    "url": "https://www.encodeproject.org/files/ENCFF407DFF/@@download/ENCFF407DFF.bigBed",
+    "marks": [
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR664RYK",
+    "biosample": "Homo sapiens iPS-15b"
+   },
+   "iPS-18a": {
+    "url": "https://www.encodeproject.org/files/ENCFF469ZHS/@@download/ENCFF469ZHS.bigBed",
+    "marks": [
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR465GXJ",
+    "biosample": "Homo sapiens iPS-18a"
+   },
+   "iPS-18c": {
+    "url": "https://www.encodeproject.org/files/ENCFF270GLV/@@download/ENCFF270GLV.bigBed",
+    "marks": [
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR855SFT",
+    "biosample": "Homo sapiens iPS-18c"
+   },
+   "iPS-20b": {
+    "url": "https://www.encodeproject.org/files/ENCFF983THB/@@download/ENCFF983THB.bigBed",
+    "marks": [
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR783TEE",
+    "biosample": "Homo sapiens iPS-20b"
+   },
+   "iPS-NIHi11": {
+    "url": "https://www.encodeproject.org/files/ENCFF442VXA/@@download/ENCFF442VXA.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR749KHX",
+    "biosample": "Homo sapiens iPS-NIHi11 originated from AG20443"
+   },
+   "iPS-NIHi7": {
+    "url": "https://www.encodeproject.org/files/ENCFF758MTK/@@download/ENCFF758MTK.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR134VXH",
+    "biosample": "Homo sapiens iPS-NIHi7 originated from AG08395"
+   },
+   "iris pigment epithelial cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF322WJO/@@download/ENCFF322WJO.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR391SFR",
+    "biosample": "Homo sapiens iris pigment epithelial cell"
+   },
+   "Ishikawa": {
+    "url": "https://www.encodeproject.org/files/ENCFF042UON/@@download/ENCFF042UON.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase"
+    ],
+    "annotation": "ENCSR184WZY",
+    "biosample": "Homo sapiens Ishikawa treated with 0.02% dimethyl sulfoxide for 1 hour"
+   },
+   "islet precursor cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF182CLR/@@download/ENCFF182CLR.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR669XQH",
+    "biosample": "Homo sapiens islet precursor cell"
+   },
+   "Jurkat, Clone E6-1": {
+    "url": "https://www.encodeproject.org/files/ENCFF166OBB/@@download/ENCFF166OBB.bigBed",
+    "marks": [
+     "DNase",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR276GZR",
+    "biosample": "Homo sapiens Jurkat, Clone E6-1"
+   },
+   "K562": {
+    "url": "https://www.encodeproject.org/files/ENCFF144YZB/@@download/ENCFF144YZB.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR913HQX",
+    "biosample": "Homo sapiens K562"
+   },
+   "Karpas-422": {
+    "url": "https://www.encodeproject.org/files/ENCFF362IDH/@@download/ENCFF362IDH.bigBed",
+    "marks": [
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR668TMY",
+    "biosample": "Homo sapiens Karpas-422"
+   },
+   "KBM-7": {
+    "url": "https://www.encodeproject.org/files/ENCFF390YZZ/@@download/ENCFF390YZZ.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR882EZM",
+    "biosample": "Homo sapiens KBM-7"
+   },
+   "keratinocyte": {
+    "url": "https://www.encodeproject.org/files/ENCFF164ZYF/@@download/ENCFF164ZYF.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR173MJK",
+    "biosample": "Homo sapiens keratinocyte female"
+   },
+   "kidney": {
+    "url": "https://www.encodeproject.org/files/ENCFF903OJF/@@download/ENCFF903OJF.bigBed",
+    "marks": [
+     "DNase",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR319NUR",
+    "biosample": "Homo sapiens kidney tissue female embryo (120 days)"
+   },
+   "kidney capillary endothelial cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF420DYV/@@download/ENCFF420DYV.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR024QYC",
+    "biosample": "Homo sapiens kidney capillary endothelial cell female embryo (113 days)"
+   },
+   "kidney epithelial cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF264FRK/@@download/ENCFF264FRK.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR630BIC",
+    "biosample": "Homo sapiens kidney epithelial cell"
+   },
+   "kidney glomerular epithelial cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF363RXV/@@download/ENCFF363RXV.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR600HHJ",
+    "biosample": "Homo sapiens kidney glomerular epithelial cell male adult (43 years) and male adult (62 years)"
+   },
+   "kidney tubule cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF538ESA/@@download/ENCFF538ESA.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR160DST",
+    "biosample": "Homo sapiens kidney tubule cell female adult (80 years) and male adult (62 years)"
+   },
+   "KMS-11": {
+    "url": "https://www.encodeproject.org/files/ENCFF011DJQ/@@download/ENCFF011DJQ.bigBed",
+    "marks": [
+     "CTCF",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR347QRS",
+    "biosample": "Homo sapiens KMS-11"
+   },
+   "KOPT-K1": {
+    "url": "https://www.encodeproject.org/files/ENCFF525VRO/@@download/ENCFF525VRO.bigBed",
+    "marks": [
+     "H3K27ac"
+    ],
+    "annotation": "ENCSR432WDQ",
+    "biosample": "Homo sapiens KOPT-K1"
+   },
+   "L1-S8": {
+    "url": "https://www.encodeproject.org/files/ENCFF279KGR/@@download/ENCFF279KGR.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR810WCR",
+    "biosample": "Homo sapiens L1-S8"
+   },
+   "L1-S8R": {
+    "url": "https://www.encodeproject.org/files/ENCFF169FYM/@@download/ENCFF169FYM.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR401SMI",
+    "biosample": "Homo sapiens L1-S8R"
+   },
+   "large intestine": {
+    "url": "https://www.encodeproject.org/files/ENCFF836NTC/@@download/ENCFF836NTC.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR037JPY",
+    "biosample": "Homo sapiens large intestine tissue male embryo (108 days)"
+   },
+   "layer of hippocampus": {
+    "url": "https://www.encodeproject.org/files/ENCFF909KLE/@@download/ENCFF909KLE.bigBed",
+    "marks": [
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR605KQO",
+    "biosample": "Homo sapiens layer of hippocampus tissue male adult (73 years)"
+   },
+   "left cardiac atrium": {
+    "url": "https://www.encodeproject.org/files/ENCFF364JSJ/@@download/ENCFF364JSJ.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR593SBI",
+    "biosample": "Homo sapiens left cardiac atrium tissue female adult (59 years)"
+   },
+   "left colon": {
+    "url": "https://www.encodeproject.org/files/ENCFF574UDE/@@download/ENCFF574UDE.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR300SKM",
+    "biosample": "Homo sapiens left colon tissue female adult (59 years)"
+   },
+   "left forelimb": {
+    "url": "https://www.encodeproject.org/files/ENCFF028GQV/@@download/ENCFF028GQV.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR566XPM",
+    "biosample": "Homo sapiens left forelimb tissue male embryo (81 days)"
+   },
+   "left hindlimb": {
+    "url": "https://www.encodeproject.org/files/ENCFF092HRV/@@download/ENCFF092HRV.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR092RPG",
+    "biosample": "Homo sapiens left hindlimb tissue male embryo (81 days)"
+   },
+   "left kidney": {
+    "url": "https://www.encodeproject.org/files/ENCFF821SCF/@@download/ENCFF821SCF.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR055YMZ",
+    "biosample": "Homo sapiens left kidney tissue female embryo (110 days)"
+   },
+   "left lobe of liver": {
+    "url": "https://www.encodeproject.org/files/ENCFF618NYI/@@download/ENCFF618NYI.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR381HUL",
+    "biosample": "Homo sapiens left lobe of liver tissue male adult (45 years)"
+   },
+   "left lung": {
+    "url": "https://www.encodeproject.org/files/ENCFF721DOD/@@download/ENCFF721DOD.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR544NKF",
+    "biosample": "Homo sapiens left lung tissue male adult (40 years)"
+   },
+   "left renal cortex interstitium": {
+    "url": "https://www.encodeproject.org/files/ENCFF988AJZ/@@download/ENCFF988AJZ.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR191WJQ",
+    "biosample": "Homo sapiens left renal cortex interstitium tissue male embryo (105 days)"
+   },
+   "left renal pelvis": {
+    "url": "https://www.encodeproject.org/files/ENCFF879SKZ/@@download/ENCFF879SKZ.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR183KLU",
+    "biosample": "Homo sapiens left renal pelvis tissue male embryo (120 days)"
+   },
+   "left ventricle myocardium inferior": {
+    "url": "https://www.encodeproject.org/files/ENCFF665CKZ/@@download/ENCFF665CKZ.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR399CFF",
+    "biosample": "Homo sapiens left ventricle myocardium inferior tissue male adult (60 years)"
+   },
+   "left ventricle myocardium superior": {
+    "url": "https://www.encodeproject.org/files/ENCFF792KMU/@@download/ENCFF792KMU.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR784LKJ",
+    "biosample": "Homo sapiens left ventricle myocardium superior tissue male adult (60 years)"
+   },
+   "LHCN-M2": {
+    "url": "https://www.encodeproject.org/files/ENCFF750VFG/@@download/ENCFF750VFG.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR528REZ",
+    "biosample": "Homo sapiens LHCN-M2"
+   },
+   "limb": {
+    "url": "https://www.encodeproject.org/files/ENCFF647QZX/@@download/ENCFF647QZX.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR104WDB",
+    "biosample": "Homo sapiens limb tissue embryo (53 days) and embryo (56 days)"
+   },
+   "liver": {
+    "url": "https://www.encodeproject.org/files/ENCFF286ICL/@@download/ENCFF286ICL.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR118GCU",
+    "biosample": "Homo sapiens liver tissue embryo (59 days) and embryo (80 days)"
+   },
+   "LNCAP": {
+    "url": "https://www.encodeproject.org/files/ENCFF548VUE/@@download/ENCFF548VUE.bigBed",
+    "marks": [
+     "CTCF"
+    ],
+    "annotation": "ENCSR856JVQ",
+    "biosample": "Homo sapiens LNCAP"
+   },
+   "LNCaP clone FGC": {
+    "url": "https://www.encodeproject.org/files/ENCFF877WHS/@@download/ENCFF877WHS.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR941SRR",
+    "biosample": "Homo sapiens LNCaP clone FGC"
+   },
+   "Loucy": {
+    "url": "https://www.encodeproject.org/files/ENCFF703UNF/@@download/ENCFF703UNF.bigBed",
+    "marks": [
+     "CTCF",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR480LDE",
+    "biosample": "Homo sapiens Loucy"
+   },
+   "LoVo": {
+    "url": "https://www.encodeproject.org/files/ENCFF898YYC/@@download/ENCFF898YYC.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR674RUQ",
+    "biosample": "Homo sapiens LoVo"
+   },
+   "lower leg skin": {
+    "url": "https://www.encodeproject.org/files/ENCFF841GNB/@@download/ENCFF841GNB.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR485PIT",
+    "biosample": "Homo sapiens lower leg skin tissue male adult (37 years)"
+   },
+   "lower lobe of left lung": {
+    "url": "https://www.encodeproject.org/files/ENCFF217WUA/@@download/ENCFF217WUA.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR415SRO",
+    "biosample": "Homo sapiens lower lobe of left lung tissue male adult (60 years)"
+   },
+   "lower lobe of right lung": {
+    "url": "https://www.encodeproject.org/files/ENCFF071RJT/@@download/ENCFF071RJT.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR947JWR",
+    "biosample": "Homo sapiens lower lobe of right lung tissue male adult (60 years)"
+   },
+   "lung": {
+    "url": "https://www.encodeproject.org/files/ENCFF894APW/@@download/ENCFF894APW.bigBed",
+    "marks": [
+     "DNase",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR318OKE",
+    "biosample": "Homo sapiens lung tissue embryo (101 days)"
+   },
+   "lung microvascular endothelial cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF600NZL/@@download/ENCFF600NZL.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR232SOV",
+    "biosample": "Homo sapiens lung microvascular endothelial cell female"
+   },
+   "M059J": {
+    "url": "https://www.encodeproject.org/files/ENCFF089OMF/@@download/ENCFF089OMF.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR659IAI",
+    "biosample": "Homo sapiens M059J"
+   },
+   "mammary epithelial cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF937YFM/@@download/ENCFF937YFM.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR998MGH",
+    "biosample": "Homo sapiens mammary epithelial cell female"
+   },
+   "MCF 10A": {
+    "url": "https://www.encodeproject.org/files/ENCFF921OHE/@@download/ENCFF921OHE.bigBed",
+    "marks": [
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR434LUZ",
+    "biosample": "Homo sapiens MCF 10A"
+   },
+   "MCF-7": {
+    "url": "https://www.encodeproject.org/files/ENCFF923XRV/@@download/ENCFF923XRV.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR891IDS",
+    "biosample": "Homo sapiens MCF-7"
+   },
+   "medulla oblongata": {
+    "url": "https://www.encodeproject.org/files/ENCFF263JXM/@@download/ENCFF263JXM.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR979DEH",
+    "biosample": "Homo sapiens medulla oblongata tissue male adult (78 years) and male adult (84 years)"
+   },
+   "memory B cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF786QDD/@@download/ENCFF786QDD.bigBed",
+    "marks": [
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR429NPK",
+    "biosample": "Homo sapiens memory B cell male adult (40 years)"
+   },
+   "mesenchymal stem cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF984ACS/@@download/ENCFF984ACS.bigBed",
+    "marks": [
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR892RFD",
+    "biosample": "Homo sapiens mesenchymal stem cell originated from H1"
+   },
+   "mesendoderm": {
+    "url": "https://www.encodeproject.org/files/ENCFF459QYP/@@download/ENCFF459QYP.bigBed",
+    "marks": [
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR703DFF",
+    "biosample": "Homo sapiens mesendoderm originated from H1"
+   },
+   "mesenteric fat pad": {
+    "url": "https://www.encodeproject.org/files/ENCFF710NUA/@@download/ENCFF710NUA.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR452LBS",
+    "biosample": "Homo sapiens mesenteric fat pad tissue female adult (59 years)"
+   },
+   "mesodermal cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF569XTN/@@download/ENCFF569XTN.bigBed",
+    "marks": [
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR263GLC",
+    "biosample": "Homo sapiens mesodermal cell originated from HUES64"
+   },
+   "mesothelial cell of epicardium": {
+    "url": "https://www.encodeproject.org/files/ENCFF594SFZ/@@download/ENCFF594SFZ.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR404FQU",
+    "biosample": "Homo sapiens mesothelial cell of epicardium"
+   },
+   "MG63": {
+    "url": "https://www.encodeproject.org/files/ENCFF540HYA/@@download/ENCFF540HYA.bigBed",
+    "marks": [
+     "DNase",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR064GWD",
+    "biosample": "Homo sapiens MG63"
+   },
+   "mid-neurogenesis radial glial cells": {
+    "url": "https://www.encodeproject.org/files/ENCFF466GQS/@@download/ENCFF466GQS.bigBed",
+    "marks": [
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR319NKU",
+    "biosample": "Homo sapiens mid-neurogenesis radial glial cells stably expressing HES5 originated from H9"
+   },
+   "midbrain": {
+    "url": "https://www.encodeproject.org/files/ENCFF605RSM/@@download/ENCFF605RSM.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR479LGC",
+    "biosample": "Homo sapiens midbrain tissue male adult (78 years) and male adult (84 years)"
+   },
+   "middle frontal gyrus": {
+    "url": "https://www.encodeproject.org/files/ENCFF871EOX/@@download/ENCFF871EOX.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR791FCR",
+    "biosample": "Homo sapiens middle frontal gyrus tissue male adult (78 years)"
+   },
+   "MM.1S": {
+    "url": "https://www.encodeproject.org/files/ENCFF884QJG/@@download/ENCFF884QJG.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR633JZQ",
+    "biosample": "Homo sapiens MM.1S"
+   },
+   "mononuclear cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF204JJF/@@download/ENCFF204JJF.bigBed",
+    "marks": [
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR415GWL",
+    "biosample": "Homo sapiens mononuclear cell male"
+   },
+   "motor neuron": {
+    "url": "https://www.encodeproject.org/files/ENCFF496NCU/@@download/ENCFF496NCU.bigBed",
+    "marks": [
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR006LAQ",
+    "biosample": "Homo sapiens from a donor with amyotrophic lateral sclerosis; motor neuron"
+   },
+   "mucosa of descending colon": {
+    "url": "https://www.encodeproject.org/files/ENCFF969ECB/@@download/ENCFF969ECB.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR345QLA",
+    "biosample": "Homo sapiens mucosa of descending colon tissue male adult (40 years)"
+   },
+   "mucosa of gallbladder": {
+    "url": "https://www.encodeproject.org/files/ENCFF864BMG/@@download/ENCFF864BMG.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR123GBL",
+    "biosample": "Homo sapiens mucosa of gallbladder tissue female child (16 years)"
+   },
+   "mucosa of rectum": {
+    "url": "https://www.encodeproject.org/files/ENCFF452AJK/@@download/ENCFF452AJK.bigBed",
+    "marks": [
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR165LXS",
+    "biosample": "Homo sapiens mucosa of rectum tissue female adult (61 years)"
+   },
+   "mucosa of stomach": {
+    "url": "https://www.encodeproject.org/files/ENCFF485UHZ/@@download/ENCFF485UHZ.bigBed",
+    "marks": [
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR519OGP",
+    "biosample": "Homo sapiens mucosa of stomach tissue male adult (59 years)"
+   },
+   "muscle layer of colon": {
+    "url": "https://www.encodeproject.org/files/ENCFF406ZQP/@@download/ENCFF406ZQP.bigBed",
+    "marks": [
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR233VFM",
+    "biosample": "Homo sapiens muscle layer of colon tissue female adult (56 years)"
+   },
+   "muscle layer of duodenum": {
+    "url": "https://www.encodeproject.org/files/ENCFF159LIL/@@download/ENCFF159LIL.bigBed",
+    "marks": [
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR708HCB",
+    "biosample": "Homo sapiens muscle layer of duodenum tissue male adult (59 years)"
+   },
+   "muscle of arm": {
+    "url": "https://www.encodeproject.org/files/ENCFF218NYB/@@download/ENCFF218NYB.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR030VUV",
+    "biosample": "Homo sapiens muscle of arm tissue male embryo (97 days)"
+   },
+   "muscle of back": {
+    "url": "https://www.encodeproject.org/files/ENCFF461JUF/@@download/ENCFF461JUF.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR028ZQS",
+    "biosample": "Homo sapiens muscle of back tissue male embryo (91 days)"
+   },
+   "muscle of leg": {
+    "url": "https://www.encodeproject.org/files/ENCFF967URX/@@download/ENCFF967URX.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR035ELB",
+    "biosample": "Homo sapiens muscle of leg tissue female embryo (113 days)"
+   },
+   "muscle of trunk": {
+    "url": "https://www.encodeproject.org/files/ENCFF326DAK/@@download/ENCFF326DAK.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR225IYH",
+    "biosample": "Homo sapiens muscle of trunk tissue female embryo (121 days)"
+   },
+   "myocyte": {
+    "url": "https://www.encodeproject.org/files/ENCFF631NYB/@@download/ENCFF631NYB.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR632CLT",
+    "biosample": "Homo sapiens myocyte originated from LHCN-M2"
+   },
+   "myoepithelial cell of mammary gland": {
+    "url": "https://www.encodeproject.org/files/ENCFF616JQB/@@download/ENCFF616JQB.bigBed",
+    "marks": [
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR246JCO",
+    "biosample": "Homo sapiens myoepithelial cell of mammary gland female adult (33 years)"
+   },
+   "myotube": {
+    "url": "https://www.encodeproject.org/files/ENCFF092GQI/@@download/ENCFF092GQI.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR725WYV",
+    "biosample": "Homo sapiens myotube originated from skeletal muscle myoblast"
+   },
+   "naive B cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF132DWZ/@@download/ENCFF132DWZ.bigBed",
+    "marks": [
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR089ANT",
+    "biosample": "Homo sapiens naive B cell"
+   },
+   "naive thymus-derived CD4-positive, alpha-beta T cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF728CXV/@@download/ENCFF728CXV.bigBed",
+    "marks": [
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR086RDA",
+    "biosample": "Homo sapiens naive thymus-derived CD4-positive, alpha-beta T cell male adult (35 years)"
+   },
+   "naive thymus-derived CD8-positive, alpha-beta T cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF062DKE/@@download/ENCFF062DKE.bigBed",
+    "marks": [
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR712TAT",
+    "biosample": "Homo sapiens naive thymus-derived CD8-positive, alpha-beta T cell male adult (33 years)"
+   },
+   "NAMALWA": {
+    "url": "https://www.encodeproject.org/files/ENCFF147DOJ/@@download/ENCFF147DOJ.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR263UXP",
+    "biosample": "Homo sapiens NAMALWA"
+   },
+   "natural killer cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF822BAY/@@download/ENCFF822BAY.bigBed",
+    "marks": [
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR181OFG",
+    "biosample": "Homo sapiens natural killer cell male adult (37 years)"
+   },
+   "NB4": {
+    "url": "https://www.encodeproject.org/files/ENCFF532YAE/@@download/ENCFF532YAE.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR639BOB",
+    "biosample": "Homo sapiens NB4"
+   },
+   "NCI-H226": {
+    "url": "https://www.encodeproject.org/files/ENCFF685XVZ/@@download/ENCFF685XVZ.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR168JLR",
+    "biosample": "Homo sapiens NCI-H226"
+   },
+   "NCI-H460": {
+    "url": "https://www.encodeproject.org/files/ENCFF514XTU/@@download/ENCFF514XTU.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR250FVO",
+    "biosample": "Homo sapiens NCI-H460"
+   },
+   "NCI-H929": {
+    "url": "https://www.encodeproject.org/files/ENCFF801UHF/@@download/ENCFF801UHF.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR108PIH",
+    "biosample": "Homo sapiens NCI-H929"
+   },
+   "nephron": {
+    "url": "https://www.encodeproject.org/files/ENCFF234HQJ/@@download/ENCFF234HQJ.bigBed",
+    "marks": [
+     "CTCF",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR134UZP",
+    "biosample": "Homo sapiens nephron organoid, 35 days post differentiation"
+   },
+   "nephron progenitor cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF332RQW/@@download/ENCFF332RQW.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR825WFY",
+    "biosample": "Homo sapiens nephron progenitor cell"
+   },
+   "neural cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF942UFY/@@download/ENCFF942UFY.bigBed",
+    "marks": [
+     "CTCF",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR695FTR",
+    "biosample": "Homo sapiens neural cell originated from H1"
+   },
+   "neural crest cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF912FWZ/@@download/ENCFF912FWZ.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR681IUZ",
+    "biosample": "Homo sapiens neural crest cell"
+   },
+   "neural progenitor cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF389UGU/@@download/ENCFF389UGU.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR282EFJ",
+    "biosample": "Homo sapiens neural progenitor cell originated from H9"
+   },
+   "neuroepithelial stem cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF436GES/@@download/ENCFF436GES.bigBed",
+    "marks": [
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR999UQA",
+    "biosample": "Homo sapiens neuroepithelial stem cell stably expressing HES5 originated from H9"
+   },
+   "neuron": {
+    "url": "https://www.encodeproject.org/files/ENCFF985JXL/@@download/ENCFF985JXL.bigBed",
+    "marks": [
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR518AHM",
+    "biosample": "Homo sapiens neuron originated from H9"
+   },
+   "neuronal stem cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF686ALH/@@download/ENCFF686ALH.bigBed",
+    "marks": [
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR620VVH",
+    "biosample": "Homo sapiens neuronal stem cell originated from H1"
+   },
+   "neurosphere": {
+    "url": "https://www.encodeproject.org/files/ENCFF533DPL/@@download/ENCFF533DPL.bigBed",
+    "marks": [
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR955SHV",
+    "biosample": "Homo sapiens neurosphere embryo (15 weeks) originated from ganglionic eminence"
+   },
+   "neutrophil": {
+    "url": "https://www.encodeproject.org/files/ENCFF648RCL/@@download/ENCFF648RCL.bigBed",
+    "marks": [
+     "CTCF",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR194XXJ",
+    "biosample": "Homo sapiens neutrophil"
+   },
+   "non-pigmented ciliary epithelial cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF034GKR/@@download/ENCFF034GKR.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR444OBG",
+    "biosample": "Homo sapiens non-pigmented ciliary epithelial cell"
+   },
+   "NT2/D1": {
+    "url": "https://www.encodeproject.org/files/ENCFF732XQE/@@download/ENCFF732XQE.bigBed",
+    "marks": [
+     "DNase",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR334THB",
+    "biosample": "Homo sapiens NT2/D1"
+   },
+   "occipital lobe": {
+    "url": "https://www.encodeproject.org/files/ENCFF598GQS/@@download/ENCFF598GQS.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR096QEL",
+    "biosample": "Homo sapiens occipital lobe tissue male adult (84 years)"
+   },
+   "OCI-LY1": {
+    "url": "https://www.encodeproject.org/files/ENCFF720OKI/@@download/ENCFF720OKI.bigBed",
+    "marks": [
+     "CTCF",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR295QIH",
+    "biosample": "Homo sapiens OCI-LY1"
+   },
+   "OCI-LY3": {
+    "url": "https://www.encodeproject.org/files/ENCFF313NAV/@@download/ENCFF313NAV.bigBed",
+    "marks": [
+     "CTCF",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR341KHB",
+    "biosample": "Homo sapiens OCI-LY3"
+   },
+   "OCI-LY7": {
+    "url": "https://www.encodeproject.org/files/ENCFF185DWZ/@@download/ENCFF185DWZ.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR292RCB",
+    "biosample": "Homo sapiens OCI-LY7"
+   },
+   "omental fat pad": {
+    "url": "https://www.encodeproject.org/files/ENCFF727LMB/@@download/ENCFF727LMB.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase"
+    ],
+    "annotation": "ENCSR227JXB",
+    "biosample": "Homo sapiens omental fat pad tissue female adult (51 years)"
+   },
+   "osteoblast": {
+    "url": "https://www.encodeproject.org/files/ENCFF579FMV/@@download/ENCFF579FMV.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K27ac"
+    ],
+    "annotation": "ENCSR594IRP",
+    "biosample": "Homo sapiens osteoblast"
+   },
+   "osteocyte": {
+    "url": "https://www.encodeproject.org/files/ENCFF783REX/@@download/ENCFF783REX.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR520HPY",
+    "biosample": "Homo sapiens osteocyte"
+   },
+   "ovary": {
+    "url": "https://www.encodeproject.org/files/ENCFF668GXJ/@@download/ENCFF668GXJ.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K27ac"
+    ],
+    "annotation": "ENCSR211MQO",
+    "biosample": "Homo sapiens ovary tissue female adult (51 years)"
+   },
+   "Panc1": {
+    "url": "https://www.encodeproject.org/files/ENCFF861MWJ/@@download/ENCFF861MWJ.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR308YDK",
+    "biosample": "Homo sapiens Panc1"
+   },
+   "pancreas": {
+    "url": "https://www.encodeproject.org/files/ENCFF966LXG/@@download/ENCFF966LXG.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR486WWG",
+    "biosample": "Homo sapiens pancreas tissue female adult (41 years)"
+   },
+   "parathyroid adenoma": {
+    "url": "https://www.encodeproject.org/files/ENCFF622NOH/@@download/ENCFF622NOH.bigBed",
+    "marks": [
+     "CTCF",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR519CLY",
+    "biosample": "Homo sapiens parathyroid adenoma tissue male adult (62 years)"
+   },
+   "PC-3": {
+    "url": "https://www.encodeproject.org/files/ENCFF490RRI/@@download/ENCFF490RRI.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR912HXU",
+    "biosample": "Homo sapiens PC-3"
+   },
+   "PC-9": {
+    "url": "https://www.encodeproject.org/files/ENCFF572GRW/@@download/ENCFF572GRW.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR757TAV",
+    "biosample": "Homo sapiens PC-9"
+   },
+   "peripheral blood mononuclear cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF192KLA/@@download/ENCFF192KLA.bigBed",
+    "marks": [
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR230GVY",
+    "biosample": "Homo sapiens peripheral blood mononuclear cell male adult (39 years)"
+   },
+   "Peyer's patch": {
+    "url": "https://www.encodeproject.org/files/ENCFF514LNH/@@download/ENCFF514LNH.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR131MNT",
+    "biosample": "Homo sapiens Peyer's patch tissue male adult (37 years)"
+   },
+   "placenta": {
+    "url": "https://www.encodeproject.org/files/ENCFF638KLV/@@download/ENCFF638KLV.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR012AYD",
+    "biosample": "Homo sapiens placenta tissue female embryo (101 days) and male embryo (105 days)"
+   },
+   "placental basal plate": {
+    "url": "https://www.encodeproject.org/files/ENCFF660ICC/@@download/ENCFF660ICC.bigBed",
+    "marks": [
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR766KWI",
+    "biosample": "Homo sapiens placental basal plate tissue male embryo (38 weeks)"
+   },
+   "pons": {
+    "url": "https://www.encodeproject.org/files/ENCFF905YXA/@@download/ENCFF905YXA.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR587SIY",
+    "biosample": "Homo sapiens pons tissue male adult (78 years)"
+   },
+   "posterior cingulate gyrus": {
+    "url": "https://www.encodeproject.org/files/ENCFF992FZM/@@download/ENCFF992FZM.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR002KHK",
+    "biosample": "Homo sapiens with Alzheimer's disease; posterior cingulate gyrus tissue female adult (90 or above years)"
+   },
+   "posterior vena cava": {
+    "url": "https://www.encodeproject.org/files/ENCFF784VYI/@@download/ENCFF784VYI.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR696TVG",
+    "biosample": "Homo sapiens posterior vena cava tissue female adult (47 years)"
+   },
+   "progenitor cell of endocrine pancreas": {
+    "url": "https://www.encodeproject.org/files/ENCFF501OMD/@@download/ENCFF501OMD.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR084YIL",
+    "biosample": "Homo sapiens progenitor cell of endocrine pancreas"
+   },
+   "prostate gland": {
+    "url": "https://www.encodeproject.org/files/ENCFF729PJD/@@download/ENCFF729PJD.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR045GTX",
+    "biosample": "Homo sapiens prostate gland tissue male adult (37 years)"
+   },
+   "psoas muscle": {
+    "url": "https://www.encodeproject.org/files/ENCFF929FXX/@@download/ENCFF929FXX.bigBed",
+    "marks": [
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR010QXH",
+    "biosample": "Homo sapiens psoas muscle tissue male child (3 years)"
+   },
+   "pulmonary artery endothelial cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF464AHK/@@download/ENCFF464AHK.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR279FSZ",
+    "biosample": "Homo sapiens pulmonary artery endothelial cell female"
+   },
+   "putamen": {
+    "url": "https://www.encodeproject.org/files/ENCFF564RRC/@@download/ENCFF564RRC.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR662HRJ",
+    "biosample": "Homo sapiens putamen tissue male adult (78 years)"
+   },
+   "radial glial cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF012WGR/@@download/ENCFF012WGR.bigBed",
+    "marks": [
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR492RHU",
+    "biosample": "Homo sapiens radial glial cell stably expressing HES5 originated from H9"
+   },
+   "RCC": {
+    "url": "https://www.encodeproject.org/files/ENCFF338XDI/@@download/ENCFF338XDI.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR339AVL",
+    "biosample": "Homo sapiens RCC"
+   },
+   "RCC 7860": {
+    "url": "https://www.encodeproject.org/files/ENCFF526VKK/@@download/ENCFF526VKK.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR232PQS",
+    "biosample": "Homo sapiens RCC 7860"
+   },
+   "rectal smooth muscle tissue": {
+    "url": "https://www.encodeproject.org/files/ENCFF851RCW/@@download/ENCFF851RCW.bigBed",
+    "marks": [
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR523HNN",
+    "biosample": "Homo sapiens rectal smooth muscle tissue tissue female adult (50 years)"
+   },
+   "renal cortex interstitium": {
+    "url": "https://www.encodeproject.org/files/ENCFF469SMJ/@@download/ENCFF469SMJ.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR046WOI",
+    "biosample": "Homo sapiens renal cortex interstitium tissue male embryo (91 days)"
+   },
+   "renal cortical epithelial cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF044IEC/@@download/ENCFF044IEC.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR335CRA",
+    "biosample": "Homo sapiens renal cortical epithelial cell"
+   },
+   "renal pelvis": {
+    "url": "https://www.encodeproject.org/files/ENCFF922DYS/@@download/ENCFF922DYS.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR044ILS",
+    "biosample": "Homo sapiens renal pelvis tissue male embryo (91 days)"
+   },
+   "retina": {
+    "url": "https://www.encodeproject.org/files/ENCFF041ARO/@@download/ENCFF041ARO.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR114PAZ",
+    "biosample": "Homo sapiens retina tissue female embryo (89 days)"
+   },
+   "retinal pigment epithelial cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF002VLN/@@download/ENCFF002VLN.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR774IZZ",
+    "biosample": "Homo sapiens retinal pigment epithelial cell"
+   },
+   "right atrium auricular region": {
+    "url": "https://www.encodeproject.org/files/ENCFF955JNK/@@download/ENCFF955JNK.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR851XWB",
+    "biosample": "Homo sapiens right atrium auricular region tissue female adult (51 years)"
+   },
+   "right cardiac atrium": {
+    "url": "https://www.encodeproject.org/files/ENCFF496WXU/@@download/ENCFF496WXU.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR279WRL",
+    "biosample": "Homo sapiens right cardiac atrium tissue female adult (46 years)"
+   },
+   "right forelimb": {
+    "url": "https://www.encodeproject.org/files/ENCFF931XLV/@@download/ENCFF931XLV.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR334TNK",
+    "biosample": "Homo sapiens right forelimb tissue male embryo (81 days)"
+   },
+   "right hindlimb": {
+    "url": "https://www.encodeproject.org/files/ENCFF179MRE/@@download/ENCFF179MRE.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR695BFZ",
+    "biosample": "Homo sapiens right hindlimb tissue male embryo (81 days)"
+   },
+   "right kidney": {
+    "url": "https://www.encodeproject.org/files/ENCFF637IPR/@@download/ENCFF637IPR.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR142LJA",
+    "biosample": "Homo sapiens right kidney tissue male embryo (91 days)"
+   },
+   "right lobe of liver": {
+    "url": "https://www.encodeproject.org/files/ENCFF337DOM/@@download/ENCFF337DOM.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR311SUG",
+    "biosample": "Homo sapiens right lobe of liver tissue female adult (53 years)"
+   },
+   "right lung": {
+    "url": "https://www.encodeproject.org/files/ENCFF567BZY/@@download/ENCFF567BZY.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR021UMW",
+    "biosample": "Homo sapiens right lung tissue female embryo (105 days)"
+   },
+   "right renal cortex interstitium": {
+    "url": "https://www.encodeproject.org/files/ENCFF559ENQ/@@download/ENCFF559ENQ.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR294QQC",
+    "biosample": "Homo sapiens right renal cortex interstitium tissue male embryo (120 days)"
+   },
+   "right renal pelvis": {
+    "url": "https://www.encodeproject.org/files/ENCFF611PMD/@@download/ENCFF611PMD.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR087OPW",
+    "biosample": "Homo sapiens right renal pelvis tissue male embryo (120 days)"
+   },
+   "Right ventricle myocardium inferior": {
+    "url": "https://www.encodeproject.org/files/ENCFF994NNI/@@download/ENCFF994NNI.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR282QCT",
+    "biosample": "Homo sapiens Right ventricle myocardium inferior tissue male adult (60 years)"
+   },
+   "Right ventricle myocardium superior": {
+    "url": "https://www.encodeproject.org/files/ENCFF102JUM/@@download/ENCFF102JUM.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR306VNN",
+    "biosample": "Homo sapiens Right ventricle myocardium superior tissue male adult (60 years)"
+   },
+   "RKO": {
+    "url": "https://www.encodeproject.org/files/ENCFF880VVO/@@download/ENCFF880VVO.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR092JUW",
+    "biosample": "Homo sapiens RKO"
+   },
+   "RPMI7951": {
+    "url": "https://www.encodeproject.org/files/ENCFF707IXO/@@download/ENCFF707IXO.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR628XAR",
+    "biosample": "Homo sapiens RPMI7951"
+   },
+   "RPMI8226": {
+    "url": "https://www.encodeproject.org/files/ENCFF357GOP/@@download/ENCFF357GOP.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR585DUY",
+    "biosample": "Homo sapiens RPMI8226"
+   },
+   "RWPE1": {
+    "url": "https://www.encodeproject.org/files/ENCFF936EEI/@@download/ENCFF936EEI.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K27ac"
+    ],
+    "annotation": "ENCSR603OCY",
+    "biosample": "Homo sapiens RWPE1"
+   },
+   "RWPE2": {
+    "url": "https://www.encodeproject.org/files/ENCFF521UVP/@@download/ENCFF521UVP.bigBed",
+    "marks": [
+     "DNase",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR025NSB",
+    "biosample": "Homo sapiens RWPE2"
+   },
+   "sciatic nerve": {
+    "url": "https://www.encodeproject.org/files/ENCFF223NXO/@@download/ENCFF223NXO.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR123MQZ",
+    "biosample": "Homo sapiens sciatic nerve tissue female adult (41 years)"
+   },
+   "sigmoid colon": {
+    "url": "https://www.encodeproject.org/files/ENCFF484QET/@@download/ENCFF484QET.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR395MSR",
+    "biosample": "Homo sapiens sigmoid colon tissue female adult (53 years)"
+   },
+   "SJCRH30": {
+    "url": "https://www.encodeproject.org/files/ENCFF020JUQ/@@download/ENCFF020JUQ.bigBed",
+    "marks": [
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR604NGL",
+    "biosample": "Homo sapiens SJCRH30"
+   },
+   "SJSA1": {
+    "url": "https://www.encodeproject.org/files/ENCFF976OPC/@@download/ENCFF976OPC.bigBed",
+    "marks": [
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR315YMN",
+    "biosample": "Homo sapiens SJSA1"
+   },
+   "SK-MEL-5": {
+    "url": "https://www.encodeproject.org/files/ENCFF183FDR/@@download/ENCFF183FDR.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR765VUX",
+    "biosample": "Homo sapiens SK-MEL-5"
+   },
+   "SK-N-DZ": {
+    "url": "https://www.encodeproject.org/files/ENCFF410PYQ/@@download/ENCFF410PYQ.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR126KDG",
+    "biosample": "Homo sapiens SK-N-DZ"
+   },
+   "SK-N-MC": {
+    "url": "https://www.encodeproject.org/files/ENCFF944XHM/@@download/ENCFF944XHM.bigBed",
+    "marks": [
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR221HXM",
+    "biosample": "Homo sapiens SK-N-MC"
+   },
+   "SK-N-SH": {
+    "url": "https://www.encodeproject.org/files/ENCFF445JHD/@@download/ENCFF445JHD.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR158XCU",
+    "biosample": "Homo sapiens SK-N-SH"
+   },
+   "skeletal muscle cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF307ESC/@@download/ENCFF307ESC.bigBed",
+    "marks": [
+     "DNase",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR051ULF",
+    "biosample": "Homo sapiens skeletal muscle cell"
+   },
+   "skeletal muscle myoblast": {
+    "url": "https://www.encodeproject.org/files/ENCFF378PZJ/@@download/ENCFF378PZJ.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR744ZFG",
+    "biosample": "Homo sapiens skeletal muscle myoblast"
+   },
+   "skeletal muscle satellite cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF989ZVT/@@download/ENCFF989ZVT.bigBed",
+    "marks": [
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR785IOY",
+    "biosample": "Homo sapiens skeletal muscle satellite cell female adult originated from mesodermal cell"
+   },
+   "skeletal muscle tissue": {
+    "url": "https://www.encodeproject.org/files/ENCFF168IAC/@@download/ENCFF168IAC.bigBed",
+    "marks": [
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR070DRG",
+    "biosample": "Homo sapiens skeletal muscle tissue tissue female adult (72 years)"
+   },
+   "skin epidermis": {
+    "url": "https://www.encodeproject.org/files/ENCFF595SGJ/@@download/ENCFF595SGJ.bigBed",
+    "marks": [
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR213GYP",
+    "biosample": "Homo sapiens with basal cell carcinoma; skin epidermis tissue male adult (77 years)"
+   },
+   "skin of body": {
+    "url": "https://www.encodeproject.org/files/ENCFF124KSW/@@download/ENCFF124KSW.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR637PYL",
+    "biosample": "Homo sapiens skin of body tissue female embryo (82 days)"
+   },
+   "small intestine": {
+    "url": "https://www.encodeproject.org/files/ENCFF379GRG/@@download/ENCFF379GRG.bigBed",
+    "marks": [
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR626QJB",
+    "biosample": "Homo sapiens small intestine tissue male adult (34 years)"
+   },
+   "smooth muscle cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF527YNE/@@download/ENCFF527YNE.bigBed",
+    "marks": [
+     "CTCF",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR204ISP",
+    "biosample": "Homo sapiens smooth muscle cell originated from H9"
+   },
+   "smooth muscle cell of the brain vasculature": {
+    "url": "https://www.encodeproject.org/files/ENCFF493HXD/@@download/ENCFF493HXD.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR279ZBF",
+    "biosample": "Homo sapiens smooth muscle cell of the brain vasculature female"
+   },
+   "spinal cord": {
+    "url": "https://www.encodeproject.org/files/ENCFF435QEN/@@download/ENCFF435QEN.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR068RGX",
+    "biosample": "Homo sapiens spinal cord tissue female embryo (113 days)"
+   },
+   "spleen": {
+    "url": "https://www.encodeproject.org/files/ENCFF247ISI/@@download/ENCFF247ISI.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR094IMO",
+    "biosample": "Homo sapiens spleen tissue female adult (59 years)"
+   },
+   "stimulated activated CD4-positive, alpha-beta memory T cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF023ZXF/@@download/ENCFF023ZXF.bigBed",
+    "marks": [
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR170SQQ",
+    "biosample": "Homo sapiens activated CD4-positive, alpha-beta memory T cell male adult (43 years) treated with 10 ng/mL Interleukin-2 for 5 days, anti-CD3 and anti-CD28 coated beads for 7 days"
+   },
+   "stimulated activated CD4-positive, alpha-beta T cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF215PGS/@@download/ENCFF215PGS.bigBed",
+    "marks": [
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR480ASW",
+    "biosample": "Homo sapiens activated CD4-positive, alpha-beta T cell male adult (20 years) treated with 10 ng/mL Interleukin-2 for 5 days, anti-CD3 and anti-CD28 coated beads for 7 days"
+   },
+   "stimulated activated CD8-positive, alpha-beta memory T cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF681IIP/@@download/ENCFF681IIP.bigBed",
+    "marks": [
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR989WZL",
+    "biosample": "Homo sapiens activated CD8-positive, alpha-beta memory T cell male adult (30 years) treated with 10 ng/mL Interleukin-2 for 5 days, anti-CD3 and anti-CD28 coated beads for 7 days"
+   },
+   "stimulated activated CD8-positive, alpha-beta T cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF930IXP/@@download/ENCFF930IXP.bigBed",
+    "marks": [
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR582LQX",
+    "biosample": "Homo sapiens activated CD8-positive, alpha-beta T cell male adult (21 years) treated with 10 ng/mL Interleukin-2 for 5 days, anti-CD3 and anti-CD28 coated beads for 7 days"
+   },
+   "stimulated activated effector memory CD8-positive, alpha-beta T cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF999OUB/@@download/ENCFF999OUB.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR125HGD",
+    "biosample": "Homo sapiens stimulated activated effector memory CD8-positive, alpha-beta T cell male adult (33 years) treated with 100 ng/mL Interleukin-12 subunit alpha for 72 hours, anti-CD3 and anti-CD28 coated beads for 72 hours, 100 ng/mL Interleukin-12 subunit beta for 72 hours"
+   },
+   "stimulated activated memory B cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF571QUB/@@download/ENCFF571QUB.bigBed",
+    "marks": [
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR226FMO",
+    "biosample": "Homo sapiens stimulated activated memory B cell male adult (40 years) treated with 1 μg/mL anti-CD40 for 72 hours, 100 ng/mL Interleukin-4 for 72 hours, 10 μg/mL anti-IgM for 72 hours"
+   },
+   "stimulated activated naive B cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF484APB/@@download/ENCFF484APB.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR493AKJ",
+    "biosample": "Homo sapiens stimulated activated naive B cell female adult (39 years) treated with 10 μg/mL anti-IgM for 72 hours, 1 μg/mL anti-CD40 for 72 hours, 100 ng/mL Interleukin-4 for 72 hours"
+   },
+   "stimulated activated naive CD4-positive, alpha-beta T cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF486MHW/@@download/ENCFF486MHW.bigBed",
+    "marks": [
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR567YSM",
+    "biosample": "Homo sapiens activated naive CD4-positive, alpha-beta T cell male adult (43 years) treated with 10 ng/mL Interleukin-2 for 5 days, anti-CD3 and anti-CD28 coated beads for 7 days"
+   },
+   "stimulated activated naive CD8-positive, alpha-beta T cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF129QWC/@@download/ENCFF129QWC.bigBed",
+    "marks": [
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR333IHC",
+    "biosample": "Homo sapiens stimulated activated naive CD8-positive, alpha-beta T cell male adult (33 years) treated with anti-CD3 and anti-CD28 coated beads for 72 hours, 100 ng/mL Interleukin-15 for 72 hours"
+   },
+   "stomach": {
+    "url": "https://www.encodeproject.org/files/ENCFF244NMI/@@download/ENCFF244NMI.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR546CTY",
+    "biosample": "Homo sapiens stomach tissue female adult (53 years)"
+   },
+   "stomach smooth muscle": {
+    "url": "https://www.encodeproject.org/files/ENCFF579EZG/@@download/ENCFF579EZG.bigBed",
+    "marks": [
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR992MUL",
+    "biosample": "Homo sapiens stomach smooth muscle tissue female adult (84 years)"
+   },
+   "stromal cell of bone marrow": {
+    "url": "https://www.encodeproject.org/files/ENCFF851XKQ/@@download/ENCFF851XKQ.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR332UOO",
+    "biosample": "Homo sapiens stromal cell of bone marrow male"
+   },
+   "SU-DHL-6": {
+    "url": "https://www.encodeproject.org/files/ENCFF210KYV/@@download/ENCFF210KYV.bigBed",
+    "marks": [
+     "CTCF",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR072TTN",
+    "biosample": "Homo sapiens SU-DHL-6"
+   },
+   "subcutaneous abdominal adipose tissue": {
+    "url": "https://www.encodeproject.org/files/ENCFF102VYS/@@download/ENCFF102VYS.bigBed",
+    "marks": [
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR591CQA",
+    "biosample": "Homo sapiens subcutaneous abdominal adipose tissue tissue nuclear fraction female adult (49 years)"
+   },
+   "subcutaneous adipose tissue": {
+    "url": "https://www.encodeproject.org/files/ENCFF573NOU/@@download/ENCFF573NOU.bigBed",
+    "marks": [
+     "CTCF"
+    ],
+    "annotation": "ENCSR721KRH",
+    "biosample": "Homo sapiens subcutaneous adipose tissue tissue female adult (53 years)"
+   },
+   "substantia nigra": {
+    "url": "https://www.encodeproject.org/files/ENCFF607GAB/@@download/ENCFF607GAB.bigBed",
+    "marks": [
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR459MFY",
+    "biosample": "Homo sapiens substantia nigra tissue male adult (81 years)"
+   },
+   "superior temporal gyrus": {
+    "url": "https://www.encodeproject.org/files/ENCFF479UKF/@@download/ENCFF479UKF.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR268SWG",
+    "biosample": "Homo sapiens superior temporal gyrus tissue male adult (84 years)"
+   },
+   "suppressor macrophage": {
+    "url": "https://www.encodeproject.org/files/ENCFF421LDF/@@download/ENCFF421LDF.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR183OXV",
+    "biosample": "Homo sapiens suppressor macrophage male adult (40 years)"
+   },
+   "suprapubic skin": {
+    "url": "https://www.encodeproject.org/files/ENCFF090LEF/@@download/ENCFF090LEF.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase"
+    ],
+    "annotation": "ENCSR121KXS",
+    "biosample": "Homo sapiens suprapubic skin tissue male adult (54 years)"
+   },
+   "SW480": {
+    "url": "https://www.encodeproject.org/files/ENCFF621SRB/@@download/ENCFF621SRB.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR989GCW",
+    "biosample": "Homo sapiens SW480"
+   },
+   "T follicular helper cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF648NTS/@@download/ENCFF648NTS.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR727UZY",
+    "biosample": "Homo sapiens T follicular helper cell female adult (25 years)"
+   },
+   "T-cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF332JRT/@@download/ENCFF332JRT.bigBed",
+    "marks": [
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR000VXQ",
+    "biosample": "Homo sapiens T-cell male adult (38 years)"
+   },
+   "T-helper 1 cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF298BDM/@@download/ENCFF298BDM.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR312AQS",
+    "biosample": "Homo sapiens T-helper 1 cell male adult (30 years)"
+   },
+   "T-helper 17 cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF278IUZ/@@download/ENCFF278IUZ.bigBed",
+    "marks": [
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR526QXM",
+    "biosample": "Homo sapiens T-helper 17 cell male adult (50 years)"
+   },
+   "T-helper 2 cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF539CGR/@@download/ENCFF539CGR.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR167XPJ",
+    "biosample": "Homo sapiens T-helper 2 cell male adult (33 years)"
+   },
+   "T-helper 22 cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF351VEW/@@download/ENCFF351VEW.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR267VDO",
+    "biosample": "Homo sapiens T-helper 22 cell female adult (25 years)"
+   },
+   "T-helper 9 cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF983WUH/@@download/ENCFF983WUH.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR103RZT",
+    "biosample": "Homo sapiens T-helper 9 cell female adult (25 years)"
+   },
+   "T47D": {
+    "url": "https://www.encodeproject.org/files/ENCFF163JHL/@@download/ENCFF163JHL.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR338KHP",
+    "biosample": "Homo sapiens T47D"
+   },
+   "temporal lobe": {
+    "url": "https://www.encodeproject.org/files/ENCFF427BRB/@@download/ENCFF427BRB.bigBed",
+    "marks": [
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR203QGA",
+    "biosample": "Homo sapiens temporal lobe tissue male adult (81 years)"
+   },
+   "testis": {
+    "url": "https://www.encodeproject.org/files/ENCFF071XKL/@@download/ENCFF071XKL.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR277NVF",
+    "biosample": "Homo sapiens testis tissue male adult (54 years)"
+   },
+   "thoracic aorta": {
+    "url": "https://www.encodeproject.org/files/ENCFF486ULZ/@@download/ENCFF486ULZ.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR644BTR",
+    "biosample": "Homo sapiens thoracic aorta tissue male adult (37 years)"
+   },
+   "thymus": {
+    "url": "https://www.encodeproject.org/files/ENCFF850PFH/@@download/ENCFF850PFH.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR046CZU",
+    "biosample": "Homo sapiens thymus tissue male embryo (127 days)"
+   },
+   "thyroid gland": {
+    "url": "https://www.encodeproject.org/files/ENCFF596RPW/@@download/ENCFF596RPW.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR082KAN",
+    "biosample": "Homo sapiens thyroid gland tissue male adult (37 years)"
+   },
+   "tibial artery": {
+    "url": "https://www.encodeproject.org/files/ENCFF570OKE/@@download/ENCFF570OKE.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR625PKE",
+    "biosample": "Homo sapiens tibial artery tissue male adult (37 years)"
+   },
+   "tibial nerve": {
+    "url": "https://www.encodeproject.org/files/ENCFF827ALU/@@download/ENCFF827ALU.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR083DVJ",
+    "biosample": "Homo sapiens tibial nerve tissue female adult (51 years)"
+   },
+   "tongue": {
+    "url": "https://www.encodeproject.org/files/ENCFF650YCW/@@download/ENCFF650YCW.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR402GSX",
+    "biosample": "Homo sapiens tongue tissue female embryo (59 days) and female embryo (76 days)"
+   },
+   "transverse colon": {
+    "url": "https://www.encodeproject.org/files/ENCFF149TWJ/@@download/ENCFF149TWJ.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR290VEY",
+    "biosample": "Homo sapiens transverse colon tissue male adult (37 years)"
+   },
+   "trophoblast": {
+    "url": "https://www.encodeproject.org/files/ENCFF335SDK/@@download/ENCFF335SDK.bigBed",
+    "marks": [
+     "H3K27ac"
+    ],
+    "annotation": "ENCSR452DYA",
+    "biosample": "Homo sapiens trophoblast tissue female embryo (40 weeks)"
+   },
+   "trophoblast cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF008RXD/@@download/ENCFF008RXD.bigBed",
+    "marks": [
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR515JJG",
+    "biosample": "Homo sapiens trophoblast cell originated from H1"
+   },
+   "type B pancreatic cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF984CEQ/@@download/ENCFF984CEQ.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR771DXK",
+    "biosample": "Homo sapiens type B pancreatic cell"
+   },
+   "UCSF-4": {
+    "url": "https://www.encodeproject.org/files/ENCFF615HKK/@@download/ENCFF615HKK.bigBed",
+    "marks": [
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR681ATO",
+    "biosample": "Homo sapiens UCSF-4"
+   },
+   "umbilical cord": {
+    "url": "https://www.encodeproject.org/files/ENCFF983BZS/@@download/ENCFF983BZS.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR915RFF",
+    "biosample": "Homo sapiens umbilical cord tissue embryo (59 days) and male embryo (76 days)"
+   },
+   "upper lobe of left lung": {
+    "url": "https://www.encodeproject.org/files/ENCFF299LHU/@@download/ENCFF299LHU.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR006NBV",
+    "biosample": "Homo sapiens upper lobe of left lung tissue male adult (54 years)"
+   },
+   "upper lobe of right lung": {
+    "url": "https://www.encodeproject.org/files/ENCFF683CZQ/@@download/ENCFF683CZQ.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR767DMU",
+    "biosample": "Homo sapiens upper lobe of right lung tissue male adult (60 years)"
+   },
+   "ureter": {
+    "url": "https://www.encodeproject.org/files/ENCFF291TZI/@@download/ENCFF291TZI.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR234HGY",
+    "biosample": "Homo sapiens ureter tissue female adult (47 years)"
+   },
+   "urinary bladder": {
+    "url": "https://www.encodeproject.org/files/ENCFF288DYA/@@download/ENCFF288DYA.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR827REX",
+    "biosample": "Homo sapiens urinary bladder tissue male embryo (76 days)"
+   },
+   "urothelium cell line": {
+    "url": "https://www.encodeproject.org/files/ENCFF682NBO/@@download/ENCFF682NBO.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR112RAI",
+    "biosample": "Homo sapiens urothelium cell line"
+   },
+   "uterus": {
+    "url": "https://www.encodeproject.org/files/ENCFF265NYN/@@download/ENCFF265NYN.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR513XAC",
+    "biosample": "Homo sapiens uterus tissue female adult (53 years)"
+   },
+   "vagina": {
+    "url": "https://www.encodeproject.org/files/ENCFF138ZTD/@@download/ENCFF138ZTD.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR340IGW",
+    "biosample": "Homo sapiens vagina tissue female adult (53 years)"
+   },
+   "VCaP": {
+    "url": "https://www.encodeproject.org/files/ENCFF069HSR/@@download/ENCFF069HSR.bigBed",
+    "marks": [
+     "CTCF",
+     "H3K27ac"
+    ],
+    "annotation": "ENCSR183JRJ",
+    "biosample": "Homo sapiens VCaP"
+   },
+   "WERI-Rb-1": {
+    "url": "https://www.encodeproject.org/files/ENCFF351BGN/@@download/ENCFF351BGN.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR915GVL",
+    "biosample": "Homo sapiens WERI-Rb-1"
+   },
+   "WI38": {
+    "url": "https://www.encodeproject.org/files/ENCFF244WLJ/@@download/ENCFF244WLJ.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR620DCO",
+    "biosample": "Homo sapiens WI38 stably expressing RAF1"
+   },
+   "WTC11": {
+    "url": "https://www.encodeproject.org/files/ENCFF179DHT/@@download/ENCFF179DHT.bigBed",
+    "marks": [
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR105RMC",
+    "biosample": "Homo sapiens WTC11"
+   }
+  },
+  "mm10": {
+   "3134": {
+    "url": "https://www.encodeproject.org/files/ENCFF985UHK/@@download/ENCFF985UHK.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR891RPP",
+    "biosample": "Mus musculus strain 3134 3134"
+   },
+   "3T3-L1": {
+    "url": "https://www.encodeproject.org/files/ENCFF126JFW/@@download/ENCFF126JFW.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR246ODC",
+    "biosample": "Mus musculus strain C57BL/6J 3T3-L1"
+   },
+   "416B": {
+    "url": "https://www.encodeproject.org/files/ENCFF615LIW/@@download/ENCFF615LIW.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR144AEU",
+    "biosample": "Mus musculus strain 416B 416B"
+   },
+   "A20": {
+    "url": "https://www.encodeproject.org/files/ENCFF254LOU/@@download/ENCFF254LOU.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR224KWV",
+    "biosample": "Mus musculus strain A20 A20"
+   },
+   "adipocyte": {
+    "url": "https://www.encodeproject.org/files/ENCFF064BGY/@@download/ENCFF064BGY.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR413ODY",
+    "biosample": "Mus musculus strain C57BL/6J adipocyte"
+   },
+   "adrenal gland": {
+    "url": "https://www.encodeproject.org/files/ENCFF333BAY/@@download/ENCFF333BAY.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR008BYW",
+    "biosample": "Mus musculus strain B6CASTF1/J adrenal gland tissue female postnatal (4 days)"
+   },
+   "B cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF688NLC/@@download/ENCFF688NLC.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR947HEJ",
+    "biosample": "Mus musculus strain C57BL/6J B cell male adult (2 months)"
+   },
+   "bone marrow": {
+    "url": "https://www.encodeproject.org/files/ENCFF155QOY/@@download/ENCFF155QOY.bigBed",
+    "marks": [
+     "CTCF",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR547KCG",
+    "biosample": "Mus musculus strain B6NCrl bone marrow tissue male adult (2 months)"
+   },
+   "bone marrow macrophage": {
+    "url": "https://www.encodeproject.org/files/ENCFF300KEQ/@@download/ENCFF300KEQ.bigBed",
+    "marks": [
+     "CTCF",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR421RFV",
+    "biosample": "Mus musculus strain Bruce4 bone marrow macrophage male adult (2 months)"
+   },
+   "brain": {
+    "url": "https://www.encodeproject.org/files/ENCFF614HXP/@@download/ENCFF614HXP.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase"
+    ],
+    "annotation": "ENCSR526WJX",
+    "biosample": "Mus musculus strain C57BL/6J brain tissue male embryo (14.5 days)"
+   },
+   "brown adipose tissue": {
+    "url": "https://www.encodeproject.org/files/ENCFF768TPT/@@download/ENCFF768TPT.bigBed",
+    "marks": [
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR417EEU",
+    "biosample": "Mus musculus strain B6NCrl brown adipose tissue tissue male adult (24 weeks)"
+   },
+   "c-Kit-negative CD71-positive TER-119-positive erythroid progenitor cells": {
+    "url": "https://www.encodeproject.org/files/ENCFF483VIO/@@download/ENCFF483VIO.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR014NKA",
+    "biosample": "Mus musculus c-Kit-negative CD71-positive TER-119-positive erythroid progenitor cells male embryo (14.5 days)"
+   },
+   "c-Kit-positive CD71-negative TER-119-negative erythroid progenitor cells": {
+    "url": "https://www.encodeproject.org/files/ENCFF052CNP/@@download/ENCFF052CNP.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR409SXK",
+    "biosample": "Mus musculus c-Kit-positive CD71-negative TER-119-negative erythroid progenitor cells male embryo (14.5 days)"
+   },
+   "c-Kit-positive CD71-positive TER-119-negative erythroid progenitor cells": {
+    "url": "https://www.encodeproject.org/files/ENCFF187CSA/@@download/ENCFF187CSA.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR086SMK",
+    "biosample": "Mus musculus c-Kit-positive CD71-positive TER-119-negative erythroid progenitor cells male embryo (14.5 days)"
+   },
+   "c-Kit-positive CD71-positive TER-119-positive erythroid progenitor cells": {
+    "url": "https://www.encodeproject.org/files/ENCFF429ZWE/@@download/ENCFF429ZWE.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR773TWY",
+    "biosample": "Mus musculus c-Kit-positive CD71-positive TER-119-positive erythroid progenitor cells male embryo (14.5 days)"
+   },
+   "C2C12": {
+    "url": "https://www.encodeproject.org/files/ENCFF204BWZ/@@download/ENCFF204BWZ.bigBed",
+    "marks": [
+     "CTCF",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR696RQT",
+    "biosample": "Mus musculus C2C12"
+   },
+   "CD4-positive helper T cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF543YZQ/@@download/ENCFF543YZQ.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR339VUU",
+    "biosample": "Mus musculus strain C57BL/6J CD4-positive helper T cell male adult (2 months)"
+   },
+   "CD4-positive, CD25-positive, alpha-beta regulatory T cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF426BXI/@@download/ENCFF426BXI.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR108UBP",
+    "biosample": "Mus musculus strain C57BL/6J CD4-positive, CD25-positive, alpha-beta regulatory T cell male adult (2 months)"
+   },
+   "cerebellum": {
+    "url": "https://www.encodeproject.org/files/ENCFF511NMR/@@download/ENCFF511NMR.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR356AGE",
+    "biosample": "Mus musculus strain C57BL/6J cerebellum tissue male adult (2 months)"
+   },
+   "CH12.LX": {
+    "url": "https://www.encodeproject.org/files/ENCFF836RYO/@@download/ENCFF836RYO.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR026ANJ",
+    "biosample": "Mus musculus strain B10.H-2aH-4bp/Wts CH12.LX"
+   },
+   "cortex": {
+    "url": "https://www.encodeproject.org/files/ENCFF778ZAH/@@download/ENCFF778ZAH.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR694ZBB",
+    "biosample": "Mus musculus strain B6NCrl cortex tissue"
+   },
+   "cortical plate": {
+    "url": "https://www.encodeproject.org/files/ENCFF109IIV/@@download/ENCFF109IIV.bigBed",
+    "marks": [
+     "CTCF",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR663KXB",
+    "biosample": "Mus musculus strain B6NCrl cortical plate tissue male adult (2 months)"
+   },
+   "E14TG2a.4": {
+    "url": "https://www.encodeproject.org/files/ENCFF349ZCB/@@download/ENCFF349ZCB.bigBed",
+    "marks": [
+     "CTCF",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR783LXT",
+    "biosample": "Mus musculus strain 129/Ola E14TG2a.4"
+   },
+   "embryo": {
+    "url": "https://www.encodeproject.org/files/ENCFF341VFY/@@download/ENCFF341VFY.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR369TKX",
+    "biosample": "Mus musculus strain B6NCrl embryo tissue embryo (11 days)"
+   },
+   "embryonic facial prominence": {
+    "url": "https://www.encodeproject.org/files/ENCFF879GYJ/@@download/ENCFF879GYJ.bigBed",
+    "marks": [
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR020HPA",
+    "biosample": "Mus musculus strain B6NCrl embryonic facial prominence tissue embryo (14.5 days)"
+   },
+   "embryonic fibroblast": {
+    "url": "https://www.encodeproject.org/files/ENCFF182DIP/@@download/ENCFF182DIP.bigBed",
+    "marks": [
+     "CTCF",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR811POQ",
+    "biosample": "Mus musculus strain C57BL/6J embryonic fibroblast male embryo (13.5 weeks)"
+   },
+   "erythroblast": {
+    "url": "https://www.encodeproject.org/files/ENCFF812ZAT/@@download/ENCFF812ZAT.bigBed",
+    "marks": [
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR480NMT",
+    "biosample": "Mus musculus erythroblast embryo (14.5 days)"
+   },
+   "ES-Bruce4": {
+    "url": "https://www.encodeproject.org/files/ENCFF726QJM/@@download/ENCFF726QJM.bigBed",
+    "marks": [
+     "CTCF",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR424LXU",
+    "biosample": "Mus musculus strain Bruce4 ES-Bruce4"
+   },
+   "ES-CJ7": {
+    "url": "https://www.encodeproject.org/files/ENCFF715KJS/@@download/ENCFF715KJS.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR416UIE",
+    "biosample": "Mus musculus strain 129S1/SvImJ ES-CJ7"
+   },
+   "ES-E14": {
+    "url": "https://www.encodeproject.org/files/ENCFF099AGF/@@download/ENCFF099AGF.bigBed",
+    "marks": [
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR330OBY",
+    "biosample": "Mus musculus strain 129/Ola ES-E14"
+   },
+   "fat pad": {
+    "url": "https://www.encodeproject.org/files/ENCFF049SYJ/@@download/ENCFF049SYJ.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR129LKO",
+    "biosample": "Mus musculus strain C57BL/6J fat pad tissue male adult (2 months)"
+   },
+   "fibroblast of lung": {
+    "url": "https://www.encodeproject.org/files/ENCFF360YEE/@@download/ENCFF360YEE.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR284GBJ",
+    "biosample": "Mus musculus strain C57BL/6J fibroblast of lung male adult (2 months)"
+   },
+   "forebrain": {
+    "url": "https://www.encodeproject.org/files/ENCFF504LDE/@@download/ENCFF504LDE.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR423UWK",
+    "biosample": "Mus musculus strain B6NCrl forebrain tissue postnatal (0 days)"
+   },
+   "forelimb bud": {
+    "url": "https://www.encodeproject.org/files/ENCFF267IXO/@@download/ENCFF267IXO.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR376RZS",
+    "biosample": "Mus musculus forelimb bud tissue male embryo (11.5 days)"
+   },
+   "frontal cortex": {
+    "url": "https://www.encodeproject.org/files/ENCFF339OAH/@@download/ENCFF339OAH.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR017RGG",
+    "biosample": "Mus musculus strain B6CASTF1/J frontal cortex tissue female adult (2 months)"
+   },
+   "G1E": {
+    "url": "https://www.encodeproject.org/files/ENCFF264GYM/@@download/ENCFF264GYM.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR166UJO",
+    "biosample": "Mus musculus G1E"
+   },
+   "G1E-ER4": {
+    "url": "https://www.encodeproject.org/files/ENCFF586ILZ/@@download/ENCFF586ILZ.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR552XXF",
+    "biosample": "Mus musculus G1E-ER4 treated with 10 nM 17β-estradiol for 24 hours"
+   },
+   "gastrocnemius": {
+    "url": "https://www.encodeproject.org/files/ENCFF701SUQ/@@download/ENCFF701SUQ.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR029FEJ",
+    "biosample": "Mus musculus strain B6CASTF1/J gastrocnemius tissue male postnatal (4 days)"
+   },
+   "gonadal fat pad": {
+    "url": "https://www.encodeproject.org/files/ENCFF587LZZ/@@download/ENCFF587LZZ.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR222PQT",
+    "biosample": "Mus musculus strain C57BL/6J gonadal fat pad tissue male adult (2 months)"
+   },
+   "heart": {
+    "url": "https://www.encodeproject.org/files/ENCFF266BAW/@@download/ENCFF266BAW.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR078RHM",
+    "biosample": "Mus musculus strain C57BL/6J heart tissue male adult (2 months)"
+   },
+   "hindbrain": {
+    "url": "https://www.encodeproject.org/files/ENCFF367IEU/@@download/ENCFF367IEU.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR045WNT",
+    "biosample": "Mus musculus strain B6NCrl hindbrain tissue postnatal (0 days)"
+   },
+   "hindlimb bud": {
+    "url": "https://www.encodeproject.org/files/ENCFF589LUR/@@download/ENCFF589LUR.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR382UNG",
+    "biosample": "Mus musculus hindlimb bud tissue male embryo (11.5 days)"
+   },
+   "induced T-regulatory cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF590FZY/@@download/ENCFF590FZY.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR110IKT",
+    "biosample": "Mus musculus strain C57BL/6J induced T-regulatory cell male adult (2 months)"
+   },
+   "intestine": {
+    "url": "https://www.encodeproject.org/files/ENCFF725THE/@@download/ENCFF725THE.bigBed",
+    "marks": [
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR948XQG",
+    "biosample": "Mus musculus strain B6NCrl intestine tissue embryo (14.5 days)"
+   },
+   "kidney": {
+    "url": "https://www.encodeproject.org/files/ENCFF085OJF/@@download/ENCFF085OJF.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR193KKP",
+    "biosample": "Mus musculus strain C57BL/6J kidney tissue male adult (2 months)"
+   },
+   "large intestine": {
+    "url": "https://www.encodeproject.org/files/ENCFF136HXD/@@download/ENCFF136HXD.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR556MDE",
+    "biosample": "Mus musculus strain C57BL/6J large intestine tissue male adult (2 months)"
+   },
+   "layer of hippocampus": {
+    "url": "https://www.encodeproject.org/files/ENCFF277KAA/@@download/ENCFF277KAA.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR014EIN",
+    "biosample": "Mus musculus strain B6CASTF1/J layer of hippocampus tissue female postnatal (10 days)"
+   },
+   "left cerebral cortex": {
+    "url": "https://www.encodeproject.org/files/ENCFF340CDI/@@download/ENCFF340CDI.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR062NOC",
+    "biosample": "Mus musculus strain B6CASTF1/J left cerebral cortex tissue female adult (2 months)"
+   },
+   "leukemia stem cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF955BUW/@@download/ENCFF955BUW.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR020WVV",
+    "biosample": "Mus musculus strain C57BL/6J leukemia stem cell genetically modified (insertion) using transduction inserting H. sapiens MLLT3"
+   },
+   "limb": {
+    "url": "https://www.encodeproject.org/files/ENCFF395GSU/@@download/ENCFF395GSU.bigBed",
+    "marks": [
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR115YDD",
+    "biosample": "Mus musculus strain B6NCrl limb tissue embryo (14.5 days)"
+   },
+   "liver": {
+    "url": "https://www.encodeproject.org/files/ENCFF738RWE/@@download/ENCFF738RWE.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR124WJM",
+    "biosample": "Mus musculus strain C57BL/6J liver tissue male adult (2 months)"
+   },
+   "lung": {
+    "url": "https://www.encodeproject.org/files/ENCFF979YIN/@@download/ENCFF979YIN.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR297ELU",
+    "biosample": "Mus musculus strain B6NCrl lung tissue embryo (14.5 days)"
+   },
+   "megakaryocyte": {
+    "url": "https://www.encodeproject.org/files/ENCFF853COC/@@download/ENCFF853COC.bigBed",
+    "marks": [
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR675ZKF",
+    "biosample": "Mus musculus megakaryocyte embryo (14.5 days)"
+   },
+   "MEL": {
+    "url": "https://www.encodeproject.org/files/ENCFF827QEY/@@download/ENCFF827QEY.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR325GYQ",
+    "biosample": "Mus musculus strain MEL MEL"
+   },
+   "MEL-GATA-1-ER": {
+    "url": "https://www.encodeproject.org/files/ENCFF667OLG/@@download/ENCFF667OLG.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR604ERV",
+    "biosample": "Mus musculus strain MEL MEL-GATA-1-ER"
+   },
+   "mesoderm": {
+    "url": "https://www.encodeproject.org/files/ENCFF432KJK/@@download/ENCFF432KJK.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR667HOG",
+    "biosample": "Mus musculus mesoderm tissue male embryo (11.5 days)"
+   },
+   "midbrain": {
+    "url": "https://www.encodeproject.org/files/ENCFF280ANL/@@download/ENCFF280ANL.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR103YZS",
+    "biosample": "Mus musculus strain B6NCrl midbrain tissue postnatal (0 days)"
+   },
+   "MN1": {
+    "url": "https://www.encodeproject.org/files/ENCFF559RYX/@@download/ENCFF559RYX.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR628YAK",
+    "biosample": "Mus musculus strain B6NCrl MN1"
+   },
+   "Mouse (generic)": {
+    "url": "https://www.encodeproject.org/files/ENCFF145RXB/@@download/ENCFF145RXB.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR412JPD",
+    "biosample": "agnostic candidate Cis-Regulatory Elements for mm10"
+   },
+   "Muller cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF619VRZ/@@download/ENCFF619VRZ.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR419XJB",
+    "biosample": "Mus musculus strain B6NCrl Muller cell postnatal (12 days)"
+   },
+   "myocyte": {
+    "url": "https://www.encodeproject.org/files/ENCFF537HZK/@@download/ENCFF537HZK.bigBed",
+    "marks": [
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR768LYM",
+    "biosample": "Mus musculus myocyte originated from C2C12"
+   },
+   "naive thymus-derived CD4-positive, alpha-beta T cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF700XWN/@@download/ENCFF700XWN.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR410BKN",
+    "biosample": "Mus musculus strain C57BL/6J naive thymus-derived CD4-positive, alpha-beta T cell male adult (2 months)"
+   },
+   "neural tube": {
+    "url": "https://www.encodeproject.org/files/ENCFF688ZYA/@@download/ENCFF688ZYA.bigBed",
+    "marks": [
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR454USL",
+    "biosample": "Mus musculus strain B6NCrl neural tube tissue embryo (11.5 days)"
+   },
+   "NIH3T3": {
+    "url": "https://www.encodeproject.org/files/ENCFF929ZUT/@@download/ENCFF929ZUT.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR105ZFG",
+    "biosample": "Mus musculus strain NIH3T3 NIH3T3"
+   },
+   "olfactory bulb": {
+    "url": "https://www.encodeproject.org/files/ENCFF052ETB/@@download/ENCFF052ETB.bigBed",
+    "marks": [
+     "CTCF",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR664JHF",
+    "biosample": "Mus musculus strain B6NCrl olfactory bulb tissue male adult (2 months)"
+   },
+   "ovary": {
+    "url": "https://www.encodeproject.org/files/ENCFF248OML/@@download/ENCFF248OML.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR370QRO",
+    "biosample": "Mus musculus strain B6CASTF1/J ovary tissue female postnatal (10 days)"
+   },
+   "Patski": {
+    "url": "https://www.encodeproject.org/files/ENCFF153NEF/@@download/ENCFF153NEF.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR625DLO",
+    "biosample": "Mus musculus strain Patski Patski"
+   },
+   "placenta": {
+    "url": "https://www.encodeproject.org/files/ENCFF313DGK/@@download/ENCFF313DGK.bigBed",
+    "marks": [
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR439UPB",
+    "biosample": "Mus musculus strain B6NCrl placenta tissue female adult (2 months)"
+   },
+   "R1": {
+    "url": "https://www.encodeproject.org/files/ENCFF724LKP/@@download/ENCFF724LKP.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR065ERT",
+    "biosample": "Mus musculus strain C57BL/6J R1"
+   },
+   "retina": {
+    "url": "https://www.encodeproject.org/files/ENCFF208BBM/@@download/ENCFF208BBM.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR065CZM",
+    "biosample": "Mus musculus strain B6NCrl retina tissue embryo (14.5 days)"
+   },
+   "right cerebral cortex": {
+    "url": "https://www.encodeproject.org/files/ENCFF753VVB/@@download/ENCFF753VVB.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR099BDZ",
+    "biosample": "Mus musculus strain B6CASTF1/J right cerebral cortex tissue female postnatal (36 days)"
+   },
+   "skeletal muscle tissue": {
+    "url": "https://www.encodeproject.org/files/ENCFF306NCA/@@download/ENCFF306NCA.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR677CNB",
+    "biosample": "Mus musculus strain C57BL/6J skeletal muscle tissue tissue male adult (2 months)"
+   },
+   "small intestine": {
+    "url": "https://www.encodeproject.org/files/ENCFF615MQV/@@download/ENCFF615MQV.bigBed",
+    "marks": [
+     "CTCF",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR552FTW",
+    "biosample": "Mus musculus strain B6NCrl small intestine tissue male adult (2 months)"
+   },
+   "spleen": {
+    "url": "https://www.encodeproject.org/files/ENCFF293NPV/@@download/ENCFF293NPV.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR452WBQ",
+    "biosample": "Mus musculus strain C57BL/6J spleen tissue male adult (2 months)"
+   },
+   "splenic B cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF735QDL/@@download/ENCFF735QDL.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR182QNU",
+    "biosample": "Mus musculus strain C57BL/6J splenic B cell male adult (2 months)"
+   },
+   "stomach": {
+    "url": "https://www.encodeproject.org/files/ENCFF057FCV/@@download/ENCFF057FCV.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR731YJS",
+    "biosample": "Mus musculus strain B6NCrl stomach tissue postnatal (0 days)"
+   },
+   "telencephalon": {
+    "url": "https://www.encodeproject.org/files/ENCFF301ZRV/@@download/ENCFF301ZRV.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR203GXY",
+    "biosample": "Mus musculus strain C57BL/6J telencephalon tissue male adult (2 months)"
+   },
+   "testis": {
+    "url": "https://www.encodeproject.org/files/ENCFF590XNE/@@download/ENCFF590XNE.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR439OTU",
+    "biosample": "Mus musculus strain B6CASTF1/J testis tissue male postnatal (14 days)"
+   },
+   "thymus": {
+    "url": "https://www.encodeproject.org/files/ENCFF044IGM/@@download/ENCFF044IGM.bigBed",
+    "marks": [
+     "CTCF",
+     "DNase",
+     "H3K27ac",
+     "H3K4me3"
+    ],
+    "annotation": "ENCSR908BXR",
+    "biosample": "Mus musculus strain C57BL/6J thymus tissue male adult (2 months)"
+   },
+   "urinary bladder": {
+    "url": "https://www.encodeproject.org/files/ENCFF353GFA/@@download/ENCFF353GFA.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR100JDZ",
+    "biosample": "Mus musculus strain B6CASTF1/J urinary bladder tissue female postnatal (25 days)"
+   },
+   "WW6": {
+    "url": "https://www.encodeproject.org/files/ENCFF228FKI/@@download/ENCFF228FKI.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR314PNX",
+    "biosample": "Mus musculus strain ~20% C57/B6J (MGI.D:C57BL), ~75% 129/Sv (MGI.D:129) and ~5% SJL strains (MGI.D:SJL) WW6 genetically modified (knockout) using homologous recombination targeting M. musculus Hist1h1c, (knockout) using homologous recombination targeting M. musculus Hist1h1d, (knockout) using homologous recombination targeting M. musculus Hist1h1e"
+   },
+   "yolk sac": {
+    "url": "https://www.encodeproject.org/files/ENCFF272BYR/@@download/ENCFF272BYR.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR214NCW",
+    "biosample": "Mus musculus strain B6NCrl yolk sac tissue embryo (10.5 days)"
+   },
+   "ZHBTc4": {
+    "url": "https://www.encodeproject.org/files/ENCFF362EZJ/@@download/ENCFF362EZJ.bigBed",
+    "marks": [
+     "DNase"
+    ],
+    "annotation": "ENCSR157XXE",
+    "biosample": "Mus musculus strain 129/Ola ZHBTc4"
+   }
+  }
+ },
+ "v3": {
+  "GRCh38": {
+   "A172": {
+    "url": "https://www.encodeproject.org/files/ENCFF359OEF/@@download/ENCFF359OEF.bigBed"
+   },
+   "A549": {
+    "url": "https://www.encodeproject.org/files/ENCFF278KKV/@@download/ENCFF278KKV.bigBed"
+   },
+   "A673": {
+    "url": "https://www.encodeproject.org/files/ENCFF402EAX/@@download/ENCFF402EAX.bigBed"
+   },
+   "adipose tissue": {
+    "url": "https://www.encodeproject.org/files/ENCFF115HFI/@@download/ENCFF115HFI.bigBed"
+   },
+   "adrenal gland": {
+    "url": "https://www.encodeproject.org/files/ENCFF159MAB/@@download/ENCFF159MAB.bigBed"
+   },
+   "AG04450": {
+    "url": "https://www.encodeproject.org/files/ENCFF991NAT/@@download/ENCFF991NAT.bigBed"
+   },
+   "amnion": {
+    "url": "https://www.encodeproject.org/files/ENCFF381WJW/@@download/ENCFF381WJW.bigBed"
+   },
+   "aorta": {
+    "url": "https://www.encodeproject.org/files/ENCFF044NSS/@@download/ENCFF044NSS.bigBed"
+   },
+   "ascending aorta": {
+    "url": "https://www.encodeproject.org/files/ENCFF890OMN/@@download/ENCFF890OMN.bigBed"
+   },
+   "astrocyte": {
+    "url": "https://www.encodeproject.org/files/ENCFF678YLW/@@download/ENCFF678YLW.bigBed"
+   },
+   "B cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF205JSL/@@download/ENCFF205JSL.bigBed"
+   },
+   "BE2C": {
+    "url": "https://www.encodeproject.org/files/ENCFF683GVT/@@download/ENCFF683GVT.bigBed"
+   },
+   "BJ": {
+    "url": "https://www.encodeproject.org/files/ENCFF285FFC/@@download/ENCFF285FFC.bigBed"
+   },
+   "body of pancreas": {
+    "url": "https://www.encodeproject.org/files/ENCFF144YYB/@@download/ENCFF144YYB.bigBed"
+   },
+   "brain": {
+    "url": "https://www.encodeproject.org/files/ENCFF719CUJ/@@download/ENCFF719CUJ.bigBed"
+   },
+   "breast epithelium": {
+    "url": "https://www.encodeproject.org/files/ENCFF163FVQ/@@download/ENCFF163FVQ.bigBed"
+   },
+   "bronchial epithelial cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF122NOQ/@@download/ENCFF122NOQ.bigBed"
+   },
+   "Caco-2": {
+    "url": "https://www.encodeproject.org/files/ENCFF520ENI/@@download/ENCFF520ENI.bigBed"
+   },
+   "Caki2": {
+    "url": "https://www.encodeproject.org/files/ENCFF760AIJ/@@download/ENCFF760AIJ.bigBed"
+   },
+   "cardiac muscle cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF499HYH/@@download/ENCFF499HYH.bigBed"
+   },
+   "CD14-positive monocyte": {
+    "url": "https://www.encodeproject.org/files/ENCFF077IQQ/@@download/ENCFF077IQQ.bigBed"
+   },
+   "CD4-positive, alpha-beta T cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF063KZH/@@download/ENCFF063KZH.bigBed"
+   },
+   "CD8-positive, alpha-beta T cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF170AZM/@@download/ENCFF170AZM.bigBed"
+   },
+   "cerebellum": {
+    "url": "https://www.encodeproject.org/files/ENCFF804YGC/@@download/ENCFF804YGC.bigBed"
+   },
+   "chorion": {
+    "url": "https://www.encodeproject.org/files/ENCFF422TCP/@@download/ENCFF422TCP.bigBed"
+   },
+   "chorionic villus": {
+    "url": "https://www.encodeproject.org/files/ENCFF584ISL/@@download/ENCFF584ISL.bigBed"
+   },
+   "colonic mucosa": {
+    "url": "https://www.encodeproject.org/files/ENCFF946AMW/@@download/ENCFF946AMW.bigBed"
+   },
+   "common myeloid progenitor, CD34-positive": {
+    "url": "https://www.encodeproject.org/files/ENCFF026NTB/@@download/ENCFF026NTB.bigBed"
+   },
+   "Daoy": {
+    "url": "https://www.encodeproject.org/files/ENCFF847AXB/@@download/ENCFF847AXB.bigBed"
+   },
+   "dermis blood vessel endothelial cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF478UNC/@@download/ENCFF478UNC.bigBed"
+   },
+   "dermis microvascular lymphatic vessel endothelial cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF501UJR/@@download/ENCFF501UJR.bigBed"
+   },
+   "ectodermal cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF084ZPQ/@@download/ENCFF084ZPQ.bigBed"
+   },
+   "endocrine pancreas": {
+    "url": "https://www.encodeproject.org/files/ENCFF813UHQ/@@download/ENCFF813UHQ.bigBed"
+   },
+   "endodermal cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF437UTB/@@download/ENCFF437UTB.bigBed"
+   },
+   "endothelial cell of umbilical vein": {
+    "url": "https://www.encodeproject.org/files/ENCFF791IMB/@@download/ENCFF791IMB.bigBed"
+   },
+   "epithelial cell of proximal tubule": {
+    "url": "https://www.encodeproject.org/files/ENCFF516BXS/@@download/ENCFF516BXS.bigBed"
+   },
+   "esophagus": {
+    "url": "https://www.encodeproject.org/files/ENCFF220OLV/@@download/ENCFF220OLV.bigBed"
+   },
+   "esophagus muscularis mucosa": {
+    "url": "https://www.encodeproject.org/files/ENCFF711MYR/@@download/ENCFF711MYR.bigBed"
+   },
+   "esophagus squamous epithelium": {
+    "url": "https://www.encodeproject.org/files/ENCFF335GAL/@@download/ENCFF335GAL.bigBed"
+   },
+   "fibroblast of breast": {
+    "url": "https://www.encodeproject.org/files/ENCFF038HCI/@@download/ENCFF038HCI.bigBed"
+   },
+   "fibroblast of dermis": {
+    "url": "https://www.encodeproject.org/files/ENCFF743KFV/@@download/ENCFF743KFV.bigBed"
+   },
+   "fibroblast of lung": {
+    "url": "https://www.encodeproject.org/files/ENCFF885TIW/@@download/ENCFF885TIW.bigBed"
+   },
+   "fibroblast of skin of abdomen": {
+    "url": "https://www.encodeproject.org/files/ENCFF828WLO/@@download/ENCFF828WLO.bigBed"
+   },
+   "fibroblast of the aortic adventitia": {
+    "url": "https://www.encodeproject.org/files/ENCFF982MZW/@@download/ENCFF982MZW.bigBed"
+   },
+   "fibroblast of villous mesenchyme": {
+    "url": "https://www.encodeproject.org/files/ENCFF243FDJ/@@download/ENCFF243FDJ.bigBed"
+   },
+   "forelimb muscle": {
+    "url": "https://www.encodeproject.org/files/ENCFF193CYW/@@download/ENCFF193CYW.bigBed"
+   },
+   "foreskin fibroblast": {
+    "url": "https://www.encodeproject.org/files/ENCFF354QQS/@@download/ENCFF354QQS.bigBed"
+   },
+   "foreskin keratinocyte": {
+    "url": "https://www.encodeproject.org/files/ENCFF247PUB/@@download/ENCFF247PUB.bigBed"
+   },
+   "foreskin melanocyte": {
+    "url": "https://www.encodeproject.org/files/ENCFF609DOE/@@download/ENCFF609DOE.bigBed"
+   },
+   "G401": {
+    "url": "https://www.encodeproject.org/files/ENCFF748QPT/@@download/ENCFF748QPT.bigBed"
+   },
+   "gastrocnemius medialis": {
+    "url": "https://www.encodeproject.org/files/ENCFF270GPJ/@@download/ENCFF270GPJ.bigBed"
+   },
+   "gastroesophageal sphincter": {
+    "url": "https://www.encodeproject.org/files/ENCFF691ZYR/@@download/ENCFF691ZYR.bigBed"
+   },
+   "germinal matrix": {
+    "url": "https://www.encodeproject.org/files/ENCFF075TRD/@@download/ENCFF075TRD.bigBed"
+   },
+   "glomerular endothelial cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF388QWK/@@download/ENCFF388QWK.bigBed"
+   },
+   "GM12878": {
+    "url": "https://www.encodeproject.org/files/ENCFF541HZJ/@@download/ENCFF541HZJ.bigBed"
+   },
+   "GM18507": {
+    "url": "https://www.encodeproject.org/files/ENCFF456ZUN/@@download/ENCFF456ZUN.bigBed"
+   },
+   "GM19238": {
+    "url": "https://www.encodeproject.org/files/ENCFF846PBY/@@download/ENCFF846PBY.bigBed"
+   },
+   "GM23248": {
+    "url": "https://www.encodeproject.org/files/ENCFF370JKX/@@download/ENCFF370JKX.bigBed"
+   },
+   "GM23338": {
+    "url": "https://www.encodeproject.org/files/ENCFF865ODF/@@download/ENCFF865ODF.bigBed"
+   },
+   "H1": {
+    "url": "https://www.encodeproject.org/files/ENCFF854SPT/@@download/ENCFF854SPT.bigBed"
+   },
+   "H4": {
+    "url": "https://www.encodeproject.org/files/ENCFF037AOC/@@download/ENCFF037AOC.bigBed"
+   },
+   "H7": {
+    "url": "https://www.encodeproject.org/files/ENCFF513RTE/@@download/ENCFF513RTE.bigBed"
+   },
+   "H9": {
+    "url": "https://www.encodeproject.org/files/ENCFF837NYJ/@@download/ENCFF837NYJ.bigBed"
+   },
+   "HCT116": {
+    "url": "https://www.encodeproject.org/files/ENCFF150HKI/@@download/ENCFF150HKI.bigBed"
+   },
+   "heart": {
+    "url": "https://www.encodeproject.org/files/ENCFF039GRA/@@download/ENCFF039GRA.bigBed"
+   },
+   "heart left ventricle": {
+    "url": "https://www.encodeproject.org/files/ENCFF302ALI/@@download/ENCFF302ALI.bigBed"
+   },
+   "heart right ventricle": {
+    "url": "https://www.encodeproject.org/files/ENCFF630PAJ/@@download/ENCFF630PAJ.bigBed"
+   },
+   "HeLa-S3": {
+    "url": "https://www.encodeproject.org/files/ENCFF285MEX/@@download/ENCFF285MEX.bigBed"
+   },
+   "hematopoietic multipotent progenitor cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF317PQT/@@download/ENCFF317PQT.bigBed"
+   },
+   "hepatocyte": {
+    "url": "https://www.encodeproject.org/files/ENCFF429ETA/@@download/ENCFF429ETA.bigBed"
+   },
+   "HepG2": {
+    "url": "https://www.encodeproject.org/files/ENCFF193AUX/@@download/ENCFF193AUX.bigBed"
+   },
+   "hindlimb muscle": {
+    "url": "https://www.encodeproject.org/files/ENCFF067XHI/@@download/ENCFF067XHI.bigBed"
+   },
+   "HT-29": {
+    "url": "https://www.encodeproject.org/files/ENCFF180HQG/@@download/ENCFF180HQG.bigBed"
+   },
+   "HT1080": {
+    "url": "https://www.encodeproject.org/files/ENCFF534AKS/@@download/ENCFF534AKS.bigBed"
+   },
+   "HUES64": {
+    "url": "https://www.encodeproject.org/files/ENCFF462AEG/@@download/ENCFF462AEG.bigBed"
+   },
+   "Human (generic)": {
+    "url": "https://www.encodeproject.org/files/ENCFF081NFZ/@@download/ENCFF081NFZ.bigBed"
+   },
+   "IMR-90": {
+    "url": "https://www.encodeproject.org/files/ENCFF109XOU/@@download/ENCFF109XOU.bigBed"
+   },
+   "Jurkat, Clone E6-1": {
+    "url": "https://www.encodeproject.org/files/ENCFF093OHA/@@download/ENCFF093OHA.bigBed"
+   },
+   "K562": {
+    "url": "https://www.encodeproject.org/files/ENCFF948HPU/@@download/ENCFF948HPU.bigBed"
+   },
+   "Karpas-422": {
+    "url": "https://www.encodeproject.org/files/ENCFF003PAP/@@download/ENCFF003PAP.bigBed"
+   },
+   "keratinocyte": {
+    "url": "https://www.encodeproject.org/files/ENCFF003LTX/@@download/ENCFF003LTX.bigBed"
+   },
+   "kidney": {
+    "url": "https://www.encodeproject.org/files/ENCFF911VWS/@@download/ENCFF911VWS.bigBed"
+   },
+   "kidney epithelial cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF978ODS/@@download/ENCFF978ODS.bigBed"
+   },
+   "large intestine": {
+    "url": "https://www.encodeproject.org/files/ENCFF970REE/@@download/ENCFF970REE.bigBed"
+   },
+   "layer of hippocampus": {
+    "url": "https://www.encodeproject.org/files/ENCFF171PLF/@@download/ENCFF171PLF.bigBed"
+   },
+   "left cardiac atrium": {
+    "url": "https://www.encodeproject.org/files/ENCFF906SGS/@@download/ENCFF906SGS.bigBed"
+   },
+   "left kidney": {
+    "url": "https://www.encodeproject.org/files/ENCFF787ZDO/@@download/ENCFF787ZDO.bigBed"
+   },
+   "left lung": {
+    "url": "https://www.encodeproject.org/files/ENCFF147JDA/@@download/ENCFF147JDA.bigBed"
+   },
+   "left renal cortex interstitium": {
+    "url": "https://www.encodeproject.org/files/ENCFF934XQD/@@download/ENCFF934XQD.bigBed"
+   },
+   "left renal pelvis": {
+    "url": "https://www.encodeproject.org/files/ENCFF847XYM/@@download/ENCFF847XYM.bigBed"
+   },
+   "LHCN-M2": {
+    "url": "https://www.encodeproject.org/files/ENCFF066IGX/@@download/ENCFF066IGX.bigBed"
+   },
+   "liver": {
+    "url": "https://www.encodeproject.org/files/ENCFF030WAQ/@@download/ENCFF030WAQ.bigBed"
+   },
+   "lower leg skin": {
+    "url": "https://www.encodeproject.org/files/ENCFF593MGF/@@download/ENCFF593MGF.bigBed"
+   },
+   "lung": {
+    "url": "https://www.encodeproject.org/files/ENCFF689YAA/@@download/ENCFF689YAA.bigBed"
+   },
+   "lung microvascular endothelial cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF690NBZ/@@download/ENCFF690NBZ.bigBed"
+   },
+   "M059J": {
+    "url": "https://www.encodeproject.org/files/ENCFF810CKM/@@download/ENCFF810CKM.bigBed"
+   },
+   "mammary epithelial cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF709KAF/@@download/ENCFF709KAF.bigBed"
+   },
+   "MCF 10A": {
+    "url": "https://www.encodeproject.org/files/ENCFF233ZFF/@@download/ENCFF233ZFF.bigBed"
+   },
+   "MCF-7": {
+    "url": "https://www.encodeproject.org/files/ENCFF127XDS/@@download/ENCFF127XDS.bigBed"
+   },
+   "mesenchymal stem cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF833SXO/@@download/ENCFF833SXO.bigBed"
+   },
+   "mesendoderm": {
+    "url": "https://www.encodeproject.org/files/ENCFF321RPA/@@download/ENCFF321RPA.bigBed"
+   },
+   "mesodermal cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF338SST/@@download/ENCFF338SST.bigBed"
+   },
+   "MG63": {
+    "url": "https://www.encodeproject.org/files/ENCFF394XEN/@@download/ENCFF394XEN.bigBed"
+   },
+   "mononuclear cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF407JMF/@@download/ENCFF407JMF.bigBed"
+   },
+   "muscle of arm": {
+    "url": "https://www.encodeproject.org/files/ENCFF339JHX/@@download/ENCFF339JHX.bigBed"
+   },
+   "muscle of back": {
+    "url": "https://www.encodeproject.org/files/ENCFF237TAA/@@download/ENCFF237TAA.bigBed"
+   },
+   "muscle of leg": {
+    "url": "https://www.encodeproject.org/files/ENCFF054NBK/@@download/ENCFF054NBK.bigBed"
+   },
+   "muscle of trunk": {
+    "url": "https://www.encodeproject.org/files/ENCFF496MLM/@@download/ENCFF496MLM.bigBed"
+   },
+   "myocyte": {
+    "url": "https://www.encodeproject.org/files/ENCFF308VVV/@@download/ENCFF308VVV.bigBed"
+   },
+   "myoepithelial cell of mammary gland": {
+    "url": "https://www.encodeproject.org/files/ENCFF694PWP/@@download/ENCFF694PWP.bigBed"
+   },
+   "myotube": {
+    "url": "https://www.encodeproject.org/files/ENCFF424CGK/@@download/ENCFF424CGK.bigBed"
+   },
+   "natural killer cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF912LSD/@@download/ENCFF912LSD.bigBed"
+   },
+   "NCI-H460": {
+    "url": "https://www.encodeproject.org/files/ENCFF583NUB/@@download/ENCFF583NUB.bigBed"
+   },
+   "neural cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF373MAT/@@download/ENCFF373MAT.bigBed"
+   },
+   "neural progenitor cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF529YWU/@@download/ENCFF529YWU.bigBed"
+   },
+   "neuronal stem cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF350CWB/@@download/ENCFF350CWB.bigBed"
+   },
+   "neurosphere": {
+    "url": "https://www.encodeproject.org/files/ENCFF094WOO/@@download/ENCFF094WOO.bigBed"
+   },
+   "OCI-LY7": {
+    "url": "https://www.encodeproject.org/files/ENCFF323VMD/@@download/ENCFF323VMD.bigBed"
+   },
+   "omental fat pad": {
+    "url": "https://www.encodeproject.org/files/ENCFF235KYI/@@download/ENCFF235KYI.bigBed"
+   },
+   "osteoblast": {
+    "url": "https://www.encodeproject.org/files/ENCFF110ZQV/@@download/ENCFF110ZQV.bigBed"
+   },
+   "ovary": {
+    "url": "https://www.encodeproject.org/files/ENCFF926HQL/@@download/ENCFF926HQL.bigBed"
+   },
+   "Panc1": {
+    "url": "https://www.encodeproject.org/files/ENCFF067FML/@@download/ENCFF067FML.bigBed"
+   },
+   "pancreas": {
+    "url": "https://www.encodeproject.org/files/ENCFF891JLO/@@download/ENCFF891JLO.bigBed"
+   },
+   "PC-3": {
+    "url": "https://www.encodeproject.org/files/ENCFF197VCG/@@download/ENCFF197VCG.bigBed"
+   },
+   "peripheral blood mononuclear cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF099WCI/@@download/ENCFF099WCI.bigBed"
+   },
+   "Peyer's patch": {
+    "url": "https://www.encodeproject.org/files/ENCFF107OMU/@@download/ENCFF107OMU.bigBed"
+   },
+   "placenta": {
+    "url": "https://www.encodeproject.org/files/ENCFF494XNT/@@download/ENCFF494XNT.bigBed"
+   },
+   "placental basal plate": {
+    "url": "https://www.encodeproject.org/files/ENCFF227AVQ/@@download/ENCFF227AVQ.bigBed"
+   },
+   "prostate gland": {
+    "url": "https://www.encodeproject.org/files/ENCFF004FVV/@@download/ENCFF004FVV.bigBed"
+   },
+   "psoas muscle": {
+    "url": "https://www.encodeproject.org/files/ENCFF184WNW/@@download/ENCFF184WNW.bigBed"
+   },
+   "pulmonary artery endothelial cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF479VFD/@@download/ENCFF479VFD.bigBed"
+   },
+   "renal cortex interstitium": {
+    "url": "https://www.encodeproject.org/files/ENCFF403CTO/@@download/ENCFF403CTO.bigBed"
+   },
+   "renal cortical epithelial cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF821GSC/@@download/ENCFF821GSC.bigBed"
+   },
+   "renal pelvis": {
+    "url": "https://www.encodeproject.org/files/ENCFF628IKZ/@@download/ENCFF628IKZ.bigBed"
+   },
+   "right atrium auricular region": {
+    "url": "https://www.encodeproject.org/files/ENCFF708OUG/@@download/ENCFF708OUG.bigBed"
+   },
+   "right cardiac atrium": {
+    "url": "https://www.encodeproject.org/files/ENCFF833HCK/@@download/ENCFF833HCK.bigBed"
+   },
+   "right lobe of liver": {
+    "url": "https://www.encodeproject.org/files/ENCFF064YFY/@@download/ENCFF064YFY.bigBed"
+   },
+   "right lung": {
+    "url": "https://www.encodeproject.org/files/ENCFF168KAC/@@download/ENCFF168KAC.bigBed"
+   },
+   "right renal cortex interstitium": {
+    "url": "https://www.encodeproject.org/files/ENCFF480IZB/@@download/ENCFF480IZB.bigBed"
+   },
+   "right renal pelvis": {
+    "url": "https://www.encodeproject.org/files/ENCFF359SWP/@@download/ENCFF359SWP.bigBed"
+   },
+   "RPMI7951": {
+    "url": "https://www.encodeproject.org/files/ENCFF738ERT/@@download/ENCFF738ERT.bigBed"
+   },
+   "sigmoid colon": {
+    "url": "https://www.encodeproject.org/files/ENCFF244IEB/@@download/ENCFF244IEB.bigBed"
+   },
+   "SJCRH30": {
+    "url": "https://www.encodeproject.org/files/ENCFF487PHW/@@download/ENCFF487PHW.bigBed"
+   },
+   "SJSA1": {
+    "url": "https://www.encodeproject.org/files/ENCFF555LPN/@@download/ENCFF555LPN.bigBed"
+   },
+   "SK-MEL-5": {
+    "url": "https://www.encodeproject.org/files/ENCFF263WWT/@@download/ENCFF263WWT.bigBed"
+   },
+   "SK-N-DZ": {
+    "url": "https://www.encodeproject.org/files/ENCFF463XCA/@@download/ENCFF463XCA.bigBed"
+   },
+   "SK-N-SH": {
+    "url": "https://www.encodeproject.org/files/ENCFF413KHF/@@download/ENCFF413KHF.bigBed"
+   },
+   "skeletal muscle myoblast": {
+    "url": "https://www.encodeproject.org/files/ENCFF507CPW/@@download/ENCFF507CPW.bigBed"
+   },
+   "skeletal muscle satellite cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF762NQE/@@download/ENCFF762NQE.bigBed"
+   },
+   "skeletal muscle tissue": {
+    "url": "https://www.encodeproject.org/files/ENCFF732VOX/@@download/ENCFF732VOX.bigBed"
+   },
+   "small intestine": {
+    "url": "https://www.encodeproject.org/files/ENCFF422UIU/@@download/ENCFF422UIU.bigBed"
+   },
+   "smooth muscle cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF963ESE/@@download/ENCFF963ESE.bigBed"
+   },
+   "spinal cord": {
+    "url": "https://www.encodeproject.org/files/ENCFF838SUP/@@download/ENCFF838SUP.bigBed"
+   },
+   "spleen": {
+    "url": "https://www.encodeproject.org/files/ENCFF991UYW/@@download/ENCFF991UYW.bigBed"
+   },
+   "stomach": {
+    "url": "https://www.encodeproject.org/files/ENCFF898MXW/@@download/ENCFF898MXW.bigBed"
+   },
+   "subcutaneous adipose tissue": {
+    "url": "https://www.encodeproject.org/files/ENCFF814SOH/@@download/ENCFF814SOH.bigBed"
+   },
+   "suprapubic skin": {
+    "url": "https://www.encodeproject.org/files/ENCFF602YVD/@@download/ENCFF602YVD.bigBed"
+   },
+   "T-cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF320DZV/@@download/ENCFF320DZV.bigBed"
+   },
+   "temporal lobe": {
+    "url": "https://www.encodeproject.org/files/ENCFF056NFB/@@download/ENCFF056NFB.bigBed"
+   },
+   "testis": {
+    "url": "https://www.encodeproject.org/files/ENCFF461ZTI/@@download/ENCFF461ZTI.bigBed"
+   },
+   "thoracic aorta": {
+    "url": "https://www.encodeproject.org/files/ENCFF588QKL/@@download/ENCFF588QKL.bigBed"
+   },
+   "thymus": {
+    "url": "https://www.encodeproject.org/files/ENCFF109CSB/@@download/ENCFF109CSB.bigBed"
+   },
+   "thyroid gland": {
+    "url": "https://www.encodeproject.org/files/ENCFF449KBV/@@download/ENCFF449KBV.bigBed"
+   },
+   "tibial nerve": {
+    "url": "https://www.encodeproject.org/files/ENCFF011JGL/@@download/ENCFF011JGL.bigBed"
+   },
+   "tongue": {
+    "url": "https://www.encodeproject.org/files/ENCFF991DXL/@@download/ENCFF991DXL.bigBed"
+   },
+   "transverse colon": {
+    "url": "https://www.encodeproject.org/files/ENCFF186HRJ/@@download/ENCFF186HRJ.bigBed"
+   },
+   "trophoblast": {
+    "url": "https://www.encodeproject.org/files/ENCFF538FDO/@@download/ENCFF538FDO.bigBed"
+   },
+   "trophoblast cell": {
+    "url": "https://www.encodeproject.org/files/ENCFF847KYO/@@download/ENCFF847KYO.bigBed"
+   },
+   "UCSF-4": {
+    "url": "https://www.encodeproject.org/files/ENCFF906TDC/@@download/ENCFF906TDC.bigBed"
+   },
+   "umbilical cord": {
+    "url": "https://www.encodeproject.org/files/ENCFF524YOC/@@download/ENCFF524YOC.bigBed"
+   },
+   "upper lobe of left lung": {
+    "url": "https://www.encodeproject.org/files/ENCFF083ETN/@@download/ENCFF083ETN.bigBed"
+   },
+   "urinary bladder": {
+    "url": "https://www.encodeproject.org/files/ENCFF916JMD/@@download/ENCFF916JMD.bigBed"
+   },
+   "uterus": {
+    "url": "https://www.encodeproject.org/files/ENCFF434PEE/@@download/ENCFF434PEE.bigBed"
+   },
+   "vagina": {
+    "url": "https://www.encodeproject.org/files/ENCFF883XIK/@@download/ENCFF883XIK.bigBed"
+   }
+  }
+ }
 }

@@ -50,7 +50,7 @@ class FunctionalTestCase(unittest.TestCase):
                      donor_tolerance=0.3, output_diagnostics=True,
                      annotation_gtf=os.path.join(self.current_dir, "datasets/annotations.chr22.gtf.gz"),
                      highlight_chromosome="chr22",
-                     epig_annotation="k562", relaxed_fdr_target=self.relaxed_fdr_target,
+                     epig_annotation="v3:k562", relaxed_fdr_target=self.relaxed_fdr_target,
                      )
 
         expected_epi_annotation = os.path.join(self.current_dir, "bft_ENCFF948HPU.bigBed")
@@ -65,7 +65,7 @@ class FunctionalTestCase(unittest.TestCase):
                      donor_tolerance=0.3, output_diagnostics=True,
                      annotation_gtf=os.path.join(self.current_dir, "datasets/annotations.chr22.gtf.gz"),
                      highlight_chromosome="chr22",
-                     epig_annotation="k562", relaxed_fdr_target=self.relaxed_fdr_target,)
+                     epig_annotation="v3:k562", relaxed_fdr_target=self.relaxed_fdr_target,)
 
         # # peak calling with control bam
         # peak_calling(input_bam=(os.path.join(self.current_dir, "datasets/chr22.bam"),),

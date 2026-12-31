@@ -191,9 +191,13 @@ if __name__ == "__main__":
     group = parser.add_argument_group("Other")
     group.add_argument("--epig-annotation", action="store", dest="epig_annotation", type=str, required=False,
                        help="Refine peak calls with epigenomic annotation. Either a path to your own BED (plain or"
-                            " gzipped) or bigBed file, for any genome, or the name of a biosample, for example, K562"
-                            " (hg38 only; the names and URLs are in pints/epig_annotations.json). If a biosample is"
-                            " unknown or its download fails, peaks are called without annotation (with a warning).")
+                            " gzipped) or bigBed file, for any genome, or the name of a biosample, for example, K562,"
+                            " whose ENCODE cCREs (v4) are downloaded; v3:K562 gives those of ENCODE v3 (hg38 only)."
+                            " The names and URLs are in pints/epig_annotations.json. If a biosample is unknown or its"
+                            " download fails, peaks are called without annotation (with a warning).")
+    group.add_argument("--epig-genome", action="store", dest="epig_genome", default="hg38", choices=("hg38", "mm10"),
+                       help="Genome of the library, in which the biosample of --epig-annotation is looked up."
+                            " Not used when --epig-annotation is a file.")
     group.add_argument("--relaxed-fdr-target", action="store", dest="relaxed_fdr_target", default=0.2,
                        type=float, required=False, help="Relaxed FDR cutoff for TREs overlap with epigenomic annotations")
     group.add_argument("--chromosome-start-with", action="store", dest="chromosome_startswith",

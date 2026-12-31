@@ -43,12 +43,30 @@ def test_local_file_is_used_without_the_server(monkeypatch):
     assert ce.get_epig_annotation(LOCAL_BIGBED, "/nonexistent/prefix") == LOCAL_BIGBED
 
 
-def test_list_of_biosamples():
-    urls = ea.biosample_urls()
-    assert len(urls) > 100 and len({name.lower() for name in urls}) == len(urls)
-    assert all(name == name.strip() and not ea.looks_like_file(name) for name in urls)
+@pytest.mark.parametrize("version, assembly, n", [("v4", "GRCh38", 400), ("v4", "mm10", 80), ("v3", "GRCh38", 170)])
+def test_list_of_biosamples(version, assembly, n):
+    urls = ea.biosample_urls(assembly, version)
+    assert len(urls) > n and len({name.lower() for name in urls}) == len(urls)
+    # a few cell lines have a "/" (NT2/D1): listed names are looked up before being taken for paths
+    assert all(name == name.strip() and ":" not in name and not name.lower().endswith(ea._FILE_SUFFIXES)
+               for name in urls)
     assert all(re.fullmatch(r"https://\S+/[^/\s]+\.(bigBed|bed|bed\.gz)", url) for url in urls.values())
-    assert ea.find_url("k562") == ea.find_url("K562") == urls["K562"]
+    if version == "v4":
+        assert all(set(e["marks"]) <= {"CTCF", "DNase", "H3K27ac", "H3K4me3"} and e["marks"]
+                   for e in ea.biosamples(assembly, version).values())
+
+
+def test_biosample_lookup():
+    assert ea.find_url("k562") == ea.find_url(" K562 ") == ea.biosample_urls()["K562"]
+    assert ea.find_url("K562") != ea.find_url("v3:K562") == ea.find_url("V3:k562") == \
+        ea.biosample_urls("GRCh38", "v3")["K562"]
+    assert ea.find_url("v3:K562").endswith("/ENCFF948HPU.bigBed")  # the file PINTS used before v4
+    assert ea.find_url("liver", "mm10") and ea.find_url("liver", "mm10") != ea.find_url("liver", "hg38")
+    assert ea.find_url("K562", "mm10") == ea.find_url("v3:liver", "mm10") == ea.find_url("v5:K562") == ""
+    assert ea.find_url("Human (generic)") and ea.find_url("Mouse (generic)", "mm10")
+    assert ea.find_url("nt2/d1") == ea.biosample_urls()["NT2/D1"]
+    v3_like = ea.similar_biosamples("v3:K526")
+    assert "v3:K562" in v3_like and all(n.startswith("v3:") for n in v3_like) and "K562" in ea.similar_biosamples("K526")
 
 
 def test_download_uses_the_listed_url(monkeypatch, tmp_path):
@@ -63,7 +81,7 @@ def test_download_uses_the_listed_url(monkeypatch, tmp_path):
     prefix = str(tmp_path / "ft")
     for _ in range(2):  # the second time, the file is already there
         path = ce.get_epig_annotation("k562", prefix)
-        assert path == prefix + "_ENCFF948HPU.bigBed" and os.path.getsize(path) == 7
+        assert path == prefix + "_" + ea.find_url("K562").rsplit("/", 1)[-1] and os.path.getsize(path) == 7
     assert asked == [ea.biosample_urls()["K562"]]
 
 
@@ -95,7 +113,7 @@ def test_failed_download_leaves_no_file(monkeypatch, tmp_path):
 
     monkeypatch.setattr(urllib.request, "urlretrieve", broken_download)
     assert ce.get_epig_annotation("k562", prefix) == ""
-    assert not os.path.exists(prefix + "_ENCFF948HPU.bigBed")
+    assert not os.path.exists(prefix + "_" + ea.find_url("K562").rsplit("/", 1)[-1])
 
 
 def test_peak_calling_without_the_annotation_when_the_server_is_down(monkeypatch, tmp_path):
@@ -186,9 +204,19 @@ def test_unusable_files_are_errors(tmp_path, text):
 
 
 def test_classes_without_marks_support_nothing(tmp_path):
-    """Files of biosamples that only have DNase-seq."""
-    a = _annotation(tmp_path, "chr1\t1\t9\tLow-DNase\nchr1\t10\t19\tDNase-only\n")
-    assert a.has_classes and a.n_regions == 0 and a.marks("chr1", 0, 20) == "."
+    a = _annotation(tmp_path, "chr1\t1\t9\tLow-DNase\nchr1\t10\t19\tUnclassified\nchr1\t20\t29\tTF\n")
+    assert a.has_classes and a.n_regions == 0 and a.marks("chr1", 0, 30) == "."
+
+
+@pytest.mark.parametrize("label, marks", [
+    ("PLS", "DNase,H3K4me3"), ("pELS", "DNase,H3K27ac"), ("dELS,CTCF-bound", "CTCF,DNase,H3K27ac"),
+    ("CA-H3K4me3", "DNase,H3K4me3"), ("CA-CTCF", "CTCF,DNase"), ("CTCF-only,CTCF-bound", "CTCF,DNase"),
+    ("DNase-H3K4me3", "DNase,H3K4me3"),
+    ("CA-TF", "DNase"), ("CA-only", "DNase"), ("CA", "DNase"), ("DNase-only", "DNase"),  # accessible, nothing else
+    ("High-H3K4me3,High-H3K27ac", "H3K27ac,H3K4me3"), ("High-CTCF", "CTCF"),  # biosamples without DNase-seq
+    ("Low-DNase", ""), ("Unclassified", ""), ("TF", ""), ("TF-only", "")])
+def test_class_marks(label, marks):
+    assert ",".join(sorted(ea.class_marks(label))) == marks
 
 
 def test_marks_match_direct_bigbed_queries():
@@ -228,3 +256,70 @@ def test_peak_calling_with_a_users_bed_file(tmp_path, caplog):
     assert all(r in [m[:6] for m in mine] for r in plain)
     assert added and all(r[3] == "Marginal" and r[6] == "mine" for r in added)
     assert [r[:6] for r in rows("other")] == plain
+
+
+def test_a_listed_name_with_a_slash_is_a_biosample(monkeypatch, tmp_path):
+    monkeypatch.setattr(urllib.request, "urlretrieve", lambda url, filename: open(filename, "wb").close())
+    assert ce.get_epig_annotation("NT2/D1", str(tmp_path / "ft")).endswith(ea.find_url("NT2/D1").rsplit("/", 1)[-1])
+
+
+def _recording_download(asked):
+    def download(url, filename):
+        asked.append(url)
+        open(filename, "wb").close()
+    return download
+
+
+def test_epig_genome_picks_the_mouse_biosample(monkeypatch, tmp_path):
+    asked = []
+    monkeypatch.setattr(urllib.request, "urlretrieve", _recording_download(asked))
+    assert ce.get_epig_annotation("Liver", str(tmp_path / "m"), "mm10")
+    assert ce.get_epig_annotation("liver", str(tmp_path / "h"))  # hg38 by default
+    assert asked == [ea.find_url("liver", "mm10"), ea.find_url("liver", "hg38")] and asked[0] != asked[1]
+
+
+def test_a_biosample_of_the_other_genome_is_pointed_out(monkeypatch, caplog):
+    monkeypatch.setattr(urllib.request, "urlretrieve", _no_network)
+    with caplog.at_level(logging.WARNING, logger="PINTS - Caller"):
+        assert ce.get_epig_annotation("K562", "/nonexistent/prefix", "mm10") == ""
+        assert ce.get_epig_annotation("v3:liver", "/nonexistent/prefix", "mm10") == ""
+    messages = [r.getMessage() for r in caplog.records]
+    assert any("K562 in mm10" in m and "listed for hg38 (--epig-genome)" in m for m in messages)
+    assert any("no v3 epigenomic annotations for mm10" in m for m in messages)
+
+
+def test_epig_genome_reaches_the_lookup(monkeypatch, tmp_path):
+    """pints_caller --epig-genome mm10 -> peak_calling -> get_epig_annotation(..., "mm10")."""
+    import runpy
+    import sys
+
+    class Stop(Exception):
+        pass
+
+    def lookup(source, output_dir, genome="hg38"):
+        raise Stop(source, genome)
+
+    def run(extra):
+        captured = {}
+        monkeypatch.setattr(ce, "peak_calling", lambda *a, **kw: captured.update(kw))
+        monkeypatch.setattr(sys, "argv", ["pints_caller", "--bw-pl", LOCAL_BIGBED, "--bw-mn", LOCAL_BIGBED,
+                                          "--save-to", str(tmp_path), "--file-prefix", "t", "--dont-check-updates",
+                                          "--epig-annotation", "liver"] + extra)
+        old_hook = sys.excepthook
+        try:
+            runpy.run_path(os.path.join(ROOT, "scripts", "pints_caller"), run_name="__main__")
+        finally:
+            sys.excepthook = old_hook
+        return captured
+
+    assert run([])["epig_genome"] == "hg38"
+    kwargs = run(["--epig-genome", "mm10"])
+    assert kwargs["epig_genome"] == "mm10"
+    with pytest.raises(SystemExit):
+        run(["--epig-genome", "hg19"])
+    monkeypatch.undo()
+    monkeypatch.setattr(ce, "get_epig_annotation", lookup)
+    with pytest.raises(Stop) as stopped:
+        ce.peak_calling(None, str(tmp_path), "t", bw_pl=(os.path.join(DATASETS, "pl.chr22.bw"),),
+                        bw_mn=(os.path.join(DATASETS, "mn.chr22.bw"),), epig_annotation="liver", epig_genome="mm10")
+    assert stopped.value.args == ("liver", "mm10")

@@ -2370,7 +2370,7 @@ def inferring_elements_from_other_reps(prefix, n_samples):
                                 prefix + "_%d_%s_peaks.bed" % (i + 1, label))
 
 
-def get_epig_annotation(annotation_source, output_dir):
+def get_epig_annotation(annotation_source, output_dir, genome="hg38"):
     """
     Get epigenomic annotation
 
@@ -2378,9 +2378,12 @@ def get_epig_annotation(annotation_source, output_dir):
     ----------
     annotation_source : str
         Biosample name or a path to a local BED or bigBed file. A path to an existing file is used as is. A
-        biosample is looked up in epig_annotations.json, which has the URLs of their annotations.
+        biosample (`name`, or `v3:name` for ENCODE v3) is looked up in epig_annotations.json, which has the URLs of
+        their annotations.
     output_dir : str
         Download annotation to this directory, if necessary
+    genome : str
+        Genome in which a biosample is looked up: hg38 or mm10
 
     Returns
     -------
@@ -2395,14 +2398,24 @@ def get_epig_annotation(annotation_source, output_dir):
         return annotation_source
 
     skip_msg = "; skipping epigenomic annotation"
-    url = epig_annotation_io.find_url(annotation_source)
-    if not url:
+    entry = epig_annotation_io.find_entry(annotation_source, genome)
+    if entry is None:
         if epig_annotation_io.looks_like_file(annotation_source):
             raise FileNotFoundError("--epig-annotation: %s does not exist" % annotation_source)
-        similar = epig_annotation_io.similar_biosamples(annotation_source)
-        logger.warning("There is no epigenomic annotation for biosample %s%s%s" % (
-            annotation_source, " (similar names: %s)" % "; ".join(similar) if similar else "", skip_msg))
+        version = epig_annotation_io.split_version(annotation_source)[0]
+        if not epig_annotation_io.biosamples(genome, version):
+            logger.warning("There are no %s epigenomic annotations for %s%s" % (version, genome, skip_msg))
+            return ""
+        similar = epig_annotation_io.similar_biosamples(annotation_source, genome)
+        elsewhere = [g for g in ("hg38", "mm10") if g != genome and epig_annotation_io.find_entry(annotation_source, g)]
+        logger.warning("There is no epigenomic annotation for biosample %s in %s%s%s%s" % (
+            annotation_source, genome, " (similar names: %s)" % "; ".join(similar) if similar else "",
+            "; it is listed for %s (--epig-genome)" % elsewhere[0] if elsewhere else "", skip_msg))
         return ""
+    url = entry["url"]
+    if "annotation" in entry:
+        logger.info("Epigenomic annotation of %s (%s): ENCODE %s, %s; marks: %s" % (
+            annotation_source, genome, entry["annotation"], entry["biosample"], ", ".join(entry["marks"])))
 
     from urllib.request import urlretrieve
     import socket
@@ -2917,14 +2930,14 @@ def peak_calling(input_bam, output_dir=".", output_prefix="pints", **kwargs):
     log_assert(model in ("Poisson", "ZIP"), "Unsupported model", logger)
     epig_annotation = None
     if kwargs.get("epig_annotation", None) not in (None, ""):  # also read before the run
-        epig_file = get_epig_annotation(kwargs["epig_annotation"], prefix)
+        epig_file = get_epig_annotation(kwargs["epig_annotation"], prefix, kwargs.get("epig_genome") or "hg38")
         if epig_file:  # "" when the annotation could not be obtained: the peak calls are left as they are
             epig_annotation = epig_annotation_io.Annotation(epig_file)
             logger.info("%d annotated regions%s" % (epig_annotation.n_regions, " (from ENCODE cCRE classes)"
                                                     if epig_annotation.has_classes else ""))
-            if not epig_annotation.n_regions:  # biosamples with DNase-seq only
-                logger.warning("No cCRE in the epigenomic annotation has evidence of H3K27ac, H3K4me3 or CTCF; it will "
-                               "not support any peak")
+            if not epig_annotation.n_regions:  # e.g. only Low-DNase or Unclassified cCREs
+                logger.warning("No cCRE in the epigenomic annotation has evidence of DNase, H3K27ac, H3K4me3 or CTCF; "
+                               "it will not support any peak")
     if kwargs.get("output_diagnostics", False):
         try:
             import matplotlib  # noqa: F401
